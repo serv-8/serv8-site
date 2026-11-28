@@ -1,0 +1,72 @@
+---
+id: resolve-ticket
+title: "`POST /v1/incidents/{id}/resolve`"
+description: "The gate is asked first, and a park leaves the ticket in the awaiting state"
+sidebar_label: "`POST /v1/incidents/{id}/resolve`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVU1vIzcM/SsCL22Bie14eyjmti162NMusunJMRJaoj2KNdKsxLFjGPPfC0rjOInd9lxfPPog+fj4SB2BcZOgXsAGmQwsKzCUdLQd2+ChhvuGlBwpmxSmLRm1tjFxpdAbharDuFWOcEdJcUOKrd4SK+vzCvdo2fqNSoxMD35vuckHhrRNNngVSYdoyEzUV+8OCr16QufC/klh1zk7eo2UgusF0eTBP/g7We5I4SncihrrTQnZc/ChPWTQE6ggdBRRTL8YqCEW08diCBV0GLElpigkHMFjS1CDNVCBlfw75AYuSBmzlFuRfvQ2koGaY08VJN1Qi1AfgQ+d+Eocrd9ABesQW2Sooe+tgWFYFmNK/HswB7HQwTN5ls+cvs7Ap89Joh4vXYfVM2m+hNeQWgVzUOsQC3c7KcIrXdzE0G9KJU40ndNYwJnuRx0MCRWG2i4weX143NJBZNJFYZYtpRH52hrymh5X3RnhAqxn2lCECnzvnBi+0mA9f5pfBR97/1NSZ5+ipxUmm1QXrOc0UZ9XiTxn+SWB31pv276FejZcor1Si/cxv5wN1JYKbydyFO3Q9bkQExiqC3L+0/n9OwErMZrAMFTAlp3YjXLOIhiG4aOkSswu+FSons9m8vc+yOjDCML5bH554RvG3LwhSmfFsEMnd3+dfbq8+9rzkdZ9otJY+2iZMu5Euo+WD7lhEsXdb3URVm29loJxPbYZ1IulyLwlboK0XxdSaTpuoIbp7nZ6MknTozXD9GRYgYj+7twef75g2zm6orXZlYKfa3FRrtOR6MSvQ67fWIjvOZf702j4oJERaB58krXVQlAGqFr0uKFWUleh9VY36D05ZT3jllSee3i6TfEGjYmUkoq0sbJRZYq1C8K2s2vSB+1IdiOJ+g115HN07YLeJrVvQiKl+8ShpXjTkDOKbZvHNL1o1xsyVS6iKZVLZWK3+ByieiVdWsdZTT5lZsfp97lD3dDNfDITlnYUU6HgdjIrW1LGFv0bk6dvX7/fq38u6NNHPt8Mu///GzMOAKYXnnYOrReS+ugkzaL1Bexu85MykgMV1OPzUQS/rKCR5qgXcDyuMNFf0Q2DbP/oKUqvLSvYYbS4Eq0ujmBskm8D9Rpdon/h9+e7caD8ot6+XFdRj5voDyDxXC8rqKC0lbxby6GChtBQzDDKwR8l2M29mJ8NL16xd9NANAMVrMbXry39GXEvvOC+BA45oTz58t4RHPpNjxu5W3zK728aLBSI
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/incidents/{id}/resolve`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/incidents/{id}/resolve"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The gate is asked first, and a park leaves the ticket in the awaiting state
+with the decision recorded. Only an `allow` applies the resolution.
+
+Resolve a ticket behind the autonomy gate.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./resolve-ticket.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./resolve-ticket.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./resolve-ticket.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

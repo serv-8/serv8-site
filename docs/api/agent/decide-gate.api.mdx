@@ -1,0 +1,73 @@
+---
+id: decide-gate
+title: "`POST /v1/gate/decisions/{id}/decide`"
+description: "Only one person can move a gate to decided: the conditional update refuses a"
+sidebar_label: "`POST /v1/gate/decisions/{id}/decide`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVU2P20YM/SsETy2g2N60h1Y39wNFL02x2aIHr9HQGtqaZDSjcEbyGob+e8AZeZ2Ng/yA+mJphnwkHx+pMyY6RKw3eKDEuK3QcGzE9skGjzW+8e4EwTP0LDF4aMhDF0YGAnWAFMBwYw2bGlLL0ARvrPqSg6E3aiK8HyJHoEcfWe+zR7TBg1BqWSC15CGMLEexyfpDRtpbiWkBazDsWGMxdHSaoz36Y2sdq6GVi4UixkTexMWjf/S/ZUsg6Ek+sMn5LrDC0LNk4z8N1ljw/svVV9iTUMeJRSk5o6eOsUZrsEKrdPSUWvySoz+0yueasrHwx8EKG6yTDFxhbFruCOszplOvkDGJ9QescB+ko4Q1DoM1OE3b4swx/RLMST2a4BP7pI/U9842Ofnl+6jBz7fQYfeem3ST5UPLsAvmBPsghUVlmp5puaa80TgSRjaqh16UsGQ5zhmUm2u8XQiOyd8E/LflubsM1OTu2AgXgAVOFfqQ+Iq0ubLiB+duxbgGdcgFKGgSsm6B01RhsslpLqXn94VAnPTqZSvyQeyDj6We16uV/r2MU1CMZvjj6ofb+79CKmJ3ZDsWCALkYfD81Gukq2ILws+3CGsnTOaiZpNriNwMYtMpKy+yjD/VdGCfaoWqiyXWm61KpOPUBpVvH2LKuk0t1rgc75ZqvbyoMS7P1kzL2blCFc39VV6/P1HXO37Z2KLY0ppLRybV/z7kXs1Uv80ZrjXD24nQYfbkm2uzckEwqpIacmVZ7MMgidlDL6HhGCEcPUusimQUGXbWq04jkDfztNOQgg/dCRwZw1JdrspCcmwOLMAjywlM6Mj6HNs2eTnFwaWocne2YR9z6fOUr3tqWn71erHSckeWWIq5W6zKkXLdkf/M5d3fb94+wLdZf/clO59N9P9xvc5bIfFTWvaOrFfqBnFaeJHpBsc7rHBeuc+kYYV1Xp6zWrcVtqrueoPn844i/yNumvT448CiY7KtcCSxtFNBbs5obNRng/WeXORv8P7d/bwVvoevbO+vljAfkj+hhnWDvmGFH/hUPhHTdqqwZTIsOZty8WuJ+epB3a+ON5v8xVSrrLDC3fwF6IJOPgoddU/TsQQOua68xfLZGR35w0AHtS2Y+vsEgyG9fA==
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/gate/decisions/{id}/decide`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/gate/decisions/{id}/decide"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Only one person can move a gate to decided: the conditional update refuses a
+second decision rather than overwriting the first. A delegatee may decide
+while their delegation stands.
+
+Decide a parked gate.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./decide-gate.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./decide-gate.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./decide-gate.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

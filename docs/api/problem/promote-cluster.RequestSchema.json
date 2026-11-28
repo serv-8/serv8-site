@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for promoting a cluster.","required":["title"],"properties":{"title":{"type":"string","description":"The title of the problem to create."}},"title":"PromoteClusterBody"}}},"required":true}}

@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for recording a containment outcome.","required":["succeeded","detail"],"properties":{"detail":{"type":"string","description":"What happened."},"succeeded":{"type":"boolean","description":"Whether the action succeeded."}},"title":"ContainmentOutcomeBody"}}},"required":true}}

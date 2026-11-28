@@ -1,0 +1,72 @@
+---
+id: delegate-gate
+title: "`POST /v1/gate/decisions/{id}/delegate`"
+description: "Delegation is bounded: it expires and returns the gate to the queue, so a"
+sidebar_label: "`POST /v1/gate/decisions/{id}/delegate`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVVGP2zYM/isCnzZATXJdMax+69Zi28s6XK9PueDKWIytTpZ8Ep2cEfi/F5R8ud4l2J7nJ1kSyY8fP1JHYGwSVGtokAk2GgylOtqebfBQwXty1KD8KJvUNgzekKmUZUUPvY2UFHqjIvEQfVLckhI/ikNe3w80kFYpKLz1prgiUoc2KHQpqC3VoaOkBo97tA63jpQJlJQPrBJH8W15cetv/QyEFKraoe3InCKhD9xSVORsY8VFTzEFvwANoaeY0f9poIJHBHc5Vw09RuyIKQoBR/DYEVRgDWiwknyP3MJLRn6XqIZqmzIpcjnS/WAjGag4DqQh1S11CNUReOzFZeJofQMadiF2yFDBMFgD07QpxpT412BGsaiDZ/IsS+x7Z+sMf/k1SfDjueuw/Uo1n6G8aUltgxnVLkQ1521984K9xTPw6xNB5o6DaKGPQiBbShLx2emF5M4RlEJIjVoppUjixByHBUwaZhndWX/XWT9wCVVcr8F6poYiaPCDcwLpxKD1/PObs6h/hINywTdzrJN4E6M3SSvr1RxmAdOkgS07etI5XZdqwCSHz+uaN1IffCoYX69WhZUL/UJGcnuz+un8xkfvxoyuFCKqDsdHpFSs3p5b/RX4VLkQFbpIaMbMppFgk4ZE9RAtj1nLieL+lwob8lyJ46rchGq9EdF1xG2QluhD4twJ3EIFy/3VUm4vH6uUlkdrpuUJngYR4vWTZD88YNcLgy/l8SSLSxVeTdJiuyKjuQSfMuR3Avm86cKeokdfUxa00JczVHuRZ42uynu7MEQm8qqPoaaUVDh4iknnw0yG2lpvrG/K3OKWbFQ4cPChG5VDYyjqx6MyYByZRobLnuKoTOjQ+hzb1qTq4NPgOEkfOVuTT5mJeZC867Fu6dXrxUrKuqeYSjJXi1XZEvI79N+ZfPn746cb9V9l+PKSn+/Gxv99Ys9DhemBl71D64WoITpJsqh0Dfsr0DDr8UQRaKjyND6JdaOhFXlXazget5joc3TTJNv3A0Xpk42GPUYrWeSuMTbJ2kC1Q5foX1j+4XqeDT+qCw/CxSTmTfQjSFg3yB9o+IfG8upMm0lDS2goZjTl4LcS89WNmD8Znj0Oz9paZAQatvOj0gVpfYh4kIGPhxI45LzyLMt7R3DomwEbuVt8yvcNJMvVjg==
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/gate/decisions/{id}/delegate`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/gate/decisions/{id}/delegate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Delegation is bounded: it expires and returns the gate to the queue, so a
+delegatee who also becomes unavailable does not strand it.
+
+Delegate a claimed gate to another eligible person.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./delegate-gate.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./delegate-gate.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./delegate-gate.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

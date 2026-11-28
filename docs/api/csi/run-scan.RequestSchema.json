@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for the scheduled optimisation scan.","properties":{"threshold":{"type":"integer","format":"int32","description":"The repetition threshold a group must cross."}},"title":"ScanBody"}}},"required":true}}

@@ -1,0 +1,192 @@
+{
+  "vertical": "serv8",
+  "name": "Serv8",
+  "org": "serv-8",
+  "domain": "serv.sentin8.dev",
+  "tagline": "Open-Source Secure Post-Quantum-Safe IT Service Management, Executed by Accountable Agents.",
+  "heroEyebrow": "Open-Source ITSM",
+  "heroTitle": "Serv8: Autonomous Service Management, Owned by Humans",
+  "heroDescription": "The fourteen FitSM processes as eleven Rust services. Every agent is bound to a named human process owner, promoted up an autonomy ladder with evidence, and gated before any risky write.",
+  "accent": "#3D7EA6",
+  "pillarsLead": "Serv8 inherits the Sentin8 security model and adds the ITSM guarantee that makes automation auditable: no agent acts without a human who is accountable for the process it acts on.",
+  "pillars": [
+    {
+      "title": "A named owner for every process",
+      "summary": "An agent binding names a process, and a process names a human. A binding against an ownerless process is refused in storage, not merely in a handler, so no path can create an unowned delegation."
+    },
+    {
+      "title": "Autonomy is earned, never granted",
+      "summary": "A new agent starts at shadow where it can only observe and recommend. Every promotion moves exactly one rung, requires evidence, and is the process owner's decision. There is no path that skips a step."
+    },
+    {
+      "title": "Fail closed, by construction",
+      "summary": "A missing binding, a missing owner, or an absent confidence resolves to deny or park - never to allow. The matrix over every level and risk class is enumerated in the test suite, because the claim is universal."
+    },
+    {
+      "title": "One catalogue, one commitment, one clock",
+      "summary": "The catalogue, the contracts, the CMDB graph and the change history share a domain and a stable API, so an agent can answer 'what covers this ticket and who signed off the last change to it' in one query."
+    },
+    {
+      "title": "Deadlines computed once",
+      "summary": "Every deadline in the vertical resolves through one business-hours calculator in the catalogue. No other service reimplements calendar arithmetic, so two answers to one question cannot diverge."
+    }
+  ],
+  "units": [
+    {
+      "slug": "agent",
+      "kind": "service",
+      "name": "Serv8:Agent",
+      "repo": "serv8-agent",
+      "org": "serv-8",
+      "summary": "The governance plane: process ownership, agent bindings, the autonomy ladder, and the gate ledger every other service asks before an agent writes.",
+      "scopes": [
+        "serv8:agent:binding:read",
+        "serv8:agent:gate:decide"
+      ]
+    },
+    {
+      "slug": "catalog",
+      "kind": "service",
+      "name": "Serv8:Catalog",
+      "repo": "serv8-catalog",
+      "org": "serv-8",
+      "summary": "The definition plane: the service catalogue, the commitments attached to it, the targets that carry time values, the escalation rules, and the shared calendars every deadline is computed through.",
+      "scopes": [
+        "serv8:catalog:item:read",
+        "serv8:catalog:item:write"
+      ]
+    },
+    {
+      "slug": "ticket",
+      "kind": "service",
+      "name": "Serv8:Ticket",
+      "repo": "serv8-ticket",
+      "org": "serv-8",
+      "summary": "Incidents and service requests across every channel: intake, triage, the closed lifecycle, and the three clocks a commitment is measured against.",
+      "scopes": [
+        "serv8:ticket:ticket:read",
+        "serv8:ticket:ticket:write"
+      ]
+    },
+    {
+      "slug": "problem",
+      "kind": "service",
+      "name": "Serv8:Problem",
+      "repo": "serv8-problem",
+      "org": "serv-8",
+      "summary": "Recurrence clustering, problem investigation, and the known error database an agent reads at triage - with a bounded exact-scan fallback when the vector index is unavailable.",
+      "scopes": [
+        "serv8:problem:problem:read",
+        "serv8:problem:kedb:lookup"
+      ]
+    },
+    {
+      "slug": "cmdb",
+      "kind": "service",
+      "name": "Serv8:CMDB",
+      "repo": "serv8-cmdb",
+      "org": "serv-8",
+      "summary": "The recorded estate and its dependency graph: configuration items, edges, discovery, drift reconciliation, and the blast radius every change is assessed against.",
+      "scopes": [
+        "serv8:cmdb:ci:read",
+        "serv8:cmdb:ci:write"
+      ]
+    },
+    {
+      "slug": "change",
+      "kind": "service",
+      "name": "Serv8:Change",
+      "repo": "serv8-change",
+      "org": "serv-8",
+      "summary": "Change and release management: assessment against a blast radius, the approval chain, release units, and deployment verification.",
+      "scopes": [
+        "serv8:change:change:read",
+        "serv8:change:change:write"
+      ]
+    },
+    {
+      "slug": "secops",
+      "kind": "service",
+      "name": "Serv8:SecOps",
+      "repo": "serv8-secops",
+      "org": "serv-8",
+      "summary": "Information security management: security incidents, the containment actions that limit them, and the revocations that withdraw access afterwards.",
+      "scopes": [
+        "serv8:secops:incident:read",
+        "serv8:secops:incident:write"
+      ]
+    },
+    {
+      "slug": "ops",
+      "kind": "service",
+      "name": "Serv8:Ops",
+      "repo": "serv8-ops",
+      "org": "serv-8",
+      "summary": "Reporting, availability and capacity: what each service promised, how it measured against that promise, and where a resource is projected to run out.",
+      "scopes": [
+        "serv8:ops:report:read",
+        "serv8:ops:capacity:read"
+      ]
+    },
+    {
+      "slug": "supplier",
+      "kind": "service",
+      "name": "Serv8:Supplier",
+      "repo": "serv8-supplier",
+      "org": "serv-8",
+      "summary": "Supplier and customer relationships: the suppliers, the contracts that underpin a service, and the customers whose feedback closes the loop.",
+      "scopes": [
+        "serv8:supplier:supplier:read",
+        "serv8:supplier:supplier:write"
+      ]
+    },
+    {
+      "slug": "csi",
+      "kind": "service",
+      "name": "Serv8:CSI",
+      "repo": "serv8-csi",
+      "org": "serv-8",
+      "summary": "Continual service improvement: improvement entries with a declared owner and expected benefit, and the optimisation findings that feed them.",
+      "scopes": [
+        "serv8:csi:improvement:read",
+        "serv8:csi:improvement:write"
+      ]
+    },
+    {
+      "slug": "mcp",
+      "kind": "service",
+      "name": "Serv8:MCP",
+      "repo": "serv8-mcp",
+      "org": "serv-8",
+      "summary": "The Model Context Protocol surface: the fleet's operations exposed as tools, each call forwarded to the owning service with the caller's own credential.",
+      "scopes": [
+        "serv8:mcp:tools:read"
+      ]
+    }
+  ],
+  "apps": [],
+  "sdks": [
+    {
+      "slug": "sdk",
+      "kind": "sdk",
+      "name": "Serv8 Rust SDK",
+      "repo": "serv8-sdk",
+      "org": "serv-8",
+      "summary": "The vertical namespace facade, the eleven service contract crates, and the form-time validation plane every service compiles against.",
+      "href": "/docs/sdk/"
+    }
+  ],
+  "showcaseTitle": "Built on the Sentin8 platform",
+  "showcaseLead": "Serv8 contains no platform infrastructure of its own - identity, events, storage, scheduling, and supervision are consumed from the platform.",
+  "showcase": [
+    {
+      "slug": "sentin8",
+      "name": "Sentin8 - the platform",
+      "chip": "sentin8.dev",
+      "accent": "#D4AF37",
+      "summary": "17 services: identity, events, storage, workflows, scheduling - everything serv8 does not rebuild.",
+      "href": "https://sentin8.dev/"
+    }
+  ],
+  "crossrefs": []
+}

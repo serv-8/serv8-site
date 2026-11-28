@@ -1,0 +1,175 @@
+[
+  {
+    "type": "category",
+    "label": "ops",
+    "link": {
+      "type": "doc",
+      "id": "api/ops/serv-8-ops"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/ops/serv-8-ops",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/ops/render-page"
+        },
+        "items": [
+          {
+            "type": "doc",
+            "id": "api/ops/render-page",
+            "label": "`GET v1/admin/ui/{page}`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/availability-targets",
+            "link": {
+              "type": "doc",
+              "id": "api/ops/list-availability-targets"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/ops/list-availability-targets",
+                "label": "`GET v1/availability-targets`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/ops/put-availability-target",
+                "label": "`PUT v1/availability-targets`",
+                "className": "api-method put"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/ops/list-breach-risk",
+            "label": "`GET v1/breach-risk`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/capacity/forecasts",
+            "link": {
+              "type": "doc",
+              "id": "api/ops/decide-forecast"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/ops/decide-forecast",
+                "label": "`POST v1/capacity/forecasts/{id}/decide`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/ops/list-capacity-forecasts",
+                "label": "`GET v1/capacity/forecasts`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/dr-tests",
+            "link": {
+              "type": "doc",
+              "id": "api/ops/record-dr-result"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/ops/record-dr-result",
+                "label": "`POST v1/dr-tests/{id}/result`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/ops/list-dr-tests",
+                "label": "`GET v1/dr-tests`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/ops/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/internal",
+            "link": {
+              "type": "doc",
+              "id": "api/ops/run-capacity-forecast"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/ops/run-capacity-forecast",
+                "label": "`POST v1/internal/capacity-forecast`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/ops/sla-scan",
+                "label": "`POST v1/internal/sla-scan`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/ops/operational-status",
+                "label": "`GET v1/internal/status`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/reports",
+            "link": {
+              "type": "doc",
+              "id": "api/ops/get-report"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/ops/get-report",
+                "label": "`GET v1/reports/{id}`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/ops/create-report",
+                "label": "`POST v1/reports`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/ops/ingest-signal",
+            "label": "`POST v1/signals`",
+            "className": "api-method post"
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

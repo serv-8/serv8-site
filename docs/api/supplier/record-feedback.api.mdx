@@ -1,0 +1,71 @@
+---
+id: record-feedback
+title: "`POST /v1/feedback`"
+description: "One per ticket, so a re-analysis updates rather than duplicating. A negative"
+sidebar_label: "`POST /v1/feedback`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVcFu2zgQ/RVizpITJ43b6pZd7AJ76qLJnhyjHZEjibU0VElKrmD43xdD2bGTYLE91xcL1MzjvDdvRnuIWAco1lARmRL1FjYZGAra2z5ax1DAJybVk1fR6i3FTAWnUHnKkbGdgg1q6A1GCspjbCSuQVZm6FurMVquF+peMdUY7UhP7AmN5VrZoKoW65qMik7FhpSn0DsOtmxJdchYJyzvhrpJ72kkjpliGsk/cbAtcWwnpVsXyCye+Ik/k3beqN6FmM/VqhOtBWTgevIopP4yUIBPwV+eeWfg6ftAIf7mzATFHrTjSBzlEfsjG8dX34KosoegG+pQnuLUExTgym+kI7yW77EhVTozqcp5NV8q/C8Lk4utJyN9mOv+Yg1kEIij7aSGTQa9l/qjpZCKG0J0HXkJfC5hDSF6yzVkwEPbSlblfIcRChiGBPm2thNSpnYNsdqy2/ECDpe3nzny0JXk4QLXuKFs6Q3yvXpOV0E7T6ryrlP5Urq9TPhnpmf85/r/v+5jg21U2rEmz2EBhwQbW4H68yhwaudB3pxljn6gdJAcNyt6c72Uv5cXzY4ik5AD6cHbOEGx3kMgP34owiDOIF+c2lnsvI3Sis1hk0FHsXFiNrEkZNBjbKCAq3F5deE7cdTns/f++IFdLxRedRluK/xwV63e5Xfvl+/zd3erm7y8rXR+oz+ubqvVCitcvXBNcf1C5Z8DOGRguXKpKUcpHxLXhyPXN904vQgK2aRRldHxqGOQZRBVaefzTpqPSqSzmrIUOhIbd1ouc7ikboNCFRvrTd6jj5My1BMbYj3NeSdplKfahij+ldv/a/Zbq4lDEpWxE1L3PeqG8pvFtVAeyYeZzXJxPR8JVId8kfL1708Pj+qye19fi3GxNn6dxXkczkg/4lXfomWRZ/Ct0J0tvYZxKVN78RFpxPLFGvb7EgP949vDQY6/D+RlgjYZjOgtyvKQacmgITTk03BtaYICfp+VzB/leglvBynjzTJ+MWnSIsigPC7xzhnJ8biTPYs7KCB9CSQ7jX0620OLXA9YS+yMKb9/AU71dvk=
+sidebar_class_name: "post api-method"
+info_path: docs/api/supplier/serv-8-supplier
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/feedback`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/feedback"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+One per ticket, so a re-analysis updates rather than duplicating. A negative
+reading is flagged to the responsible manager through the event, never
+silently closed.
+
+Record post-ticket feedback.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./record-feedback.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./record-feedback.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

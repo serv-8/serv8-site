@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for starting a discovery run.","required":["source"],"properties":{"source":{"type":"string","description":"`cloud`, `saas`, `endpoint` or `manual`."}},"title":"DiscoveryStartBody"}}},"required":true}}

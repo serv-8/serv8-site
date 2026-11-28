@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for an autonomy decision.","properties":{"evidence_ref":{"type":["string","null"],"description":"The evidence reference a promotion must carry."}},"title":"TransitionRequest"}}},"required":true}}

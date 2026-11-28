@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for suspending a gate.","required":["reason"],"properties":{"reason":{"type":"string","description":"Why it is paused."}},"title":"SuspendGateRequest"}}},"required":true}}

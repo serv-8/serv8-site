@@ -1,0 +1,72 @@
+---
+id: sla-scan
+title: "`POST /v1/internal/sla-scan`"
+description: "Reads the open tickets from the ticket service, scores each **present"
+sidebar_label: "`POST /v1/internal/sla-scan`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVE2P20YM/SsEjwv5Y3MqdEuLHHpKsdmebKOhR/RqsqOZyZCyVzD83wuOvImzCdA/UB0kgUNyyPceeUalJ8F2g/vC5HrcNdixuOKz+hSxxQemTkB7hpQ5gnr3zCpwKGmo1tkAwuXoHTcgLhUWsGRwd5cLC0fdRpeGwevAUe/uQDhTIeUwwSg+PgEfDuzUHxk4UBbuQP3ADYxZuKhAigzFyzOUdILMZRuv11LsYGAt3jXgAlMRoOp06pPw9QgOHALsOaQTaF9Y+hS6xmK3MY/74KXnuUU+clRIMUyQIhC4ksQKXG7jNj6MsTrNSIE4iktsMGUuZGD92WGLEugfO8EGC38dWfT31E3YntGlqBzVfinn4F0NWn0Rg/mM4noeyP50yowtpv0Xdopv+Xi0ClI3wSGVWo4FdmPg7m1huVhp6llq1tfGb66I47Dngg0eUhlIscUujfvAv7yUxVGoNd+CuAZNcL/Ey6VB9Ros7SdHsXZ9MavB4At32GoZuRokpyhzWe/Wa/v8eJ0lAJeGHFi5phZ2Y/E6Ybs5o2nttzZlaX1ULpFCWyFvN7vLrsGBtU/GRU5i+GXSHltcHe9Xr/4rCbS40mQEPHyn6sML2b1vIFtfGvTxkKr5tc1axscsP8H1/kg+0N4Hr1OVqHHv4+h1asBRJmcH39JL9Tmkwo5Epam0Zi6L70Pzyu2J1N5V3LejAvziwtixgBtF08Bl0XPoYPBxVJYqdiick03THD6TL0CFK9ajmoQmcKljk0/wjqNUICIN1vD7TK7nxbvlGi8NHrnI3O79cj2bDPCB4k3I578+fnqEX0L/+S1sNyPy/9b5r61znWDlF13lQD4a/mMJBuMs+A0e79FUO+OODX4T/a7B3maj3eD5vCfhv0u4XMz8deRiQ7Zr8EjFky0DG6sGe6aOS52/Z56wxT9mshaPVom5h9Eq+mm3/TCSJgdscH/diUPqLKbQyfYlnbDFulEtuq6HajtjoPg00pP5zjnt+RfvKmE7
+sidebar_class_name: "post api-method"
+info_path: docs/api/ops/serv-8-ops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/sla-scan`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/sla-scan"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Reads the open tickets from the ticket service, scores each **present
+commitment** separately using effective elapsed time, upserts one risk row per
+ticket and metric, clears a row whose metric fell below threshold, and
+publishes the event only on a crossing.
+
+Run the breach scan.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./sla-scan.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./sla-scan.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

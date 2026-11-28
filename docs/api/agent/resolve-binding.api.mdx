@@ -1,0 +1,73 @@
+---
+id: resolve-binding
+title: "`GET /v1/bindings/resolve`"
+description: "The domain services call this before a gated write and cache the answer."
+sidebar_label: "`GET /v1/bindings/resolve`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVE1v2zAM/SsEL9sAL0mLHAbvlENR7LJD152aYmFsxhYmSy5FuwsC//eBtrP1C/sBOxmWSPG9p/d0QqUqYX6HexdKF6qE9xmWnApxrboYMMfbmqGMDbkAiaV3BScoyHvQ2iXY8yEKA0FFyiU8ilMGCiUUVNQMWttfemRZbMMGGpeSCxXM08AlINitV+sd1CxTI0HJwZEH0rHdZrF8BqdWHrhnAdqGkg/UeV1swzbccIq+t3agioO+S38mHKJMQDn0TmJoOOgCM4wtCxnDLyXmKNMBP+YuzLAloYaVxdQ5YaCGMcfxdMzQmTAPHcsRX8q1sRIY6zMUfuiccIm5SscZpqLmhjA/oR5bOzCp2LxhuLfi1MaQONn+5Wpln9dXcYY4ZLherV/XfI2vuU+whyHDxEUnTo8jKbvOT/m4mbugLIF8PkuB+d29gWpY62gSVayjLFpjjsv+Ynl2zPLcYbIc4kjOqTd238YBm1m05zivY28DQ8EzTh7t9Ql6FnUF+XxcO8ROlDlAK7HglCA+BpaUTc4atT4DGd2jNTsB6jSG2BzBU1myZOet0aXguaxYwJx0fGFtKGJInddkHvGu4JDYGM33v2nN1R8vFyvTv2dJE5mLxWpaamPShsKTlt311S28pdfupSQnLGJQ0+p/Dd1seuVfumw9uWCSdeKN++SsO+wvMPv7GmXnaNq7VMekVnI67Snxd/HDYMtTDs3QpUu09xa3A/nE/9D3/c2czA/wLLBvIvzJxyfZ78l3VoMWj57E2cgxLk/Scn11i8PwG91v3Oc=
+sidebar_class_name: "get api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/bindings/resolve`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/bindings/resolve"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The domain services call this before a gated write and cache the answer.
+A missing binding is a `404` here and a denial at the caller; it is never a
+default.
+
+Resolve an agent's binding for this environment.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./resolve-binding.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./resolve-binding.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./resolve-binding.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

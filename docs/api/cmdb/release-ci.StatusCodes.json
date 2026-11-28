@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Isolation lifted"},"404":{"description":"No such CI"},"409":{"description":"The CI is not isolated"}}}

@@ -1,0 +1,74 @@
+---
+id: decide-drift
+title: "`POST /v1/drift/{id}/decide`"
+description: "Acceptance applies the observed state to the recorded item with a revision"
+sidebar_label: "`POST /v1/drift/{id}/decide`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1v2zgQ/SvEnLYAaztFDwvd2mQL7GE/kGaxB9toRuRYYiuRLDlyIhj674uhlKaug/6C9UXykJx5fPPm6QSMTYZqC9ZlE46URthrsJRNcpFd8FDBO2MoMnpDCmPsHGXFLalQZ0pHsiozMikOJZrIhGTJKsfUqwfHrUKV6OiyC37n66GPK3VLn8lIdmVa9A1l5QO3zjcrddeSsmTKduWyQubk6oHJalWTwSGTQmWTO/DOH5y3zjeqIzzK8z5E8velahhYofLYk1Xt0GNJRo9ouBsL0Ow68rzg3fkZSFmxlF3j1SGk2tm82vmdvyHj7LfCaqm7Ag0hUkK5yu8WKrBl36eyCzRETNgTUxKKTyBooAJnQYMTZiNyCz/S/WG5VNmW6OvgElmoOA2kIZuWeoTqBDxGSZY5Od+AhkNIPTJUMAzOwjTt58OU+X2wo5wwwTN5ltfSR1Nwrz9nKXu6TB1q6dIFPulQHewoBJVWFbQvUPOMfQtYNCTaikkoY0e5AJnjz0XrEDpCf1H135a4pfSS8kQlNkQmu4Jp0sCOO0l1I4BuFi0VEiZZPqe0BHIMPs+A3mw28jgvPrffwqTh7ebt5fqfQYnyni4/y55bl1VphYZMZkiOxyIDAf9rZXpbV4WzalYNVNu9dK0nboOIKYY8i4hbqGB9vFqX7euTs9N6OaNB2nf73OjfHrGPcv1nbpdrOn8IheiFno8FxvUfN+8vyL4O/uCaYRZ2meSslTTIKkuRvCVvRkW2oaxVHQYvA88Jj5QydopblMGKIXFWnAY/K00rEwQbk6ecFXqr6kT4RUY1k8wKUzfqsvDNjsqAeuM6N4MpuWMKdjCUnwjPKuGiDvTnk/3kMCLIzhnyuXCzjOK7iKal129WG+mtwJ8JuFpt5pD0oEf/3ZH7v//6eKde7Mb9j0R+N3P/u+jPXHQZfqZHXscOnRfuh9QJhbP+t3C8EnoXZ62KOy5DsNfQyqxUWzidasz0T+qmScJfB/miVdu9hiMmh7Uof3uSr528W6gO2GX6Sdt+uV3s4pU6M+YXES9B9CNIwW6Qf6DhC42z70/7SUNLaCkVHPPC9Vzt9Z0cfz54YdJn7iAyBA31Yu59EAeBhA/ivPgwFw7lRsXYSuwEHfpmwEb2zjnl9x9sytJi
+sidebar_class_name: "post api-method"
+info_path: docs/api/cmdb/serv-8-cmdb
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/drift/{id}/decide`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/drift/{id}/decide"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Acceptance applies the observed state to the recorded item with a revision
+bump. Rejection changes nothing. The decision is attributed, because a drift
+finding leaving `open` without a named human is exactly the silent record
+change the design forbids.
+
+Decide a drift finding.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./decide-drift.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./decide-drift.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./decide-drift.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

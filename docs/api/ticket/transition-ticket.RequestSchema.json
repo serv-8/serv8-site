@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for a state transition.","required":["to"],"properties":{"resolution_code":{"type":["string","null"],"description":"The resolution code, required to resolve."},"to":{"type":"string","description":"The target state."}},"title":"TransitionBody"}}},"required":true}}

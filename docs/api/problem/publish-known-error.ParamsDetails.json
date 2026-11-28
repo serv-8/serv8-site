@@ -1,0 +1,1 @@
+{"parameters":[{"name":"id","in":"path","description":"Known error id","required":true,"schema":{"type":"string","format":"uuid"}}]}

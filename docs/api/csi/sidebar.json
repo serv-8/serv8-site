@@ -1,0 +1,117 @@
+[
+  {
+    "type": "category",
+    "label": "csi",
+    "link": {
+      "type": "doc",
+      "id": "api/csi/serv-8-csi"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/csi/serv-8-csi",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/csi/render-page"
+        },
+        "items": [
+          {
+            "type": "doc",
+            "id": "api/csi/render-page",
+            "label": "`GET v1/admin/ui/{page}`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/findings",
+            "link": {
+              "type": "doc",
+              "id": "api/csi/promote-finding"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/csi/promote-finding",
+                "label": "`POST v1/findings/{id}/promote`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/csi/list-findings",
+                "label": "`GET v1/findings`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/csi/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/improvements",
+            "link": {
+              "type": "doc",
+              "id": "api/csi/complete-improvement"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/csi/complete-improvement",
+                "label": "`POST v1/improvements/{id}/complete`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/csi/list-improvements",
+                "label": "`GET v1/improvements`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/csi/create-improvement",
+                "label": "`POST v1/improvements`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/internal",
+            "link": {
+              "type": "doc",
+              "id": "api/csi/run-scan"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/csi/run-scan",
+                "label": "`POST v1/internal/scan`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/csi/operational-status",
+                "label": "`GET v1/internal/status`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

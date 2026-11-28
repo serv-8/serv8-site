@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Claimed"},"409":{"description":"Already claimed, decided, or not parked"}}}

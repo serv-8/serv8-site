@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "specPath": "openapi/agent-spec.json",
+    "outputDir": "docs/api/agent",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "catalog": {
+    "specPath": "openapi/catalog-spec.json",
+    "outputDir": "docs/api/catalog",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "ticket": {
+    "specPath": "openapi/ticket-spec.json",
+    "outputDir": "docs/api/ticket",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "problem": {
+    "specPath": "openapi/problem-spec.json",
+    "outputDir": "docs/api/problem",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "cmdb": {
+    "specPath": "openapi/cmdb-spec.json",
+    "outputDir": "docs/api/cmdb",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "change": {
+    "specPath": "openapi/change-spec.json",
+    "outputDir": "docs/api/change",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "secops": {
+    "specPath": "openapi/secops-spec.json",
+    "outputDir": "docs/api/secops",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "ops": {
+    "specPath": "openapi/ops-spec.json",
+    "outputDir": "docs/api/ops",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "supplier": {
+    "specPath": "openapi/supplier-spec.json",
+    "outputDir": "docs/api/supplier",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "csi": {
+    "specPath": "openapi/csi-spec.json",
+    "outputDir": "docs/api/csi",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  },
+  "mcp": {
+    "specPath": "openapi/mcp-spec.json",
+    "outputDir": "docs/api/mcp",
+    "sidebarOptions": {
+      "groupPathsBy": "tag",
+      "categoryLinkSource": "info"
+    }
+  }
+}

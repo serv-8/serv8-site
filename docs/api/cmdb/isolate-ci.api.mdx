@@ -1,0 +1,78 @@
+---
+id: isolate-ci
+title: "`POST /v1/cis/{id}/isolate`"
+description: "A declared action for the security plane: the CI is flagged as isolated with"
+sidebar_label: "`POST /v1/cis/{id}/isolate`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1v4zYQ/SuDObWAYieLPbTqKZv2kEM/sJuiB9vYpcmRxEQitRzKXsHQfy+GlOMkNto/sL5YooZvvt68OWBUNWO5Qsu+VdF6h5sCDbEOtk+vJd6CId2qQAaUljOofIDYEDDpIdg4Qt8qR2U6u7sHy1C1qq7lAkNGJgN7G5u1ExvaWUNOE8RGRXgcONrKkgEbC1DOAO0ojKC946GjAIGUsa4+wjMRy/PaiZcFPLxEtAwKAlUU0qugOYEDBTqQIRetauEqYXW+IxdBubV7Th+C34NWIVgSpCcaizkciYIC+CrH8fuvH6DxrWGwcbF2a3f/DGE8MTgfIVC0gea4F3A7H0ii1EmotXcEVfBdsglUW44SqzNrp5UTDO07gq3ST7+AcqdiykXLwNG2LQTSPhgyxfxuXcKrg+qbIqPlDzvLdttSAfvG6kYA9tKBliIndLcjjrbOaTDR69wIlOSBBfqeQjK6N1jO3KHP2mKBvQqqo0hBaHVApzoSE4MFWmFTr2KDbykmpBGLQF8HKRCWMQxUIOuGOoXlAePYCw7HYF2NBVY+dCpiicNgDU7TJl8mjh+8GeWG9i6Si/Ko+r61OgW8fGTxeDiH9ttH0vEsNGHX1psxkX6miaufK3GKeIVHEn4OVKVPivM89UEKFi2x+HtldiG1c/+X5yUNATwzt4DteGL+AqfnCP7Xxz/N+GJ2tyQJHpm2wGkqMNrYCsBMhFTjaZrediwdcO8d51TfXV/L33mzZ3AJ8v0lm1dZn8b5NJinYc4Y788x/vDAg27g7j6b/HzZTU76OJk+gGpl1McXQU4FHqUukZop7H4qdWe2pbblbIflaiM07Cg2Xsai9xzTQMQGS1zubpba8vJgzbQ8XilQ6PjxRNzfvqmul0q/pcmpdcemHk8mGazKpy7PXfqU4hOJOp807ypbD3l6kw5xAcIOA4Z6cuJyBDI1cQFbPzhDBmJQOwqs2kzAQL0PkSGGwemZe9pL3JEcMSfV3QZST36IwCSSEKkds7gby9rPiqq907a1OZiE3QdvBk0MlXUi+gxBxYZk3ygHbFtR7Kx3oBvlamIZw9ZqcpzqNivOba90Q1fvFtdSIQk/F+BmcZ2PpD2dci+ufPnrz08PcKlRX97W8YW8fN+P3/fj2/04y22kb3HZt8o6IdwQWiFO1oMV7m6wQG0ZCyzzepxFYVNgI9JRrvBw2Cqmv0M7TXL8daAgCrQpcKeCVVuZ9tUBjWV5NlhWqmX6D67+8HHW6x/huHMvxjofKjei+GoHecMCn2jM23zaTAU2qeUphPzhLju6epDrp4tn+/eVTsrUYYHbeW933sidoPYidmqfHfuUTFoq6eyArXL1oGqxzZjy+xdOC8cQ
+sidebar_class_name: "post api-method"
+info_path: docs/api/cmdb/serv-8-cmdb
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/cis/{id}/isolate`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/cis/{id}/isolate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A declared action for the security plane: the CI is flagged as isolated with
+the evidence that justified it, and every consumer reading the CI sees the
+flag. The evidence is a reference and never a credential - the moment an
+isolation row carries a key, every reader of the CMDB holds it.
+
+Isolation does not retire the CI. A retired item is gone from the register and
+cannot come back; an isolated one is still recorded, still in the graph, and
+still visible, which is what lets an investigation see it.
+
+Isolate a CI.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./isolate-ci.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./isolate-ci.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./isolate-ci.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

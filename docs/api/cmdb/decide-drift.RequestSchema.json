@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for deciding a drift finding.","required":["accept"],"properties":{"accept":{"type":"boolean","description":"Whether the observed state is adopted."}},"title":"DriftDecisionBody"}}},"required":true}}

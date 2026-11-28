@@ -1,0 +1,1 @@
+{"responses":{"201":{"description":"Declared"},"409":{"description":"A declaration is already open for this service"}}}

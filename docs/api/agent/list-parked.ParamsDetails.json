@@ -1,0 +1,1 @@
+{"parameters":[{"name":"claimed_by","in":"query","description":"Restrict to one claimer","required":false,"schema":{"type":"string"}},{"name":"overdue_only","in":"query","description":"Overdue only","required":false,"schema":{"type":"boolean"}},{"name":"limit","in":"query","description":"Page size, clamped","required":false,"schema":{"type":"integer","format":"int64"}}]}

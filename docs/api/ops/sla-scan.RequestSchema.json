@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for the scheduled breach scan.","properties":{"threshold":{"type":"number","format":"double","description":"The escalation threshold, 0 to 1."}},"title":"ScanBody"}}},"required":true}}

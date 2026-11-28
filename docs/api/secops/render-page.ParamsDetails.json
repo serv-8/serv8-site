@@ -1,0 +1,1 @@
+{"parameters":[{"name":"page","in":"path","description":"Page route","required":true,"schema":{"type":"string"}}]}

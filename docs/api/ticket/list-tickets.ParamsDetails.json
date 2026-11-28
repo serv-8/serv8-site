@@ -1,0 +1,1 @@
+{"parameters":[{"name":"state","in":"query","description":"State filter","required":false,"schema":{"type":"string"}},{"name":"limit","in":"query","description":"Page size","required":false,"schema":{"type":"integer","format":"int64"}}]}

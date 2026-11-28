@@ -1,0 +1,73 @@
+---
+id: transition-ticket
+title: "`POST /v1/incidents/{id}/transition`"
+description: "The closed transition set is enforced here and in storage. Reopening a"
+sidebar_label: "`POST /v1/incidents/{id}/transition`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVcFu40YM/RWCpxZQbCfoodVtW/Swh6JFNj05xi49Q0uTjGa0M5QTw9C/FxwpsRMH+wP1xRI1JB8fHzlHFGoy1msUZx5ZMm4qtJxNcr24GLDGu5bB+JjZgiQK2akdMgu4DBx2MRm20HJioGDBBcgSEzW8gFuOPQcXGqD7MCVQJ4ItZfYuMCTOLDVIWx6jH0pw46N5VINQklzCEvSUM9v7YJls8XUZjGdKbCGRtJxAWgqQWMgFtkCaqefUUeAgsE1Mpl3ch/vwV9wzEMyIpE1xaNoCwrsdm4PxvMAKY8+JFNBnizWeiv86OWKFPSXqWDgphUcM1DHW6CxW6JS7nqTFC0JnIvRU4u+DS2yxljRwhdm03BHWR5RDr7GyJBcarHAXU0eCNQ6DsziOm8mZs/we7UE9TAzCQfSR+t47U7AvH7JmPV6GjtsHNnIJr2XYRnuAXUxAkIWEzzq/eIN6jRJVMn1SssRx1gSnVn410fIp5/pUTxi8/1hs50KIlit4SQcSp497XuBYaeoPiLoMKJQalqmSBY7q6cSr091rWYXEUb+9bUkx5D6GPJV2s1rp37skr2HYKrBfVr9dHvrsPTfkz6gsR29uLo9+OucgMFtV8jtaSh2ZzZCcHIr6Mqf9r/WkzdoF4ywHqYfekij1G5VMx9JGVXMf8yRgabHG5f56+eKRl0dnx+UZzApVQ7cntf35TF3v+cNWnxqh7Xl5G3UgdlO/Zu6/FLh3L6P0jqwZTJl9LcwZhlnv0FGghjutDmIXnGkpBPbggtAjw5OTtvBVTnO6ImsT5wyJG6eGqoz6vNNeJ16tiRlcsNxzKNnLIsrw1MbMYIYsseN01bK3IK4rK4ifjR8s2woaErbwlJxwrgrwjh5igldidXS8MxxyoW7eFp96Mi1f3SxWytKeU54ouF6sJpO2qqNw5vLtn7+/3MEPm/btPaVn++F/vNLnZSH8LMvekyszOCSv/EyzsMb9dVnfM7FYYV1W9dlAbCpsdX7qNR6PWvi/yY+jmr8PnHQaNxXuKTnaqtTXR7Qu67PFekc+8w9689PtvH9+hvOL4kPgs5HCATWfH/QNK3zkw3QNjZuxwpbJciowpg9/TMmu7tT95HhxabxZGCo5rHA7XzbdNOyJnvQ+oKcpcSwFTXeA2o7oKTQDNXp2iqm//wBt+fpY
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/incidents/{id}/transition`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/incidents/{id}/transition"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The closed transition set is enforced here and in storage. Reopening a
+ticket is a baseline reset: the resolution clock restarts and a passed
+deadline is cleared rather than retained as a permanent breach.
+
+Move a ticket through the lifecycle.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./transition-ticket.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./transition-ticket.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./transition-ticket.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

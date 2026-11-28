@@ -1,0 +1,72 @@
+---
+id: resolve-case
+title: "`POST /v1/security-incidents/{id}/resolve`"
+description: "The state and the verdict are written in one act: a case is never resolved"
+sidebar_label: "`POST /v1/security-incidents/{id}/resolve`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVU1v2zgQ/SvEnLaAbCdO4ra6tcEe9tRFkj05RjwmRxFbiVTJkR3D0H9fDCVHcR0Ue12dpBHn682bxwMwPkfIl6AxUoRVBoaiDrZh6x3k8FCSioxMCp1RXJLaUjBWs8JAahcsMzllnfKOFGrOFSoJpWxUjrYUVKDoqy2ZR7ezXPqWFR5jZCno6+foE4nVhgofqHdvpZrpo3t0t97pqjV0TCMxleV4jDGFDHxDAcXjLwM5DPmf5Dhk0GDAmpiCdH0AhzVBDtZABlYabpBL+BWF29SRnAn0s7WBDOQcWsog6pJqhPwAvG8kUuRg3TNkUPhQI0MObWsNdN2qd6bIX73Zi4f2jsmxvGLTVFanomffo+Q8nIf2m++k+aw4GdHGm70qfFC6x8e65wGh6UnRSxhwkkk3QZBiS1GSmLYvgWKC6smaMfVybMu1VSXOp+29V1OaD5c2Jm6M4TN1rCdVjOMvM06xy14rfQfb02RrGcVT46Nlu6V1ptYFVvHUYp2RodfWISeD55LCWvmg1mP+9RS6LgO2XEm+u546Mv00s05+njIgGWLjXexRnF9cJDBP6TOQ1khb1xefz0+84mWjwioQmv1xlIPXfH7u9eUd6JQjMjFtah+Q30Cfuouk22B5n/gfKWw/5ZG0b2JunbaGHOfau8KGGvLlSnhbE5dedqnxkdMOcQk5zLaXs2OwydE3zg7WdLNh6yADofPdSPw/X7BuBN33GQdXBX66KRbXk5uPlx8n1zeL+WRzVejJXH9eXBWLBRa4gDfkOJKik/0tfGLLML771Ns96W9NPCPN/VB4QknwQlaRRB2Y1K6kQG8wjKoIvlY7OWRZcRscGSVaxl5tKFM7H34oy1THXtNktdG6mhyLKlrvhhS9vtEL6ZZ79eoVMZD2wZBR2DTBb7GSva2sJhcTVoNOfWlQlzSZTy+GDYl9N5fTi94kE6rRvXFZ//3t/kH9h1mtf8XojUL9L++BQTWYXnjWVGidANSGSjrrKbyE7SWMGzECAxnkg973PF5lUAr58yUcDhuM9E+ouk7MP1sKskurDLYYLG6Ee8sDGBvl3UCe1Og32P5xN0jKBzVeNO8WPxjR7WUFsGrlCzL4Qfv+EutWXQYloaGQiuh/3PapJg/iPjqeXTonuy60gQw2w2VVeyM+AXeCCu76xD61k5Qv2Q5QoXtu8VnO9jHl+Rcshuz3
+sidebar_class_name: "post api-method"
+info_path: docs/api/secops/serv-8-secops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/security-incidents/{id}/resolve`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/security-incidents/{id}/resolve"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The state and the verdict are written in one act: a case is never resolved
+without a verdict, and a verdict is never set before resolution.
+
+Conclude a case with its verdict.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./resolve-case.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./resolve-case.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./resolve-case.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

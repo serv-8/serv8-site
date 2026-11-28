@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Resolved"},"202":{"description":"Parked for approval"},"403":{"description":"The gate refused the write"}}}

@@ -1,0 +1,74 @@
+---
+id: retire-item
+title: "`POST /v1/items/{id}/retire`"
+description: "The checks run in order of how cheaply they can be resolved, and the first"
+sidebar_label: "`POST /v1/items/{id}/retire`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk2P4zYM/SuELm0Bbya73Ratb9Neupe2mN2eJoMJI9GxdmTJK9LJBIH/e0HZk/nItGiBHntKYJHi4yP5qKMR3LKpr40X6tjcVMYR2+x78Sma2nxqCWxL9o4hDxF8hJQdZUgNtGmvR9iHA0hLB7AYYUOQiVPYkasAo9MTaHxmWcVNSPaOMniGTH3KQg5SBC8MaR8XoLFYUAia4HuGFMMBsBHKgCGAtJkIemSuVlGBRALJGBmtgoW9l7aES4Ns0j3ktK+AEyDYFHnoKEOkHWVgIl7FtWZcZxKfya2hSRlQwVAH0qIoShYfAgTPQm6xiqt4Vaz1RhQMaTvQ5DCB1NgTSJsT8xumvPP2xJ8iX5jKpJ4yKuIPztRmAnCr15jK9JixI6GsNTmaiB2Z2nhnKuO1HD1Ka17W6INCKDaZvgyajqklD1QZti11aOqjkUOvN7FkH7emMk3KHYqpzTB4Z8bxRp25T5GJ1f7dcqk/rwSaGTNjZd4v358b/ZqAB9sWYiajH8+NLqE0g49bLY7zpYB071nYVMamKBRF3bDvg7eFrovPrL7H86zS5jNZOeNF+2mT3EEhDzmSg31LEXBOoaMoUy82A5NbPOPv2lDOKZc7BX3Qyeizlk78xND8/Sy1EvUsuQq4pxC04wfRUC+hPw1tkyNtlH2kXOgYopowdn2gcyTF/JUan+NiwU0gUAdt4uCVgk3GaFvSeVtowaZwj/f5KLQtQE5N46N8//4swi9pDx1G5dum7HiioYzFI+Oae+ej74bO1MvxIct/Bn8eqDKfaR+53H0iew5bkpi5erwWc8aDjlHRubNw48t4l7BJQ3TkYLpKFe9ZNO8oim88ZS7acPlgmFHaogYYi8e+TYGKitQnhSla1aQhQztEl7UteoqrKN7ekTC4RAwxCUQi99zwSVyVY5z6F8NJbldxUpiUv2KIdC/QpR1pp0sqYSaRVNq/KspbsMHO035hxrEy4kWpM1enov00KbeyNI3Fv+22uqh1aqCo7m2LfKtIbh11GN26evI9+B3dIjMJr1cx5SdHKvQ7ulV5yGiF13+F92oaaTOOev7d8ttXFChq6lrIk0ynIbhCuk2x8bkrPBXxLmGY7JC9HIoyq9MP9bwG6ierxNTXN6qmHUmbVOD7xFKUXVpTm4vd24vSghdH78aL2UfVvUmF1TmXj+X+n6f7X2XXUePjJJx9wEh1gXtK5mFBVVMWqeu8KDU8TQ+KoG21I7xMJoJ5Sw/HFnM+TJ99R7DDMBBPdsQWQxFkyEPQrw9rnlvUBrUYKDrMDLptD+AIXfCxdKBNXT/o3pc2p2HbqhoEbylymdV53132aFt6826x1I7bUeYp7beL5fRJOe0wPnFZ//7bx0/wKrvrl/QdHxfM/++b//59MwuD0L1c9AF91IoNuazKaQquze7tSYorU89vlzIKN5VpdWLqa3M8bpDpjxzGUT9/GSjr8N1UZofZq7aUUXSe9b8zdYOB6W+K/fXVvGS/gcc306twH5ZG1JVRut/UxlTmjg7Te2y8GSvTEjrdXdfH+eDSWurlicvZ8+WZNGjPmnH8E0o3Db4=
+sidebar_class_name: "post api-method"
+info_path: docs/api/catalog/serv-8-catalog
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/items/{id}/retire`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/items/{id}/retire"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The checks run in order of how cheaply they can be resolved, and the first
+blocker is reported on its own. The state flips only after all three pass,
+in one transaction with the outbox row, so a consumer never sees
+`item:retired` for an item that is still listed.
+
+Retire a catalogue item after the three cross-service checks pass.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./retire-item.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./retire-item.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./retire-item.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

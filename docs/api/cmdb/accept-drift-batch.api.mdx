@@ -1,0 +1,73 @@
+---
+id: accept-drift-batch
+title: "`POST /v1/drift/accept-batch`"
+description: "There is no accept-all action and this endpoint is not one secretly: the"
+sidebar_label: "`POST /v1/drift/accept-batch`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1zGzcM/SsYnFfyRxwl3VuSttMcOu0kzvRge2KIxGoZ75IbEmtlR6P/3gEp2bLjJD300EN10Q4JAo8PDwA3KLRKWF+gja4RvKrQcjLRDeKCxxrPW44MLoEPQMbwIDPqOiCj+0DegrQuAXs7BOelWAoEz5DYRJZuqkFavvSGuo4jeOo5Ad9ynKBx3jq/AifQUoIuhBu2QFLpCViSmFYdLsPoLdsqh6NLvz9GXWSyE1g2zrJV08hDiMIWIknLEaQlD+GW4zo6EfZzeHUXVVqSS1/w+ABv3qqDdOOGgS2snbQZRWRKwVewZENj4h0JOTxc9y4l51fXe5+XvmfyCUxk2tlENiHaHVN3XEqbEYRiycpAE0M/v/SX/lWOALS/946I0EDO0T5WmmOFYeBImoq3Fmss2D5ms4/5FFYY+fPISV4HO2G9QRO8sBf9pGHonMnHjz4lTfcGk2m5J/2SaWCsMSw/sRF8QhewDHaCJsQDqAUBecPzXWgX2aq+dqg/OptUZUNU6OI4aazDzfvQFCNNWKET7g/Xk0TnV1hhE2JPgjWOo7O4fQrjnizluoCrgEnp9AwEn0a74p69zHG7rVCcdBrhtXJX8pB52+rm/W0kjpwX0hB8Klc4PT7Wv4cIsh8YYjCcElus/k36I6exE9XFP+G/7GQMO41/nYY7m/v4zguvOB6S7bwszr5C9FtYQ09+grWKfO9JUfTOu37ssT7e3sf+cZa/cfOH9QtrKg1nH7A0iXU7fVt/eUOL+ns6/LHcvqO2OW7vYjzh5+G5v9pJy18v0nEjQF3w/FCO7wtpvxbvPxJ6piUn4WF/rB43tW9q/l1Wlqp+W+HZU8I+P+zP3A8yQYggIUBHccXZcWIzRicT1hcbTBxvX9amt8s6t6e6gML64mp7VWHP0gZtYUNImvOBpMUaj25PjrL50W727Jua1su7+8b2yxfqB73Fo1Zygc8aevm8WZzNnr84eTE7e744nS2fNWZ2an5aPGsWC2pogVfbCp1vQk7WnvMM+M3vP7/+KmNvgm/caiyNF7JuK9AkW7A8sLfszQRsV5yqu8qUSLccE3UlQWVQJZA4+tIDKjBBLyHsOaUs42VkugmjQOKBIgl3U9G3dcmEPEJ1vHjjOlfAZN9DDHY0nO41cTgNk+vYy34umZb8ivMs6ZxhnzKJOhS11gYyLc9O58eqOYVfCDiZH5clzVZP/uDI9Z9/vD+Hp/N2/ZjJg2n0/0Pjv/3Q2PUw4S9yNHTkvKZ/jJ0msRTrBd6eaILzO7LCBwV7VWGrhV1f4GazpMQfYrfd6vLnkaN2iKsKbyk6WnalJ1TYMlmOuXnc8FTKTrUyO1coat6NeX48HqPban+iXPC7toe9R6WLFS53L6U+aH/CSGudGLTGGvOLS0/naZHXNtiRX420UtviU39/A0xB+dU=
+sidebar_class_name: "post api-method"
+info_path: docs/api/cmdb/serv-8-cmdb
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/drift/accept-batch`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/drift/accept-batch"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+There is no accept-all action and this endpoint is not one secretly: the
+caller names every finding it has looked at, the batch is bounded, and a
+finding already decided is reported rather than overwritten. A finding that
+names no CI is skipped with the reason, because accepting a `missing` finding
+means creating a record and there is nothing to create it from.
+
+Accept a bounded batch of drift findings.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./accept-drift-batch.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./accept-drift-batch.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

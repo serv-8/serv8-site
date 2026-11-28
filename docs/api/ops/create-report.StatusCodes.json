@@ -1,0 +1,1 @@
+{"responses":{"201":{"description":"Published"},"400":{"description":"Malformed period or dates"},"409":{"description":"A report already exists for this period"}}}

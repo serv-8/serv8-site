@@ -1,0 +1,78 @@
+---
+id: create-link
+title: "`POST /v1/incidents/{id}/links`"
+description: "The target is validated by asking its owner, never by a join. A join would"
+sidebar_label: "`POST /v1/incidents/{id}/links`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVktv20YQ/iuDvaQFKPkRx0l5c4MeAhRtkEcvtmGNdofiWuQuM7uULAj878HsUo4UuQkQ9FK0PpjUcHYe3zeP3aqIi6DKa9VYtwzqtlCGgmbbReudKtWHmiAiLyiCDbDCxhqMZGC+AQxL6xZgYwC/dsQFOFoRp09w762bwlV6wtr3jblxc4IKQyQGdCYLQfu+awiiuFl7CLqmFkOZBVYvKUIgXllN44EQfSemxDXO5agHdGFNDJVnQOjYzxtqQRKC3jUUQrK2k4/mnoXR2Y2rsevIkRFTcwIm1LWYnt64G3e1Sz/WGEGjcz6KlvaustySEVyYqj6QAcZYE4uqk0CZjGCQIrEB8MbpBm2bTUlMTNqzAXqwIYYiwYKQdZyfe7MBXZNeZicIc/ZLcjeOqSImJ5igjYJETp0Jjbj3ENl24IUNG1Mav0sMuINUMNs5F+4yn86n6EeApqpQviNGqYQ3RpVKM2GkO0lHFapDxpYisZTPVjlsSZXKGlUoK5XTYazVUTll/0mL6VNvmYwqI/dUqEyHKrcqbjqxFSJbt1CFqjy3GFWp+t4aNQy3+TCF+Ks3GzmhvYvkorxi1zVWp6hP7oN43R6b9vN70vE4vJogwS54pnRTmSUGpwch54Yhc7e0TpIZf1kjLdSxABctBXH55dN3U3sqHqYmdVym61kAa8hFW1niqRqKgziecHBocDZ2wayAma7RLSi9Wflv+gwczcAzzDpkcnE2VcNQqGhjI2ZfpxKQYkrID/LtkMckCJ13IWd/fnomj8MwUjXmhEiy/ofoG1sNc8NfvX0D9ND5QEG64Cv6Etq5He7sHoPf5/NHiUyxsV/vs/bvLYp98H4ohXEUWZmmjXeLANEfFptUyV+W1lJmQ6EuTk+PK+mjWzq/dhnclG7SvDjW/MND6HU9+k1q5+fHajumHsEF4ymATP00pgvB4REVqTQbHm0OhQqke7Zxk4aijNJXZf66e6zZRlLl9a2MsZZi7WW2dj7ENFRjrUp1sjo7sU4nUsPJ1prhJO/nQklPvPsy/H57wLYTtA7mjHpe4asX1eXF5MXLs5eTixeX55P580pPzvUvl8+ry0us8PKrmn8kb5ABXvnE6sjE+5RHHt5HZL4ZA03ra7esx/kMLTpcUEsuluBbZ6W+HDVgXcQlwdrGOq2ipE08QWNYNjbTwoqgSK2sGy/rtbEV6Y1uSKRMBNYZ6sgl77rxehlgXftAoPsQfUs8qakxEG1LskHpQTe9IVPAInVPomLcuy3ee4ZH0KcJHU0uJGzH7XbVoa5pcj49FZRWxCFDcDY9zSKhsUW3d2T29s/3H+DvCJ19jebeKvv/7vWfvnuNEzXSQzzpGrRO6qvnRmokj4lrtTpLt62xrlShysdVlu7ytUyV8lptt3MM9JGbYRDxp55YBtRtoVbIVvBO48rYIO9GlRU2gb5Rmj+9G1fpz7B/pXsy5lGIbqPEX9PLL1WoJW3yhXG4HQpVJ/xSGPnD6+xs8kGOfzl4dD8Yit2JK62pi9/U3R+50piqUPPxCtl6I2cY13JTwHUO0qfk095Psq1q0C16XIhutil/nwFFTaOH
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/incidents/{id}/links`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/incidents/{id}/links"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The target is validated by asking its owner, never by a join. A join would
+be faster and would couple the two schemas: the ticket service would stop
+being able to answer for a problem link unless the problem service's schema
+happened to be reachable.
+
+A target that cannot be confirmed is refused rather than stored. A link is a
+claim that the record exists, and a claim nobody checked is a broken
+reference waiting for a reader to trip over it.
+
+Link a ticket to a record owned by another service.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./create-link.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-link.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-link.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

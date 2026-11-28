@@ -1,0 +1,169 @@
+[
+  {
+    "type": "category",
+    "label": "problem",
+    "link": {
+      "type": "doc",
+      "id": "api/problem/serv-8-problem"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/problem/serv-8-problem",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/problem/render-page"
+        },
+        "items": [
+          {
+            "type": "doc",
+            "id": "api/problem/render-page",
+            "label": "`GET v1/admin/ui/{page}`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/clusters",
+            "link": {
+              "type": "doc",
+              "id": "api/problem/promote-cluster"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/problem/promote-cluster",
+                "label": "`POST v1/clusters/{id}/promote`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/problem/list-clusters",
+                "label": "`GET v1/clusters`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/problem/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/internal",
+            "link": {
+              "type": "doc",
+              "id": "api/problem/advance-reembed"
+            },
+            "items": [
+              {
+                "type": "category",
+                "label": "v1/internal/reembed",
+                "link": {
+                  "type": "doc",
+                  "id": "api/problem/advance-reembed"
+                },
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "api/problem/advance-reembed",
+                    "label": "`POST v1/internal/reembed/advance`",
+                    "className": "api-method post"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "api/problem/reembed-progress",
+                    "label": "`GET v1/internal/reembed`",
+                    "className": "api-method get"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "api/problem/start-reembed",
+                    "label": "`POST v1/internal/reembed`",
+                    "className": "api-method post"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "type": "doc",
+                "id": "api/problem/operational-status",
+                "label": "`GET v1/internal/status`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/known-errors",
+            "link": {
+              "type": "doc",
+              "id": "api/problem/publish-known-error"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/problem/publish-known-error",
+                "label": "`POST v1/known-errors/{id}/publish`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/problem/lookup-known-error",
+                "label": "`POST v1/known-errors/lookup`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/problem/match-known-error",
+                "label": "`POST v1/known-errors/match`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/problem/draft-known-error",
+                "label": "`POST v1/known-errors`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "category",
+            "label": "v1/problems",
+            "link": {
+              "type": "doc",
+              "id": "api/problem/confirm-problem"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/problem/confirm-problem",
+                "label": "`POST v1/problems/{id}/confirm`",
+                "className": "api-method post"
+              },
+              {
+                "type": "doc",
+                "id": "api/problem/list-problems",
+                "label": "`GET v1/problems`",
+                "className": "api-method get"
+              }
+            ],
+            "collapsed": true
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

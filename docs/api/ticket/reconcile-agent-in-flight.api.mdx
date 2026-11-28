@@ -1,0 +1,69 @@
+---
+id: reconcile-agent-in-flight
+title: "`POST /v1/internal/reconcile-agent-in-flight`"
+description: "This is the only corrector of a stale flag (`DESIGN.md` section 8 invariant"
+sidebar_label: "`POST /v1/internal/reconcile-agent-in-flight`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1vIzcM/SuETi0wdpJFUWzntmiLNpe22KQnO0hoiWMp0VATieNZw/B/L6jJd1qg6KWX9cU2IfHxPfJRByO4LaZdmUw2sQ0xoITE5qoxjorNYah/W3PpQ4FQQDxB4rgHm3ImKylD6gChCEaCLuIWvrn56eeL819+W/buBgpZzQAfIfAOc0CWNZ/98O0SPoFHdpEy9GMR4CRgI2GGIC1gJ5QBQUJPaRTAp8MWWY8KxQhrI57WnEcGF8itDXQ59XMYNBoKlJimtWkA2cF2pFICb2HKibeQuNIpSt1BEcJYCa5Zgr0jmbNhzSQeRdPhRsuRBF3gUPwSLj3BbdrMuakoD68QCwhSlVpzTOmuAAr4NEFUZIWtWnksUCQl18Dkg/XPEhN0aOWVsmvGOOG+1FvKByGG3Xy4pJ5UrAIuUVmuec2PlWnjHPVDEmKp9wp2pByUmLZ9zJlY4r6t2OPgUKiSXbNKE7SDGBWngZJApnq1PPZik8SDjRh6TepxR3Mnyc36Yk+Q01SL+rG2GLfEsgi86GLYeqnsCkw+lblvSnBbaYVILEvTmDRQrrN57kz7NK50XVNdB76eU5nGZCpD4kLFtAfz4fRUv14P88WTpOWxUtMYm1gV0uM4DDHYCndyW/TOwRTrqUf9JfuBTGvS5pasAr51CsFrN0GmMsbKItP9GBSuXZln5Nri6zrz133gUaioA4espCXMTB6PPxcQWGhL2TSmS7lHmUPff/eupF/TBD3y/sUsFZgoP/VJS+sDh37sTXt6/PuK/iNwHfjZRD3uwafoqrGrwzbUpUwQpMx+UMMqdAOB4QF4aY7HxkiQqNifX0n7uSprjvppTE/ik47HkIo2ZkDxpjUnu7MTLTkzxpOnyVm8GULTmMBdqjQfsC4o7z62l7XUd9zO2Qb35CjKu2C18fcjFVG1cUs9sbSQeg7WIzNFCCx4RzAF8arJfJryAp3LVApk2gYNNNU5NqZCDmLoyO6tqiI+E0FgRwNxRbcx2btH79ixSOopLzxFV5enKkpfbBwduQa2KORgykGozCuxx9uUITxwKToIMVjiQioEY686fBrQelp8WJ6aY2N2lMsswdnydA6p3j3yiys3f/x+cQn/Tvmbt9oenr349eH5+vD8vw/Pw84T+iInQ8TAOvBjjjqm84JZmd1Z3R7zoNc1/09L5qoxXpdTuzKHwwYL/Znj8ajh+5Hy3rSrq8bUed3oClpdHRvjCR1l064O5o726kdradCNtMM4anHv3qvj1YttqFY0x+NfxWSClQ==
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/reconcile-agent-in-flight`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/reconcile-agent-in-flight"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+This is the only corrector of a stale flag (`DESIGN.md` section 8 invariant
+19). A handler must not clear it: after a timeout a handler cannot tell "the
+run died" from "the run is slow", and guessing wrong on the second steals the
+ticket from a run that is about to finish. The job guesses nothing - it only
+looks at how long the flag has stood, which is the one fact a stale flag
+always has and a live one sometimes does.
+
+The job is idempotent and safe to run concurrently: the update is a
+conditional one, so two runs cannot both claim to have cleared the same row.
+
+Clear agent-in-flight flags whose run has gone silent.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./reconcile-agent-in-flight.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./reconcile-agent-in-flight.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

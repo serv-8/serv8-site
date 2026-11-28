@@ -1,0 +1,73 @@
+---
+id: suspend-gate
+title: "`POST /v1/gate/decisions/{id}/suspend`"
+description: "A suspended gate does not count toward the approval turnaround KPI, because"
+sidebar_label: "`POST /v1/gate/decisions/{id}/suspend`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVF9v20YM/yoEnzbgajvBHja9pcUwFAPaIsmwB8doaR0tXSvdqbyTEsHQdx94kpOmDtb3+sXSiTzy94c8YqIqYrHFihLjzqDlWIrrkgseC7yC2MeOvWULGgE2cAQfEpSh9wlSuCexkGoG6joJAzWQevEkofcW/v7w1sCeS+oj33kf9sGOUJIHKhMEDy6t4LZmEKaorxFa8pZSkBFiAIJOMy1YLl10OeLO80PXuJL2DUNDiWV15+/8zdxmTpEvS7crNBg6FlI0by0WuKD5mNEa7Eio5cSiFBzRU8tYoLNo0Cn8jlKN33PyV+bhsSMNFv7aO2GLRZKeDcay5pawOGIaO70yJnG+QoOHIC0lLLDvncVp2s3JHNPrYEfNKINP7JM+UpeRat3156jFj+dXh/1nLtNZl0prpvsQ5CSi8xXQIzNPTW9xFkD170QZS46j1ljOXwDyvNq/9QguqYCzYiucJoPJpUaTFnGUuOsZLE76/Tlt+SB2wce59uVmo3/PC92c7IiTwd82f5xHXDXCZMes0Cnu8vI87l042a5yA/vccOSyF5fG7IbIMvxeUMU+FcpZMd+IxXansrWc6qCe6kJM2UupxgLXw8Vao9cnh8T10dlpvUiABlXJ6yfN/3ygtlOantg+sTypDQ8h03+iMjd1pU2dGzMMLJ58yVl0HcqMAQYVtKSmyGeH0Eti9tBJKDlGCPeeJZp5ivVm2Ltslgjk83A7AepT8KEdoSFrWczp07wWGrYVC/DAMoINLTmfa7uSoQw+9k2K6rnGlexjBrsM21VHZc2vLlcbhTuwxBnMxWozHym9LflvUj59eH9zCz8g+tP39HwzWT/BWlvGMfFDWncNOa9U9dIoztmJWxwu0OCy6R5JQoNF3lknQ+4M1urgYovH454i/yPNNOnx155FR2FncCBx2loeDOuiPlssDtRE/h+ef7leJvxXeGFrvohhOSQ/opZten1Dg194nFfztJsM1kyWJXczf3gz13x1q+lPiWcb9Nnkqo/Q4H7ZvG3Q6Uahe92OdD8XDhnXvA317IgN+aqnSmPnO/X3H1DHiNg=
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/gate/decisions/{id}/suspend`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/gate/decisions/{id}/suspend"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A suspended gate does not count toward the approval turnaround KPI, because
+nobody can act on it. The reason is mandatory so a paused decision is
+explicable later.
+
+Suspend a parked gate.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./suspend-gate.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./suspend-gate.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./suspend-gate.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

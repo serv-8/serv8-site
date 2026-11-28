@@ -1,0 +1,72 @@
+---
+id: write-deadlines
+title: "`PATCH /v1/incidents/{id}/deadlines`"
+description: "Write deadlines."
+sidebar_label: "`PATCH /v1/incidents/{id}/deadlines`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzNVm1vGzcM/isCP23A+RUt2t23rBuwfhu6FAPmGCktMT4lOukq8ex4xv33gTq/xlmRAhkwf/GdjuTDhyIfaQuMywTlDKxnih4dzAsIDUVkG/xHAyWso2W6NYTGWU8JCmgwYk1MUTy34LEmKMEaKMB6KKFBrqAAQ0lH20ggKOHa6gdila0ifW1tJAMlx5YKSLqiGqHcAm8aiZU4Wr+EAu5CrJGhhLa1Brpu3jtT4p+D2YiHDp7Jszxi0zirc+aj+ySo28vQYXFPmi/Tq0gtgtkorkjtyaqw9hRVahe15TQU6lGKw5aShPT0yLeUNLoMeot8BJodSfjW5boeyBhkGrCt6dk0autt3dbK2RUp7YJ+GEInvFNwK7o1Lb0SUI7YysKB8RnSqzM7ATzGVtYnRs976Cb49Mosc8gLjj3Qf0Gyx/sXim0j/q9IsA94Tm8H8urkdljPUusKYMtOhuyXXS6fszl0Xfd06E+2II/SdPxG/s4R92GSiqRDNGQySiLdRsubrD6J4up9yVldyr2KlUe5KmdzUY3zwH+Kph0qloY3/sZfNY3bj7+XajibyJwYqevKJkXeNMF6VhUmRY+o2W1U8KSw5SpE+zeZG6/ROYpljraIhLpSSaNXXCGLqKT8RYe6aTmXUbSlJq6C6fVTV1lnuYISRqvJyHptDXlOo6013ehUjUXpPh018ddHrBvZhOflCabj6ZvB+N1g+tP15G35dlJO3w/H7yZ/waXCvMT2+8Kfz/aLjL8D4MlkvcD0xcE7OdruQh6hXY//kRuvP9YuZuXjbr8UeqOkRa0WZci7pGr0uKSaPJcq1N7qCr0np6xnfCC1tlwp3FtTHKAxkZIMwdLKQtF3jwvSn87ekd5oR7IaiZT1hhryGT2fHkmtq5BI6TZxqCkOKnJGyYgr6edH7VpDplBLZDIqH/epyInXeB+iOvSeNKmzmnzq26s/968a1BUNpsOxVGlFMfUlmAzH/VITEtfoT1y+/H51/eE39a3G/vK0pCcn/f9zfHf3C6ZHHjUOrc86HJ2k3k/yDFaTfEfaUYYCynwfOo7zvIAqJBbb7XaBiT5H13Wy/LWlKIo3L2CF0eJCmnC2BWOTPBso79Al+kbVfvi0U+Af1ell7Nm8d4voNyB4rpU3KOCBNv1Vr5t3BVSEhmJOo//woQcbXIv70fHiYiaKfJC73AxQwGJ3o6uDEaeIa9EBXPfIITPKZ0Ve24JDv2xxKbZ9UPn9A+N6tNU=
+sidebar_class_name: "patch api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`PATCH /v1/incidents/{id}/deadlines`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"patch"}
+  path={"/v1/incidents/{id}/deadlines"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Write deadlines.
+
+Apply the denormalised deadlines. This endpoint has exactly one authorized
+caller: the breach scan that owns the computation.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./write-deadlines.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./write-deadlines.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./write-deadlines.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

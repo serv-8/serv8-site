@@ -1,0 +1,70 @@
+---
+id: ingest-signal
+title: "`POST /v1/signals`"
+description: "The source is stamped from the authenticated client, never from the payload: a"
+sidebar_label: "`POST /v1/signals`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVU2T2zYM/SsYnGXvV9ZJdUvbnc4eOunE25N3ZwOTkMVEIhkSstfj8X/vQLTrbbyTe32SKRB4eO8B2qHQKmO9wOxWnrqMTxVazia5KC54rPGhZchhSIbBZchCfWQLTQo9SMtAg7TsxRkStmA6x14q8LzmdAqKtO0C2Rro0ZdCIC0JeOo5g5MMYeOPVUwYOguuj5xy8CQM5IO0nCBvs3A/ffSP/t6vOAsQzO/v/oSQ4O73z1BST7HCEDmRNnBvsUY3Bj+X11hh4u8DZ/k12C3WOzTBC3vRR4qx01Zc8Bdfs/a/w2xa7kmfZBsZawzLr2wE3yJqGewWmpCglHR+BfQKlhZ2ia0SfuBECY9J8YrjXOCkxN2I4fkbb0+FF5glOb/CCv3QdXqzCaknwRqHwdkzRH+kMMQMWcWg7oAjg/MSIHgGQ946S8JT3Ff/Aqp3bzmgqHaIGePT0PFz4uanAM8zWRY2+h80QfFBo6SMSUesTn7e9XnSxDEkNeDx/hT3+wrFSaeKzUf0o957PT/pIGng8SDH4HMR4Pry6pyEYji2Y97MZigoFzvMnNYf6swmxFwXnupNcqLYn/ZPFfYsbVAfxpDVNpGkxRov1lcXx6mrUN32+eTLuxfqo2J/ww9409CH22b2bnL7/ur95N3t7HqyvGnM5Nr8MrtpZjNqaIavBTpReOL3eLav0PkmjIQf6Ro7mrP5FPOZqeaH3sFQ5lz0yxwp6aRuWk48jry+1YUx7oCNBjkBGZJnC2EQkABLrmAT0jdwwn2ugLwFnUVyvmcvQKNNDiXKRuEXNoPWcdJqFoLEJiTLFijGFNZlzjpn2OeRPV0xWOPHSKblyfX0Uhtec8qlm6vpZTlSbXryr658+evT/AFeqfTlRy5erY7/55o8LDThF7mIHTmvTAyp09aKSxe4vlLbnL4OrZq4XuBut6TMf6duv9fj7wMnnYenCteUHC274v8KWybLaRyVYt/fCmmTB62u4d2gKM52739mR8XACpeHnd0Hq3cSbdTotMEax7U/OkYDxrMdduRXA600tuTU3z+Yem1U
+sidebar_class_name: "post api-method"
+info_path: docs/api/secops/serv-8-secops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/signals`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/signals"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The source is stamped from the authenticated client, never from the payload: a
+signal that names its own source could impersonate another system.
+
+Ingest a SIEM or EDR signal.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./ingest-signal.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./ingest-signal.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

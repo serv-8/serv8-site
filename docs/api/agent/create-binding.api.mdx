@@ -1,0 +1,71 @@
+---
+id: create-binding
+title: "`POST /v1/bindings`"
+description: "The binding is always created at `shadow`. Promotion is a separate,"
+sidebar_label: "`POST /v1/bindings`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVU2P2zYQ/SuDuTQFtF7b7SFQT0maBjm0DeLtyWvYY3FsMUuRCknJaxj+78VQsmWvt0DO9cUCyfl4b+bNHDDSNmA+x7W2StttwEWGikPhdR21s5jjQ8nQ34IOQGZH+wCFZ4qsgCKsQknK7VYj+OJd5cQsPYTANXmKnD1abrViW7DKwO0s+zvFhVZiX8j73yCW7FnMrOt930VdMVATnXXVHsgqsO7RKt5QYyLQ2rUMXWh4s/r94+zzp79GlVpB4OQT3oK2LXlNNsJk/PPo0T7aD8k10AnRCDN0NXsSi88Kc+yCL/t7zNDz94ZDfO/UHvMDFs5GtlE+qa6NLpLp/bcgZB0wFCVXJF9xXzPm6NbfuIj4KqtO7WHjfAdY+L3KSwJrz0rKU3tXcAjLwinGDGnLNi4tVSz1qr1AiJpDymq4G7II0XdobrNI738KIBbgrFQCakNx43wlH5ZHeMwE96ar4TKWnkPpjFqu6yHGHLWNvGWPGdrGGMlMfFDEXK5+md6E/3D2CWefoC2sKegAtdM2hhR8K7229Do8LQtDIXRIe2zkPe0xQx25CreYj6+BFlfQu4JYUjz1dU3+KYW8YvyHiPxDx9mf0NuB2CUuE7/Az1w0kTs4oWarBhovOTz7P1F4HWcmlgNZIzweM4w6Gsmta+73XQd97doWj/JiaKXoG04HoXa253E6nsjfdaTezaXQO7EJgF+n01sL4eCEvqSk5KT1lGPgovE67jGfHzCwb9/miZi8b/h853UUBhbHRYYVx9KJGmsXRDs1xRJzvG8n9+dBlaFo7uugzo/PVNWGX2pgoPQ/W3j8eoedq7F42Q6Dz5tSXrSdthuXatvXZ5Zgv5Pcbhrok2vZWxIpyESQxkksQSvKLsjk6WzjGh+Z7ZnoxHDILjrtRFCamLFk7Ychakgp9tnpCgQ1GFZb9sAt+z0oV5G2KbYuGApnQ2NEhRkaXbANid+e2Xc1FSXfTUdjgduyDx2YyWjcHUn5KrIXJqsvf88e4LKQq5dcXMzY///y6cdK5Od4XxvSVmhrvBEauq6fYzvB7GpBl6KKfI6Hw5oC/+PN8SjH3xv2IrBFhin02nSCyrBkUuyT9p54301eYfjuQcLLc9OkUfpyo12JUUonmfSbsOqk4Gkny4p2mGPapmKd5ko6O6Ahu21oK287n/L7FwrZ+MQ=
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/bindings`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/bindings"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The binding is always created at `shadow`. Promotion is a separate,
+evidenced, owner-decided action; there is no create-time autonomy and no
+default above shadow (`DESIGN.md` section 8 invariant 10).
+
+Create a binding.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-binding.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-binding.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

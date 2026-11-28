@@ -1,0 +1,63 @@
+---
+id: list-owners
+title: "`GET /v1/owners`"
+description: "An ownerless process is returned as such rather than hidden: it is the"
+sidebar_label: "`GET /v1/owners`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlU71u20AMfhWCs+rYmQptGYKgW9Cmk200zB0tHSDxVJJSahh69+Kk1E3zCp0EkR8pfj+6oFNjWO9x0BzYjA2PFUa2oGnwlAVrvBPIr8LasRm84SAZKPuowhHIwMbQgpK3rOAtCbQpRpYakheot3yQkCWmsrO8gp3NuQfl02hs4BlekkQgAWpYHKihJOYVWF7wTZ5YhSTwQWzUEwWGfjQHa/MrJN8c5CBfmeKCXg4G5SaZs1aQJHRjTNLAlSi8Jm9B8ordYIV5YKVy4JeINXbJ/MfSM6xQ2YYsRZ/6grfbbXn8K9PjmzLrSLWub2gwmJKll45xnis0DqMmP2O9v6CxTp/rhW+9jNXKFLHeH+djhT17m8slDTtWOJC3WOPNtLu5XpXklMslnrxjrPHbsvCuLMSPNj5cBYRT1tWDAoeJ1VOgrl5qpzyqM8vV6T98SnO1phiVpDEgWdROCjR6ltyfoaMYi+BvLWjIGTqODSvwxHqGmHtKsnw7BYaQxcbOrRjQpcBiXBgJ9YXQ3UCh5U+3my3OFU6stpLZbbZracjmPcm7keeH+yf4q9LzRyEuGLJ4Ueg/irafh6KN8y+/GTpKUrQbtStyrMHa47Qr/8AarWOFbTYv5cvlhYy/azfPpfxzZC3pPVY4kSYqwS6BfZfXh/snnOffbqaL+A==
+sidebar_class_name: "get api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/owners`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/owners"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+An ownerless process is returned as such rather than hidden: it is the
+condition the system refuses to bind an agent against, so the governance
+surface must show it.
+
+Read the owner register, including processes with no owner.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./list-owners.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./list-owners.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

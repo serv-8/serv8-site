@@ -1,0 +1,64 @@
+---
+id: run-capacity-forecast
+title: "`POST /v1/internal/capacity-forecast`"
+description: "Idempotent per run in the sense that matters: each run writes one forecast per"
+sidebar_label: "`POST /v1/internal/capacity-forecast`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVT1vG0kM/SsD1mvZDoLDYTs3QVLlkI/KNpzRDOVlsvMRkiNbJ+i/H7gr2bIFXOPimlMhCbNLvsdHPs4W1N8L9NcQfPWBdAO3HUSUwFSVSoYePkVMtShmdRXZccuOstMBnWAWdDp4dcmrIkvv0IdheueBSVFcyehWhTF4meJvMqOUxmEfOHhx3lUuPzEYYOd8jk5aRRaMKBNQqZifs5A6xjr6gLK4yVfuNOESQ0noRP1yxOmEVF5liSSJRDA69jogW3S+ySOu1AJzpHzfWSbfBJ23sxGPiDoy4is/2tPRc5rhM66RHT5W4oneTf5A6rxTxhxnAQ90rdBJpanGAzFZQAelIntD+RShB2757tCfu8N70AGj1JIFBfotvLu4sJ+XvftwqNY6EkqqIypCB6Fka6gF+FpHChPY+U+xqC1IGDB5+6ebitBDWVrV8Ho0vg1o5bRRXVm9bDW3vJgo/m7EGG3EDoULdLDXESN0MLcJOqAsbbWiQEatg6Ew/V3yXfQbsbGsbLIozfW+ePrMNLe0RIYOVoWTV+ghljanP+W+zzHpbwo1wdjZdFvSBexeUXpGoax4/xKGsv7x/gTlY3lwyeeNe0BGJ7+oVoymkhv8mvK901LcSKo2pyRaeGOyJcqUWoL+Ynes1VsIVC6xBYwv3OYoC8V5APdinMA/t+0t8E9ZZiVWpIrxBGs/Cm8XenY+5tLuh70xi4te0T14cU+KviKw60BJjcCTc760/GWacNjZp4OEOhRzZS2TCavXAXo4X1+eG1nOfjw/mPXsyKyUV2UqbA/wFXn9Z/+5ykkpV2tPo1/SSLqZloS5lXIj3XTukNrpwChDGaNM7zytj25qZkU+CyUl0mSLe8nTXn7wat9DEXQ4+mrbTymhw8cwNtu2oYmWhHw24BhdotwUZd7JjLWwyj589pk4zzgtlqYY3XLjQoloqo4U7HawirNPVvBV9WHAs3eLCzPWGlnmci8XF/ORCZp8Pgr58dfnr9/cv0v747V+2+ft9v/d9R/cXXvnKj7qeR09Zett49E6M5vlGtaXkyPmntp9dGKYW9v/ovbydrv0gt953O3s+HdD3kB/fdvB2jPNC+P6dtfBgD4iQ3+9hV+4sZELAauZb+3HZqROLrvd7ZGjbdpgt/sHRZc54A==
+sidebar_class_name: "post api-method"
+info_path: docs/api/ops/serv-8-ops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/capacity-forecast`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/capacity-forecast"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Idempotent per run in the sense that matters: each run writes one forecast per
+resource that has a projection, and supersedes the open forecast it replaces.
+A resource that has become stable has its open forecast dismissed rather than
+left standing, because a stale projection is a false alarm that never expires.
+
+Fit a trend per resource and write the forecasts.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./run-capacity-forecast.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./run-capacity-forecast.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

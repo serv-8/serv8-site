@@ -1,0 +1,74 @@
+---
+id: fulfil-request-item
+title: "`POST /v1/requests/{id}/fulfil`"
+description: "A provider reference that looks like a credential is refused"
+sidebar_label: "`POST /v1/requests/{id}/fulfil`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVktzGzcM/isYXprMrGU7k0O6N7dNWl/SjOO0B9ljQSSkZcQlNyRWskaz/70D7urhSE3aTHqrL6a4xOsDPgAbxThPqhyrSJ9aSpzUfaEMJR1twzZ4VaoraGJYWkMRIs0oktcEXCGDC2GRwNkFAYKOZMizRQc2ycs2kbnzzya/vH5//evbUW0mkEiLUngF1i8xWvQMl6+ej+C2ItAV6YXIBg9cEaQKGyrABx5u7vwSXUslIHBYkIfEIZIB6+XG6gWxiG+/RkID0zXQkuI6/6IIYdZr6p8XgN5kYzNLzgA92sQJOIDHWoKKpEM0vRMcQGOMa0BY0Hp05+/8Tf4MVVjltxlBsEw1rDDBrHUz6xyZkSpUaCiiBH9tVKn6Tw+DyIOIqEI1GLEmpigZ2SjxQZXKGlUoK5lokCv1eXpuDs3mt6LVRjKq5NhSoZKuqEZVbhSvG9GYOFo/V4WahVgjq1K1rTWq6+6LbR38FMxaJHTwTJ7liE3jrM4xnH9MYntzrDpMP5LmIyclv9Ng1jALcQDV+jnggFFNnkdPPB+r0LIONUk9NlHQY0tJLJHUotck52Mr269FNiWpxdZYBo5o3Uh1xU7xCTyeqvstrMAykDdkSpjs0jmBEGEyQyvnrHJLkIdIs73e8V6xb507yaxgPVME6zlkZ7eafkiQ1ompzvojpdbxccB/CgsPxeRgWi0l13WFYstOAnyTXc857bru8wrpDTTBpx7gFxcXx6be7BI15I+k1L5TeVw9JQ+mHNTVu2ugxyYkSmCP6iOXek/jh3zWyOjCvKVMp4cdFYRgC+vNlmBJFSox8onSOlbxVdKcqvSdmoGUnNtBRJvIAM7R+sQ5r/+slPsGtcff0YxhSpX1Jmv5VjcPMe/LuIfnpDP73pTdGWQpQmol8WQKQCdNdg1LdNYgk/nPuQFvpbkfjp4amaJFN9DmIPtfpbtEKS9lRgyS/5J8kbiNXqAIkjbLUEneW5/19DX3VTcmDXlpjpMCJrhCy9bPH7ARI+jk8gt9aE+HbyqI7QyV6nLBz2USPm0kw7C5Zqr/sLSSbtIV6uWphnH7FJnt4iAj1FI6lTOVVb08VvU2QGp19aRg+8c/nra7fSi021blDrYcUCLdRsvrPGgTxeWrso9++28VrWRrfC9DsSaugsztJiTOfYQrVarz5eX5dm8631jTnfdGVKGkA97sR+nrR6wbl7O/Gz/7zDylyPZemO1nIadygP99dvQ2e3iUwWuvpV9w3mkkJKv3SNTocU7SPkoItbe6Qu/JCblwQbCyXO1XGIpnaEykJHvc3MpFkStduyAtzNkZ6bV2JLeRCKw3JGUr1rULepFgVYVEoNvEoaZ4Vsl6xbYm2dDoUbvWCE/m0iYgY536ZazGj0E438eSpOs7q8mnDN6wEl01qCs6ezG6EJSWFFMPweXoor+SPNXoD0Qm735/fwt/l7HJ52gebD7/L8DfZQEe2hHTI583Dq2XPLXRCdY9n8Zqebmf2TKmy9yoBlLdF6oS+pVjtdlMMdGH6LpOrj+1FIXJ94XKoE6FLOONMjbJ2ahyhi7RF1L87GbYLJ7D8T590vPhEv1aiVXXyi9VqAWt+529u+8KVWXQszP9h597k2e3Ir4XPFqeumIrcaU1NfzFt4cdSspcFWo67O91MCITcSXI4qp3MmQI8qTPdxvl0M9bnMvbXqf8/QUFyvHw
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/requests/{id}/fulfil`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/requests/{id}/fulfil"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A provider reference that looks like a credential is refused
+(`DESIGN.md` section 8 invariant 18). The check is on the shape, not on the
+value: a token stored in a ticket is a token read by every reader of the
+ticket, and the field exists to name a record, not to carry a key.
+
+Record how a request item was fulfilled.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./fulfil-request-item.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./fulfil-request-item.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./fulfil-request-item.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

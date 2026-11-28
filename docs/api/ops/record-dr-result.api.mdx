@@ -1,0 +1,72 @@
+---
+id: record-dr-result
+title: "`POST /v1/dr-tests/{id}/result`"
+description: "A test counts as passed only when a restore was verified and the evidence is"
+sidebar_label: "`POST /v1/dr-tests/{id}/result`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVcFuIzcM/RWBpxaY2EnQQzG3tLuHnrbIpujBMRJaojPaaiQtqbFjGPPvBTWTdbJO914f7LHEJ/I9PnGOUPBJoF0B7tAH3PjgywHWDTgSyz4XnyK0cGMKSTE2DbGIQTEZRciZFMPB7DuKBg2TlMRk9ihmR+y3npzB6EzpyNDOO4qWjJf7yGQTO3KNkWRwOnrvS5eGcgq0GGMqNdHiPt7H2wqqeWzaER8mHJMMoSyggZSJUev9w0ELU44Hxw9TBDSQkbGnQqyEjxCxJ2jBO2jAK8mMpYPvmd++yVaDmb4OnslBW3igBsR21CO0RyiHrEdKYR+foIFt4h4LtDAM3sE4ricwSfktuYMibIqFYtFHzDl4Wxksv4gmP54fnTZfyJazKu86MpvkDmab2EzUfXz6gVgnDiuQgoW055lVw+JJNONLJx6YtqcKVid2cQjh3Cp/d8T0tufB70gW5nbOWYt8nBz0uICxmSt4R8C3R79gjOK36MOEHxsovgQFfuDbSrHKO+rO22bVBckpysTx+vJSf85brvbUyn65vj4PuKmuNPPRciKqbscX83OtTMgOrHdKLSfEu1/blKV9fd1a7Q20q7X6o6fSJTVwTjKZtnTQwnJ3tXR8oZGyPHo3Lr/ZWr1ye3LVx2fsc6DzDp5UneV+WRjV/9tU9Z91/FwL/ZTlrAc3rwqvfNXBPg6+HBpjMaPVjdIxSZeCkxqzTUwWpUhTjZGJL2zqe196isVsmNB2Zo9Fv7skZChg1vlSfE+Gnm0YHImxg5TUE190FJzpfRwKSVMzMOXERWZ4HPoNsRhkMjb1eSjkzOZgbHKk7g/eUpSq0TwFbjLaji6uF5cqx45YJrpXi8tpSdvRY3wFefzz0+c781+NefxeuVd3/X8xTuerWOi5LHNAH1WFgYMymUy5gt2VspzZQwPtPB+rM9cNdKkaG47HDQr9xWEcdfnrQKwXYt3ADtnjRj23OoLzos8O2i0GoR8I+NPLLPnZvDOg3y19XsR4AE0bBv0HDfxDh+ktMK7HBjpCR1yrmTZ+n3Je3Cn8BDwb1m/urjoDGtjMQ75PTjGMe1UH91PiVHnVMVTXjhAwPg34pLHTmfr5F9ZSrHk=
+sidebar_class_name: "post api-method"
+info_path: docs/api/ops/serv-8-ops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/dr-tests/{id}/result`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/dr-tests/{id}/result"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A test counts as passed only when a restore was verified and the evidence is
+recorded, so a test without evidence cannot pass.
+
+Record a recovery test result.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./record-dr-result.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./record-dr-result.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./record-dr-result.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

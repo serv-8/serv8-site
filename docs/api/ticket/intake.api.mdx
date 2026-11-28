@@ -1,0 +1,72 @@
+---
+id: intake
+title: "`POST /v1/intake/{channel}`"
+description: "Intake is idempotent per `(channel, external_id)`: a redelivered webhook"
+sidebar_label: "`POST /v1/intake/{channel}`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVUtv40YM/isEL90FFOdxKnTbFj3ktMVuih4cY0NraGvi0Yx2hrJjCPrvBUfya50We60vcWgOHx+/j+xRaJ2wnKP1QhvGRYGGUxVtKzZ4LPEx28EmsIabNgh7gZYjvHyoavKeXQH8Jhw9uW/WfHwpgSCyYWe3HNnAjpd1CJtnH1m66BNIzSC22rCAFSAXmcweQsueDUSSmiNITR6qyCTWr4EgcRW8geB59uyf/aeq4laAoOGUaM2wiqEBgqmiGRYYWo6kPTwaLA/dFdhSpIaFozbdo6eGscTpHRZoteeWpMYfgXiq+RAfqmA0WOTvnY1ssJTYcYGpqrkhLHuUfatxk0Tr1zgMi9GZk/wWzF49quAVSv1KbetslYu9fU2arL8OFZavXMlVVZ89g/XL0HlzAKMASicsgAy1whESe5PAyuyi8DmeDQ8LVC+OWOBS61wU2EZFUiwnLWY5VX/Z33tQHSajL2Y4FBd5firC1MAvCcLOK/u82JXlCKsQM4mmFDm6Td8mgM+CL0NwTP4q+t81Z5ZZUV4ru+LWVgxThAsSkgfrq5w9J5oA+qkORt88Dzljz8aHXbY0Y8RuHO0x5PwU03fOXWsyxx5fgbOeC9jV7C9y1JSyWnAYChQrjo9azgwc1H7J32xIbfBpnPXD3Z3++ffR7pRnk3ytX3MSNtrQw939Ow9HxY8yz1UlrrpoZZ+FqCP4tRzXQjmqtcz6VzwWqp+GpQ6q5TYkyUqWGku83d7fjv63/dT8gAWqjr6cFPfHGzWtYnCg8AniC16ezOeEmtQ9Tf7kc5zcUei6QFYhj3LC/GtubOz+iiSPE7OAvLliYUOe1tywlxJC4+1htGO3sLNS51WbvTnekDGRU4LIa6uGYiSEC4kNOLvial85VmtkXRqGW+3Ii/pUmwS7OiSGqksSGo43NTsDYpu8/Pmtcp1hU8CaRLd6tMKpyIU39BriUSVJF4yzFfuU8Z5W7KeWqppvHmZ3itKWYxohuJ/djSYda0P+7MnLn5+/PsF7A375Ecmzffq/vVjTPhF+k9vWkfWKSheddjeSfY7b+3yjpmNWHu7WosBaVVHOse+XlPiv6IZBzd87jqqwRYFbipaWSsp5j8Ym/W6wXJFL/B9wfvgybYmP8M4JfLfoyUh+j5rWdfofFrjh/dmxHRZDgTVTFtW8n379fUx886QxTq+vbuTFSlCiHG5W2WOjtZUYaae3jnZj9pCby6st23p05NcdrdV3jKmffwDIuCtu
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/intake/{channel}`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/intake/{channel}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Intake is idempotent per `(channel, external_id)`: a redelivered webhook
+returns the ticket it already opened rather than creating a second one.
+
+Accept a message from a channel.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./intake.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./intake.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./intake.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,72 @@
+---
+id: start-reembed
+title: "`POST /v1/internal/reembed`"
+description: "Explicit by design: nothing triggers this automatically, because a model change"
+sidebar_label: "`POST /v1/internal/reembed`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVlFv2zYQ/isHvuxFcZKiGDa9tUOB7WlB0mEPSRCfyLPEliLV48mOYPi/D0fZtVsH3bDucX6xRJF333133x23RrDNpr43TNQ35MxjZRxly34Qn6KpzbvnIXjrBZoJHGXfxhpiks7HFoR92xJnkM5nwFFSj+IthjBV0JDFMRMg9MlRANthbOkh6k5wZH32KQKjdMQgHUbACLSmKAu4E2RRDwiZbIoOeIyw6XwgSJHAZ/DxIa6CbzvRN6bVmMkdvcom6ZkMmzQGBz4KcSBcE3DaZFhx6suegi0DRvcQpSMQbAL9kCELCu0PNwRjjNiTfls8xIdY8AEC00WhbWEqkwZiVNJ+c6Y2WXc8HVitDNOnkbK8TW4y9dbYFIWi6CMOSnA5efkhK+dbk21HPeqTTAOZ2qTmA1kxXyfnfUfQJDfBKjHkI2mnuNSzZ3KaZUFuSZ5K0JrqgRW1eMrF1+nXo+8s7GP7ou85sw2p1z6tyYGkBdySTezIQU6gnGruMk4ZNh0K+JIwl3xsF2a3q4x4CerndiarcFt42unXI3zhkcpCHlLMM+RXV9f69yWyW/WnVgrz/yHVc1Gk1QnDGtzXLHt1+wWZlSlH1WiK+idJUJcHYqvgKrMH/IT6Mg4O9y9nWSoWjnC1sltiU5lV4h5lXvrx9VkAv6YN9BinWQDIBGppYXaVAn4h3Z/tjWOJ6JyPEvvuGMXRSBz75ktQLo1NoBdRrVAbAKex7SpAbQ97g9jO+E64+RZO5exCfH/u5c+Oohbe3tDBqNDfl/mSxxh9bJcVLAdtLU6fbOqHQEJuCYlhuUIfyC2L3X+rIlXKmqwknrMzq2rg5EZLDppptl4K57vTf5ClTWviXCyf1Nz3kRwwy9wNXtT3DaeWKWeV964yr69+PlfwmwJOJ0VgQjeBjzA3+2Ixkx3Zy2Tq+63JxOuf6oFTE6iviwvnY1vP/ZhMff+4e6xMT9Il7cxDyiqxAaUztblcX1+W4RAxXB7btXaH22PLfveMmu/zJnkgSEUUV6ls2Id7V3DdzLjOyLrVEJiiJbBhzEJqBjQbYEPKpCPLekdRcgX74DRtKJBimICefZaDako/2vfcgVOf1MnnGVvpdAOEjzFtIhBzYnAo2GAm2HQpEwxjE3zuyMEm8UfkNEaXdbxjS9DjBNo5J+1zwVuKuTChE1FzNaDt6OLV4kpZ0HKaI7xeXM1LSniP8eTI8ub3u/fwEvXLr4k6GZX/X0X+6VVkL16hZ7kcAvpY9M2lb8x1f2/W16YyB/rLAPt8AexUIfW92W61RP7gsNvp8qeRWCX3WJk1slcERVyV6QgdcVHjR5pMbX6Zc3bxXoHo9jAqoLP5u6sOJ95YS4N8c++piLWATGWa/XVKqTO1YdxoJLgxtSk3Mj1dhmZZ25qAsR2x1b2zTf39BZY93Q0=
+sidebar_class_name: "post api-method"
+info_path: docs/api/problem/serv-8-problem
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/reembed`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/reembed"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Explicit by design: nothing triggers this automatically, because a model change
+is a decision rather than an event. Starting a second run while one is in
+flight is refused, because two runs would interleave rows from two models and
+the table's state would be unnameable.
+
+Start a re-embed.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./start-reembed.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./start-reembed.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

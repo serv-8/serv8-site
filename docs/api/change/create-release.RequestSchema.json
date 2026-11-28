@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for creating a release.","required":["version"],"properties":{"notes":{"type":["string","null"],"description":"The release notes."},"version":{"type":"string","description":"The version, unique per environment."}},"title":"CreateReleaseBody"}}},"required":true}}

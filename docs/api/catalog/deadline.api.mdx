@@ -1,0 +1,74 @@
+---
+id: deadline
+title: "`GET /v1/deadline`"
+description: "Given a commitment, a start instant, a metric, a request type, a priority and"
+sidebar_label: "`GET /v1/deadline`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1v4zYQ/SvEnFpAcRInKFrdFsE2KFAUxW56io0sI44sYilSOxy6axj+78VQsiMnu0Lq9NiTTYqc9zgf722B9SpCeQ+41i5ptsHDsgCDsSLb5WUJt3aNXmlVhba13KLnQmkVWRMr6yPrfqNFJlvJP8IvCSMr3nQo645sIMsbpb1ZeO2VrqrUJqcZjerQG+tXyiTK+IUi5ERecYPKJNxDyOVC/d0IlfgZTSEHFr62JLf3h0KttPK6RaMcrtHN1F2DwrxLnMOrQAZJ2ahq+xVNOYYoFp4lviDvacXG1pyx+v0cVYW6jsizhV94iR+tXzlUjylajzGeNSFRVJV2lTwy0AwKCB32D/zNQAkGtXHWIxTQadItMpIUYgtCHkqISGtb4UPGe7AGCrBSjC8JaQPPS3RzKA0UIOm3hAZKpoQFxKrBVkO5BSmIxGbJGRRQB2o1QwkpWQO7XXGArym005Afj+v/4dcbdXV19cu/wB/j9c0zjcgcCsWcVCDFTCciDc35kE9M4llfWYPSVKT25Rhun4i9H4Rp3D/343KpOKjr12BZz7hCGpfUer6aQwGt9bZNLZQXR0z69n5orU+McZrQu9G4VilyaJHO9gPyFOGJZa1dfD3Nn66PktR3fCBjvXbTxH7Pw8hhGHDME/pMEepAb+B2NYfdbin3Yxd8xCg35hcX8nPM5Uln0KjDeO8KuJ7PX57+IyjWtMLMT3Fj40E/x+oponeQT8kSRKxSXohWSFf+XFaatQurMjpdEmoD5f1SOLfITRCxWSFnneEGSjhfX56P1Mf6OuQsWHaSho855E0f8kXC5ZEGa+tt1tLOaY9lzvowIGogkzBr5sgzouJGs9LMumqkZraX1SEPw+dKE236bduiElfC2J/DWGnXazglJ7uSnIzdaJLW1A690RQVrpE2hyKI2B8qww2FtGpEkZ2t0EeU1w+t967TVYNn89mFFG6NFPtnX84u+q0uRG61H135dPv+To1z+ul50rZQBc8izf9b6X9jpcPEMn7l885p66U0iZzkuu/ye1hf5joMfb4soAmR5cN2+6gj/kVut5PtXlhkmIyN+tGNJOK7Vfzhw6AmP6oj4/0mr8+4+bad596GEkC07yTw71vwBJPB2d+O/tKOJ1AP/v523GlbnuDwzPnfzuSlUU+gj7z/RORX2vAUhxeufyKV1xvvBJvnRv/EZSkLskImm9nIy27f38Fu9w9bL25U
+sidebar_class_name: "get api-method"
+info_path: docs/api/catalog/serv-8-catalog
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/deadline`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/deadline"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Given a commitment, a start instant, a metric, a request type, a priority and
+an accumulated pending duration, return the due instant and, when asked, the
+firing instant of a named level. The computation order is fixed: due instant,
+then the pending shift, then the level offset.
+
+The single business-hours calculator.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./deadline.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./deadline.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./deadline.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

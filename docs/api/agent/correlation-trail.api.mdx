@@ -1,0 +1,78 @@
+---
+id: correlation-trail
+title: "`GET /v1/audit/correlation/{correlation_id}`"
+description: "Joins the gate ledger to the audit journal on the correlation id, which is the"
+sidebar_label: "`GET /v1/audit/correlation/{correlation_id}`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV8FuG0cM/RViLmmBtewEORS6GUUQtIcWSF3kYBk2NUNpJ15xNkOuFEHQvxec3Y1kS6mTe062Z4fkeySHj945xaW46a3DLkR1d5ULJD7HVmNiN3V/psgCWhMsUQkaCkvKoKkcFRv4lLrM2EDicuhTztSg2UMMFWzq6GuIxcmMYyDWuIjmpCZoG9RFyitoc2rRQggsclqVjynHZWTUyEvI9Lkj0Ql8jFqnTiFq73CMXqcm9EAD+SgxsQByeBrlcCl3LFW5wEnryMsZ+8RMXvvvuklwAZIAGXBJrK8EfI28NIJdE2BugSxTcwow79T8AH1pG4xMYTLjGd9Yilg2lI0+8TrmxCtivRCfWgrQxEcCWlPeFghAjRDUlGkKiZ9ncsadUIDIBduRN7Hkhc6TlC+aMTZylPfixmsFc/LYCY38ZjwkVWBDuac8nhT8H8gnFs2d1+d4XgnUUTTl7cRVLrWUy/EfwU3d0bX7AsZVrsWMK1LK1ms7x7iiZzdjcJWL1nItau2e9+HNSWe5yhnamCm4qeaOKie+phW66c7ptrUAojny0u33d3ZZ2sRCYt/fXF3Zj9MY+cCZAozwfWIlVjPBtm2iLyAuP4nZ7U7jpvkn8nqWxNMAQxIhLc5UfPKE4u1puog1RxJXuRrlfuz7YuVTDmLP2R4WZY0972cuTjL1ctonbn8IfLDHnHFrFVRaycuZ+Jv7TOTS0Pjt1jrmj+bnMbJRR188nRAczl8k9rHGMkM2KIURek35YHZ7sOOuaU7n4sc6Acoj9flAPRfRRo59cQGVLjSu6AwMYoNRY9sSD94KxRcZPNi0/Fr0hwoesNPEabW97wfVA6RshyHqQ/GbCeU4N99BcmvgWsyPFMzbBgUCcRyA9hW8z7T4AafjI7DSK/jEnjLL4E+6Rn8IIGk9SEnRJ2yatKFQHWHu8ULUidvvK6dRG8vq74eOe8eatxb/FOjQ6BWkJpAoLGIWLVifvLhDseYpNYR8rtBfkZapApF90wUSQIWGUPoZW1iMfssUvh4E6GKUQwqjEq06sdZZk5lO4HrwvIlaF90q8pzTZtC5GY+OTRZw9KL2FKyyfVVGOTNd6lscFikDwppyiKYjyGHGxapXdZAaWwKE+bZFEVB8JDlqkO+ZE+Ok/na3yMl2oanzdWnF83W9KdN7v7fPb6/eng78v3rpf0q+41DqNCrnQXDMj5DvctRtkTGhvP5tWqozTRumPM2ENqruTHBWpHUyQVySFgnU2k3d5fr1ZSnM5ZH3y93TwbwvWrhIJUEDsX9KsGsLdtJd79OaMiN7KrUqNbHrVjONHptpOVukLisR28LgSQQKaKn6Zc48wzxyiLz8ujvFDONYgQZDoFx9XauON8KyxUBIK4xcYkdvxWJ70GKDvImeWMgYDep/3aKv6eLN5MrKvqbcPyX3enLVH7VJdIV8ZPLw/t0NfF8GH54naXdQ8Z9b7c+t9uWtdphMSl/0siTAerLLjbVS/5hv3fq17SLlX6fqeLlylZs+27XuKlcnUbPa7eYo9G9u9ns7/txRtoFyV7k15ohze++3Oxei2O/BTRfYCP1PP//yYViTfoWzi/JZKuNEZpvHa2w6+8s2LNqe7ub7O9M8wkC5YOsvXXtPrR6Zn2zHTwbh+3c3br//D2LuJqk=
+sidebar_class_name: "get api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/audit/correlation/{correlation_id}`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/audit/correlation/{correlation_id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Joins the gate ledger to the audit journal on the correlation id, which is the
+identifier the platform propagates from the originating request. Without it the
+journal holds the decisions and the platform holds the runs, and nothing
+connects the two - so an agent's change could be described but not explained.
+
+The answer is environment-scoped like everything else here: one correlation id
+used in two environments produces two trails, which is correct, because the two
+requests were two requests.
+
+Reconstruct one correlation's history.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./correlation-trail.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./correlation-trail.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./correlation-trail.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

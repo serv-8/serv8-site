@@ -1,0 +1,66 @@
+---
+id: deadline-freshness
+title: "`GET /v1/incidents/deadline-freshness`"
+description: "Manual operation is the case this exists for. With the AI plane stopped, a human"
+sidebar_label: "`GET /v1/incidents/deadline-freshness`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk2P2zYQ/SsDXnrRejdBURS+BWia5tAWaLfIYb3wjqlni1lpqJCUHWPh/14MJfkbTdHmmL14QQ3n482bx3kxiVfRTB9Mw9JxbR4LUyLa4NrkvJip+TWfk28RWI/IRUoVyHIEpcpFwmcXU6SlDxP64FKVP795T23NAorJty3KgpiqrmGZycaH597Hpw4daDPeWXPdof9Sc0xkfdN2qY9aY5logcqJupJSrWZSuuUSAWJBC6QNIDQzOakSXNZOoOnaLgRImpl88YrBMvhmJlvEhFDydmbGIq/4ZyphXdSc1BvTqkOME7o/FMABM4kIa5TE2dGWYlLrGxKsESigrw0lVQgoaAHLXQYUh8xaTtWQiQsziU5WNWgTXEIYgkdYL+V4tvFdXVLDz6C08cQSNwiRkicvGe2oWE5mMpM/0PqQqPIbWgbEisC2ouTsM9J3B3RyMRNTmH3/35dmasbP83xXEKMpTEBsvUREM30xr+/u9OeUSz+P1uSXQ6niQ8O1iygPMU1hrJcESeqC27Z2Nse+/RjVz4uJtkLD+l/atjBT4xcfYZM5J682ZZ8ihVzzJKf6qXMBpRK/r1mDxsQ1TGFyj+Zjh8YPc14mhHmPeNRBaYOiklxf8dmtQ25OElYIpjBLLTb1Rz98f5HtL35DDcuWKl5jYMpCOTc61dQbJ67pGjO9240Z/59QHHREucZ132dF/4dI2gJe6fxsM1MrZyvik9l2kRoOzyj7TApyMhA7Tsyu2HfoEJ1D4K0pjEto4pdp8LvgmNrXOFf0MqTz4Ouyn9mB+pdkmbs9Ky55wCtc4vVwBJh0ddbZf9GiIZUztC4AGvkx53QcMqbgZHUtYskJN8k1uIj6oYKQS8cKsEE4EWSUWUGefvOCJ2rAMmhcNuxpO1oWQ8NVcActTVluaQEnKy1wOhMeutP3QPxJvRVHPdqrYvKUQhcTcSKu6wxAQPT1GvOyw1fAQCmbPXY5gTFyoWJ+isMQO8ve1w2eXX4p9Pn4L7yvwXKtqalCuEKlzDCI71aVArvAySQeTZ9S/hBoX9i+oK7LM3FZS389e+paLfsr4tQ7/GeUcgVJYTI/DXb7Z0iTulSK4DfUKlo584IEG5xtI0sXYjp1vnfav6xmp3+FibBdcGlrpg8vRneCH6e93/EngFVZHnePhWmQKq/v6woqYvr+m6m5Xb+6dWJdCUnxdiz25vjpdbL0GdAhmT9zoPsc4QK594OvvEJoSs4q5fJ6oI8Cr9BA0pR8I85WLIKanCRdK/KA8miNcMNlGfq3deX0oOhJVntV19otYbdWJT1VASAnJVpIjm5rb58jbSofQbaLyTcINxVU8lyT9zJ8tnVXqoqsWHelvObEfv9r+KMPtMdFhbp2FhLzQAg3isOblm2Fm9eTO231GiH2ELya3PVHrY+pYTm68vTu7T19CfKnc1BfDhvLt43528asbBykMuFzum1rdpIlMNRKln6yH8z6VR7egWiZVBfT/ViYysek5i8vC474K9S7nR5/6hBUWB4Ls+bgeKGz//C4K0wFLhGy5jxjq4NgLVqVggy4blDnW/WJ/rx7e292u78BDiMAaQ==
+sidebar_class_name: "get api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/incidents/deadline-freshness`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/incidents/deadline-freshness"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Manual operation is the case this exists for. With the AI plane stopped, a human
+works the queue with the values the last computation left behind, and the
+difference between "this deadline is current" and "this deadline is from
+yesterday" is the difference between a decision and a guess. The values are
+served as they stand - never recomputed here, because the deadline path is their
+single writer and a second writer would make two answers to one question.
+
+Report how fresh each ticket's deadlines are.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./deadline-freshness.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./deadline-freshness.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

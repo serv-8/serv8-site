@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body the workflow engine posts when an approval is decided.","required":["approved"],"properties":{"approved":{"type":"boolean","description":"Whether it was approved."}},"title":"ApprovalApplyBody"}}},"required":true}}

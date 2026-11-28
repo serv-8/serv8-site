@@ -1,0 +1,72 @@
+---
+id: create-process
+title: "`POST /v1/processes`"
+description: "The fourteen FitSM codes ship as seeds; this endpoint exists for a tenant's"
+sidebar_label: "`POST /v1/processes`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVcFuIkcQ/ZVSXXIZsME2uzs5OVES5RBlZTvKAazdoruY6d2hetzdA0aIf19VDxhYO1E+IEiIoaer+tV79aq3mKiKWE6xDd5wjBzxsUDL0QTXJucFS3yoGRa+C4lZ4FeX7v8A4y1HiLVrgSJEZht/hFS7CCy29U4S8LOLKcLCByBILCTphzgTvxaI3Xzwct4QbsHUrrGwXwInNQeXIui3pcAaCX4tHGBds4BLYNk0FDjORLxwAdFDFXzXOqlg7cNX6MRyAC8MZIzvJNG8YWg5RC8gChjEQ+CWKbGdCcXoKlmypOFMZnLHlYuJFfse1hAL9C0HUlZ+t1iiCRr7af8eCwz81HFMP3m7wXKLxktiSfpIbds4k0MvvkRldYvR1LwkfUqblrFEP//CJuFb9M+93WQqwx6X1nkGTc92ga1qqepggUJLVjXboLiT49ijsnxyaEya681Dj1IX0Il76jJ/wLJywfdU4e67wEPe6TGxdE3zuqn+rilBqvlFdeNXHGLOmIH/J4jWxbahDWhEDu3b5ZOz/wpl4cOSEpbYdc6+mbjPcwBXnLXxwPLCCdvTPh7ibldgcqlRxD/nzvjYv7rruwJ3uuMoUwod54XYeom9NuPLkf6cwzm0Ilst8Pryw+stilh1AheBmsBkN+AEusg5ZDx+O+S8SLCe1RR76+aCIpsuuLTBcrrFyGH1vqSKJZX7mHIdXFKOH3ePBS451V6d0fqofdxSqrHEi9Xo4jheClQD3B2t8sszLduGj735T4IfZcz9cfx/IjpeLej9zWJyPbh5N3o3uL6ZjAfzq4UZjM2HydViMqEFTZQUJwufe2Qv2X0u7laLe3Xwb9qaQmI494F2beYCVmorQ02Z115m5IHQPLJikV9m2mDuxDqpIpBYXXYBqEte/HIDDVnLoTi8gooSQ8O2Us+tOGzA+iU5yWc7o4pL7JqU7d84wxIziXt2blsyNQ/Gw0stV73VFzMaXvZLKtKS5CTk88c/7x/gTK7P35NxMtb+vxhepu9+UiV+ThdtQ06U4C40ylfvgimuRlicX7O12qSc4nY7p8h/hWa30+WnjoM67rHAFQWn+LLDCqyZLIdsxq+80UHTazF40PN1e9MpjlfXzZk7VWUscL6/ppa96QKt9RqhNZaYrzqNzlMpr22xIak6qnRvn1M/3wC2b+Sg
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/processes`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/processes"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The fourteen FitSM codes ship as seeds; this endpoint exists for a tenant's
+own sub-processes. A child process inherits its parent's owner when it declares
+none, so grouping work under one accountable person needs no repeated
+assignment.
+
+Register a process.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-process.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-process.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

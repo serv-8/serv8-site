@@ -1,0 +1,75 @@
+---
+id: count-open-demand
+title: "`GET /v1/counts/open-demand`"
+description: "Published for the catalogue's retirement guard, which asks the owning service"
+sidebar_label: "`GET /v1/counts/open-demand`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVktv20YQ/iuDvTQBaNkJ2qLgzU2DNJe2SN1TZFij3SE5MTnL7A6lCIL+ezFLKX4o7b1AfZFF7s7je8xo7xTb7OqPzsdJNLvbygXKPvGoHMXV7o9p3XPuKEATE2hH4FGxj+1E32VIpJxoIFFoJ0yhgm3HvgPM97kcjlthaSFT2rCnpSTUjiwOCiTCYC9ZMyiue8rwYvXL2z/fv/ttMYQVZPJWBPwAsXmeeSmBMrfycgHXoOzvSYEzxJHESuipRM2KSnDPEuzlyt6uICZYjSSWelUDLuX45VEYiQoNS+m7ApQwN2qH8NQLxEmhSXGASQIliEJL6Qk3lAEh0eeJslKCLbLaRYMPBVDydgZAQeI6hh1sue+h5Q0tlrKUN0ZEaXeux7qwA6U1bJElK+ADFsBKw8JVLo6U0AB7H1w983lnl+4CDSjBVW7EhAMpJWN87wQHspOnSHcW6Y7tJBv1nydKO/dcEG+eJHaVs1Y5UXC1pokql31HA7p673Q3WoKshpyrXBPTgOpqN00c3OFwa5fzGCVTtvOvr67s42m+363vExSn/g2eY3ofRUnULuI49uwLBpefst3en1cT15/I61lbN6avAj3CSJS+0mwqzbCmJibLCb5DaQvHucNkvkCviyc4HN1kOIZiqTEZOcpzm/PLh4pYlFpKjwFi0R+/P6vx17iFAWUHiXxMwezXUCLxVADJU2nNahlYeJgGV18d5iIesmFKaKwafPmcpcPzpNewjqbwABmHsaeTGU+5i4MDiXLDlHLR8M/HG2vyOOXZi+OUxmj/Z9AIPam5YdZsTKWjVjgTbM0ZnJey7qO/Z2mrYkeNsCZA6DkXO5GEMbKo+f9E1Za1gyZOCbpJgnFj+l/KST1CFOaxJNOwplScbV8bTlmhoe2c60kIDnnhDofKKWtvQH04gV6c6g72V7lMfkqsu+IsK+inek57+jAdufrjral+IO2iubQlLb7UztXucvPqch7Dl1b3xVffsjSxMHWs4M8S/qbEPRPJe/GFjtLcg4jLODL1YFvmdQ1xEDYxC/XAonh/BPDR8LrAEBJlE1rL9qCa53AfMwXouSG/8z3Z00QELIFsmFp2b+xl2HbGuZ+yxoHSRUd9AOWhyIC++H4KNmFbVAqwTayU53k74KeYgI+9ZNN0z54kkwFxnFzXI/qOLl4vrky2G0p5huDV4mp+NMasA8qjK6t3b2/g20CvnkO5f5gt/6/B/8waPI4zpS96OfbIYkKYUm98zkb76DavyuIov3jK4vxqttvKdTGrHdrv15jpr9QfDvZ43obm7sDZaAqubrDP9C+qefHhuBNewtna/Gad97T7h428wX6y887mxwYTWwllnlSuIwyUSm1zgGvvadRHt84245Mp9O7tjTsc/gZyd4/V
+sidebar_class_name: "get api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/counts/open-demand`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/counts/open-demand"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Published for the catalogue's retirement guard, which asks the owning service
+rather than reading its tables (`DESIGN.md` section 5 of the catalogue's
+design). A ticket is open while its state kind is `open` or `pending`: a
+pending ticket is not finished, and retiring a service out from under one
+leaves a requester waiting for an answer that nobody will give.
+
+Count the tickets still open against a catalogue item.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./count-open-demand.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./count-open-demand.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./count-open-demand.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

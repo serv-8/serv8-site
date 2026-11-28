@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Delegated"},"403":{"description":"Only the claimer may delegate"},"409":{"description":"Not claimed or already decided"}}}

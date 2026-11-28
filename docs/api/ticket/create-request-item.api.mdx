@@ -1,0 +1,72 @@
+---
+id: create-request-item
+title: "`POST /v1/requests`"
+description: "The parameters are validated against the contract the catalogue stores"
+sidebar_label: "`POST /v1/requests`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV0tz2zYQ/is7uORCyY84Tqqb2+nBlzTjuO3B9lhLYCkiBgEGWErWaPTfOwtKFi05SSfN5FRdJILY5/ftQyvFOEtqcqMife4ocVJ3hTKUdLQt2+DVRF3XBC1GbIgpJsBIMEdnDTIZwBlanxi4JtDBc0S9eUBGF2YdQeIQKd36kqoQKb+MYQE2wSJaZvJjuICNeeAaGUygBD4wJGSbquVz7Tbd+khVl8hATZEgItcURdSLow/iljdQoXXWz8AhUyygJI1dIsCtLYqwqMOtT13ZWE6AUKKBKsQGUh06Z6Ak4OAMYBk6BstgfXYlYUNQRkKux7f+1l+hHSoGy9Q8ZQYHqZAXr9LTvW1IY1Wo0FJEyfilUROlRTndby7ei5wqthj9GsxSTVZKxMmz/MS2dVZn+aNPSWBbqaRralB+8bIlNVGh/ESa1Uv4lsEsJXSIaJMk7Xkw441xG8kIWdjqB+J7a1ShnqLLXvZnW78frJfHzJ7MrDZKnGwp5QAORHfOJo7Wz1ShBBBkNVFdl3UfOv88vz3Bts4niWqs1k9OTFZfp/dAmiKkThJLJmt4FtULnh7qlZsQqid3FpbrzCHc5nVdDJL5XdH34s+iLskFP0vAYazW2QI70fpbZtVVf+uSqclMWq/XQ3Q5dpQPUht86oE6PT45TNzVkO2RdIiGMiF+DC0v9sqph+biwyXQYxsSJbC8z8ucou8jZ6ESI9PPIqllWGDK5bbropkONLeGvKaXmbp9m5NRda6yriHP4KgS3Gvre65+r5vPq/6/lk0B6CKhWe4mRq80Bokj3keqdn7e7Bz1nXOHk+gC2mC9GLCeQ7a51fQqQVomcRre05wi6EiGPFt00MgAsOh+TBFvtKTO8WFW/pbKHvoFkbiLXlIRBDbLUAvunc96es59041pS95YP5sWMMUFWrZ+do+tGEEnhz0THJkphAhTGX1kpj+wvdgvd5VBP/nL0kL6ybpQZ8fH3ySNCQdTfn80qqzq7FDV+wCp0/XGv3zt9PRli3ulJ/n34QVLggfpLlpeqsnNSiWK83eT3sD2S1YWoerd+q5QDXEdZFy3IXFuJVyriTqanxw9rVOFksZ3tZvcvz9i0zr6QmtRryt896Y6Pxu9eXvydnT25vx0VL6u9OhU/3L+ujo/xwrP95vYANAB2v9OlfQKX4VMjg2gH3Pc131i9zlx6bV0IM4rlmTI6h1qDXqckTSkCYTGW12j9+SkXPGB8vgb7l8jNCZSkoVoZlPe0vKm54I0RWcr0kvtSE4jEVhvSApBrGsX9EOSBS4R6C5xaCiOanIG2DYkg58eteuMVN4sr6oZulRkxxv8FKSL9LEkmSPOavIp4+KxkTxctKhrGp2OjyVLc4qpT8HJ+Lg/Etgb9AOR6Yc/Pl7DkADT/QwO9rb/V+ufslpvmh7TIx+1Dq0X7LroBIu+ZG/U/GRXVHlTraWkJzdqtSox0Z/Rrddy/LmjKN3hrlBzjBZL13eDQtWEhmJuHA+0lG2rh3l0LebluuvEjYOdaF1sJS60ppa/enfYdYRrqlDl5u9AE4zIRFxIKLhQE5X/V4h0HuD5bKUc+lmHM7nb65TPP4GC8yQ=
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/requests`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/requests"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The parameters are validated against the contract the catalogue stores
+before the row is written. A request that does not satisfy the contract is
+refused here rather than parked and failing later, because a requester who
+submits a bad form should be told about it in the same breath.
+
+Raise a request item against a catalogue item's request contract.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-request-item.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-request-item.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

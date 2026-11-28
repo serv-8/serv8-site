@@ -1,0 +1,1 @@
+{"responses":{"201":{"description":"Problem created"},"409":{"description":"The cluster is already promoted or below threshold"}}}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Serv8">
+  <title>Serv8</title>
+  <!-- The shield silhouette every Sentin8 vertical inherits, so the family reads
+       as one product line at a glance. -->
+  <path d="M64 4.178C50.209 15.267 23.251 33.037 11.096 26.5c0 0-11.129 85.029 52.904 98.323 64.033-13.294 52.904-98.323 52.904-98.323-12.153 6.535-39.112-11.232-52.904-22.322z" fill="#3D7EA6"/>
+  <path d="M64 17.655c10.264 8.253 32.446 23.427 41.49 18.564 0 0 6.164 67.184-41.49 77.078-47.654-9.894-41.49-77.078-41.49-77.078 9.046 4.865 31.227-10.312 41.49-18.564z" fill="#5FA8D3"/>
+  <!-- The process loop: eleven services around one accountable owner. A ring of
+       seven nodes stands for the FitSM process chain, drawn open so it reads as
+       a cycle rather than a ring of bullets. -->
+  <g fill="#0E2A3D">
+    <circle cx="64" cy="48" r="4.2"/>
+    <circle cx="81" cy="56" r="4.2"/>
+    <circle cx="88" cy="72" r="4.2"/>
+    <circle cx="78" cy="87" r="4.2"/>
+    <circle cx="60" cy="92" r="4.2"/>
+    <circle cx="46" cy="81" r="4.2"/>
+    <circle cx="44" cy="62" r="4.2"/>
+  </g>
+  <circle cx="64" cy="70" r="9.5" fill="#0E2A3D"/>
+  <circle cx="64" cy="70" r="4" fill="#5FA8D3"/>
+</svg>

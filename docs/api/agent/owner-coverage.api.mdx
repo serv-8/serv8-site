@@ -1,0 +1,65 @@
+---
+id: owner-coverage
+title: "`GET /v1/owners/coverage`"
+description: "The answer is environment-scoped: the caller's tenant context decides which"
+sidebar_label: "`GET /v1/owners/coverage`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV02P2zYQ/SsDXnpRvJugKArfgiJJc2gDJCl6sBfrMTkrMUsNFZKy6i7834shJcu7dtAELXrqXtaW5nvevBk/qIR1VMuV8gNTiOqmUoaiDrZL1rNaqo8NAXIcKICNQLyzwXNLnJ5F7TsyS0gNgUbnKHwXIREjJ9CeE/2RwJC2hiIMjdXNmrvgNcVIETAQWIZsowJkAzgaAexT44P9k4xIpMGfeo2A8T5CGqymxZpfe2cs1zmGR1KWkwfPx9gH3zsDXfCm1wQIgTofEqQGEwRCI3YB16x92zlKBKi17zmBv8vGfaiRbUSpCgwNMdgkBUG4pOGZ1lxKsVjzmt8Xb0Pjs04RxK0juPMBCHUDY2kWqlK+o5AdvTVqWRpzq/2OAtakKhUodp4jRbV8UC+ur+Xf4569ExU4Ucnt4CSS2HXO6mz+6lMU8QcVdUMtyqe070h8bj+RTuoSFiarYwWXX5tUoM+9DWQEa0cYSLIDk1GV6nn61NoYLdeqUoNNje/T7Rb1fd+pSllDnGza3wYxL74EsF2QiiVbKnJBZk5s670j5LPMfm8oNRRyqycD0Dk8AohMQWn00v0suxkD3UBLyHHNyPvUWK4X6jBnMfu2nKimoCp150OLqTz64fuzYH72A7TIe2BsxT9kCFyKjT04zzUFuGc/5Dq3lm3bt2p5fZiK+09CaHA3h3Bmf27k7ANDwL30KlEb/x5T75gmmORxP4fYF9Bza01GthGAS6VGMIVb+SLvCmzGr2c4efT26xGCUBQF81k3D/jL06deKKXEW0Bjhba2kVjTJIBQY7eAt5lESp5k1rwljX0UgppqMjQ+Enh2+xEGNoJnaLyzBveFgiZZ9ltv9qCR17y1wqk1Wo4jzQ1E9xPVCuVRKPQs/Dk0FAiSBzRmrj8TmbgWJo1EYFMG9li32G/nqq1UTKHMLPfOXd4iTd8iZ7rIDqLAaqxKVSi11FOc5LbOTTlaf2z1bYrw2qYPv4DIZ8UMhK9SNDZ2DsuQZdUCnrO5XZ1A4nJyp+Rx7JEMJEtFtwS15ylFkTE2kE4+7GFAaf5IUxlIm18908goWfhzT7EsHRyRE+9l6x6ZQJ73fLQydnjNmzt0kTaQO1vWn3Q97znQktC0G6Xts58JRGVh9umkNt86KxL/hM0G40xlmACdO7H87Wg63TcZWXOBA5UhKW09oYsLuDjyYN9nPjl3dNxhh0Olkk2yT9RP44i894P4+KIWxUpYTeAJPhih0MO86/4xMXNO8gkpP9ma/4KTkdyeeLpUjkxk6iB/lYqk+2DTXi1XDypS2P24xJo4LXPPl4JGtVzdHG4q1VJqvFw7NcmK6DA1aqmuds+vyl16dXLMWL7zOavR+Yds+aVYPsvkjagxCvHKUSKAzIHAThaBRlfO1zvfh0TER7QWr1V+mWMG4VPLdczjlRqy+VD17Ns9ODSGQjW9ghoTgSMji5l2FPZgfIty7lLYWS0bjmPvUl7YzmrimEmrkJd62aFu6NmLxbWARaiyJPN8cV0edT6mFvlEZfPm1Ue4UK7N04o8zLfg/6f9f3/aj5MoBbzqHFrOdBCcNKaAfqV2z6dLJuYDZwT+TaUaH5NIPDxsMdJvwR0O8vhzT0GG7KZSOwy2nLyrm0Olmrzm8/zd016gpTV1MiY7dH2+1p7+HHg0jW9efVSHw18cjgCX
+sidebar_class_name: "get api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/owners/coverage`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/owners/coverage"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The answer is environment-scoped: the caller's tenant context decides which
+processes are in scope, and a caller authorized in two environments asks twice.
+Folding the environments into one answer would produce a report that reads as a
+complete account of the organisation when it is a complete account of one
+tenant.
+
+Report who is accountable for each process.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./owner-coverage.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./owner-coverage.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

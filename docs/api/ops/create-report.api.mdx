@@ -1,0 +1,71 @@
+---
+id: create-report
+title: "`POST /v1/reports`"
+description: "The metrics arrive computed; this service stores them and publishes. A"
+sidebar_label: "`POST /v1/reports`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVcFuGzkM/RVB57GTFHvYnT2l2x56CFq02UOQBDVHoj1qNNKU5NgZGP73BTUTx10X6J7XB0MjieTjeyS1twIbtvW9JewzCdvHynpkR6GXkJOt7W2LpkOh4NgAUdiicbnrB0H/p5E2sGGkbXBoWDIhG2mxM5C86YcmBm6Rl+b6ISUgAlHzwCYX7xDLvYRbJNPE7J6KtUlD1yBxbcBMsMwuSJsHMT1lVgcPiSXEaMBsIQY/X1s+pIf0aYpqwLBA8kDHU1vZ3KOCyOmDt7V1hCD4dTq2lSX8PiDL2+xHW++ty0kwiS6h72NwxfLiGysve8uuxQ50JWOPtra5+YZO/ZwT2GQ/mnUmU0KGtDmmtpzjBkKvOvRIIXtbzYuvLFCwzZ+Y9GzWQ8XqSXOSgKxIXg7q/U9ArMNmIOTqqJ9pRuOyx6U9vAQ4SYeFQtqcpbPaIT7FcWUymVWXk7RxXJ14KBB/6UXxRGAxHhTDFgl9ZVZ3d3d3i5ubxbt3P7icSPhPTteBfuH1UFkJEtXPX6UAPhchiuoHPX2VQ2jAssF9TjxR/Oby6pzeuejQK+jfLi/Pb9xAXGfq0JspJ6XPgyBPFn+cW1y/FD9EQvCjwefAwqWMSt/NiilkRjdQkNHW93ur/fh7nXuuJwf1joKgre8fD4+ldlrV2faZS2GBtLa2F9uri5cZUFmt8c+v3fD+GbpeGdsfy+RVg1PZz3Zn5V72D5UNaZ2LlLMGXwrajz2fyXm9hRChCTHIWAaFNmRIQ5CxMg56cHogLSG3OXoud9aZ0AELV2WU9EgLl7suSIdJTEMIrjU7EP1vdZhghJ7RGwkdGnx2cfDIxg0suUNatBi96UIaRDtHI8wszebzrDJA+JO+qmwMDhMX6hJ0mvB1D67FxZvlpdKxReIp3avl5bSlwnSQTkxWnz5+uTUnEq3+TdbJtPp/Tey54wWf5aKPEJIyNFAstVhK995ur8oQPT5grVZ2fW/3+wYY/6Z4OOj29wFJO+SxslugAE2cmqKyLYJHKs3zhKMOhonMxa1G1+txUBRnz8APDaUi2co28/PRZa82BDtFBztb2/ICqXWZJGVvbyOkzQAbvTv51N8/F7etkA==
+sidebar_class_name: "post api-method"
+info_path: docs/api/ops/serv-8-ops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/reports`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/reports"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The metrics arrive computed; this service stores them and publishes. A
+narrative is optional and never blocks the numbers: a report without prose is
+still a valid report.
+
+Publish a standard report.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-report.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-report.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,74 @@
+---
+id: record-health
+title: "`POST /v1/deployments/{id}/health`"
+description: "A change cannot reach `completed` without at least one passing check, and an"
+sidebar_label: "`POST /v1/deployments/{id}/health`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1vGzcQ/SvEXJoCa8n2qdib4wRoD0UK2+1FNqIROdLS5pIMOStbEPTfiyFXlmwFCdBz97TL5Xy9mfdmC4yrDO0MEjnCTPDQgKGsk41sg4cWrpTu0K9IafQ+sEqEulNzHfroiMnM1bPlLgyskJX4YBU8qYg5W79SuiP91Cj0RqG/94N/8uHZqzUlY3UxWFNW3JEyFF3Y9ORZrW22C7dRIZJXCbmjpLhD/+p1sbn3obc52+An6kot0ToyNZhKwbnqcsx8gfqpZEC95fqH1hJH3tjqJ+J7nymtrSalg89DLzkFldBmUuiV9doa8jy59/f+hnRIRsWQ+ew4aUp2aTUKbhNoIERK5eMPAy2kYvS1I3TcQQMRE/bElAT9LXjsCVqwBhqwAnvEcu1tLz4dopWbib4NNpGBltNADWTdUY/QboE3UfxlTtavoIFlSD0ytDAM1sBu91CNKfPHYDZioYNn8iyvGKMbC5k+Zom8PXUdFo+k+STFu47UIpiNWoakatHSsFr3CUaHAmZQmpdlAGMS7NhSLonV80NkTAk3ghNTn3+e0RdP+/DjfFAeHL8PXzrQwDiYp2kYYrTuEG52ANcPzp0S53aIMSSW6qvtBHbN2OjTBp2iWJL9JSuxKKb71H5qPReazBs1F1rMVUhqPvJuPoHdrgG27MT+9wLLtQS6jaQlyCl25DltVKSkDGmHac+z77kqw7ST87ejWQ5yDD5XMC/Pzyumx8Eqr8hIGpfnl6cX/hlFw/q9+rTvlSMzbnLRjZJdJj0ky5vCMWH4b23VhPZg05ahlCsPQoueuAvCWOF3ISp30MJ0fTE92OTp1prd9JXNwpKbA58+v6Dkdzy9s8MEHQ1OZf3r92uH90e7h53owTKUpo9Q35Y6rksdJ72/HsXaiVLuqdYUmESWPaYUnkXkHgev5Z8IK0t7izbiwKFHtlphjCms0VXbzEEav3Ci7wmNHbJg3UcyCldofWaF6vrPTx9VIpFvCSqSe4RZjTSuEXqxmQ+rw4/xynBJBUJPZzX5XGAckbqKqDs6u5ycj4TIteqLyXk9kqb16I9M5n99ub1TP2jf/D2GR1r4//b7r9tvVCimF55Gh9ZLd4ZUBLRSagbriwL9a1eggbbstZFXDw10QsJ2BtvtAjP9ndxuJ8ffBkqFsQ2sMVlcCDGEYjbLu4F2iS7TDxr74WYUqF/V+6363dT3u8fL5lmjG+QLGniiTd3bhaodoaFUUqk/rmvAszsxPxiebNg3yiMTCw0sxs3cByM2CZ9lZeFzDRxKUUVNy9kWHPrVgCu5W33K8y84VHuX
+sidebar_class_name: "post api-method"
+info_path: docs/api/change/serv-8-change
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/deployments/{id}/health`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/deployments/{id}/health"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A change cannot reach `completed` without at least one passing check, and an
+unknown verdict leaves the deployment visibly open rather than passing by
+omission. A failed check rolls the change back and emits the event the ticket
+service consumes to raise an incident.
+
+Record post-deployment verification.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./record-health.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./record-health.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./record-health.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

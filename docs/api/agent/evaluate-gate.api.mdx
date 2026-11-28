@@ -1,0 +1,70 @@
+---
+id: evaluate-gate
+title: "`POST /v1/gate/evaluate`"
+description: "Every call produces exactly one ledger row, whether it allowed, parked or"
+sidebar_label: "`POST /v1/gate/evaluate`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVV01vGzcQ/SsDXnrZyE7aQ7s3NzCCXJqgcduDZUgjcrTLmEtuhlzJgqH/Xgy5a22ttE6BXuqLZYrz+d68oR9Vwiaq+lY1mEjdVcpQ1Gz7ZINXtbreER9Ao3PQczCDpgj0gDq5AwRP4Mg0xMBhX8G+pdQSg02AzoU9mQp65HsyEHjpDXlLZgFX+RA0MluKkFoCQ9pGGzxYk//GvuewQwd765z85Q6QwmLpl/56h27ARIDQ5F/eAJMOXCx3xMbqtFCVCj0xShnvjaoVjXarXGelmL4MFNPPwRxU/ah08Il8ko8SzupsefE5ShceVdQtdSif0qEnVauw+Uw6qeftummppDWGk5rGSICl1quP7wG1pj5FsCnXdNPaCJ1lDhxhHYl3P9Y1NuRTXUtijDrFun6HiX4tztYQfPa2t0wLuGlp6SP1yBJbUgR6sDFFiCFf+9CTl8Am6KEjn8BGaMhLg8jAlkMHCC5odEtfaoW9TW0YEnR4b32TvcQWmQw8pQQ6xzPUkzdTRlOIXPzSO7th5MNibLllMsK2XN3KYydYoM7tqxTbeL/SDmPM1wXVFdNWVcoa6vqQyOvD6p4OQtSeBeFkKWbUio8TQjGx9c1XETKhQ+uhmFSwDZwzL1xeqGM1T++bPOb7gFFalR3o4LfWkNe02vQnH7fK+kQNsaqUH5yTOraBO0yqlq++f/NV9zz47+JI8wLA6Byshw1GG6EP1qe4gKtNlFRkxKI0vbPedkOn6sucFTO5jMzKmnlaT7VNWZ0nMTOWOQ3b3LSJ3anFNEmEjKKNsxnILH+bB94IJdGXjr0KbBvrMwl1i74h0OhhQ/A5WE8GNqjvIRUO9w6T9GrpefB57uU0heCKPuUMMIrcCKI2ZSCeE+dFON+fDOCeDhUYYrubpiQVNEr4KXQONKPrN1FmJlqFiJCQG0qxeDtNwrd5s/Ee8v3sMey9DK1IidUEGKNtpJ9jK0vAHCjK7K6wC0NRv39BiGxaoB4r0KHrbIp5FXjZA+MBoD8s1PFYqWSTk1JmWpYl+Hg8zgUi8UD5IPbBxzLhby4v5dd5HqPmq+o/V/HR81y6mdLAPkv3M0ljioNL58oknlbThntp7J7EYBis+bp4TbtyJBBOO/ZvlmbhJsa5OL4I7x+t1S1swiAAs+172eUyVSXa6DTX+yI91/kxsK5gLaZrCAxrQ/6wPmfE76XfEyOOlfrh8qdz0H8JsLHeCMMDgw9Cd+K6LES2iWS9MW2HSCbHiKQHtumg6ttHVfZrWa+ixuzR1flVUN/eHe8q1VFqg7wZ+hCFHD2mVtXqYvf6Qq5dTE8JVSlh1ozG1w/Y9Y7m++jUlflOOZ0+WxSX5yJ9unumZaev5uozO52pyOn0ryM/nYtW+m3IeI6QfMqdupK8z1B9F3bSOdlB0/7MjZWZSVajK3Bsw8CJyMtq0BRjgSpWRYby1hyhjJOkWwYcUvChO4BDY4irJ7XPUzm+OSk/TcddPimdDl5YmVefs5p8zGiMXb/qUbf06s3iUsrdEcdSzOvFZTkSxDv0M5P1xw+fbuAM+/XzhsyekP/nR/M4yoke0kXv0HrpysBOCixzcKt2r1Wlxmf00yzcVaqVcalv1ePjBiP9xu54lOMvA7FM3l2ldsgWN65MWqVaQkOch7LQ+W1p4asbyUKuu0GyOdPyYzVZXOWX9D/enU+0gKkqtRlf/V0wYsO4l2HBvapV/sdBrLN257NH5dA3AzZyt/iUnz8BvUeo2A==
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/gate/evaluate`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/gate/evaluate"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Every call produces exactly one ledger row, whether it allowed, parked or
+denied. A park carries the decision id the approval will apply to.
+
+Evaluate a gate and record the verdict.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./evaluate-gate.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./evaluate-gate.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

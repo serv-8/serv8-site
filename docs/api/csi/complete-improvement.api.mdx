@@ -1,0 +1,72 @@
+---
+id: complete-improvement
+title: "`POST /v1/improvements/{id}/complete`"
+description: "A realised return only exists on a completed entry; the storage CHECK refuses"
+sidebar_label: "`POST /v1/improvements/{id}/complete`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVMFu20gM/ZUBT11AjZ2ih4V6ao0CDQrsLprsKTHSsYa2JhnNTEnKiSDo3xeU7ESJg37A6mKZGpJvHt9jD2J3DOU1+CZT2mODURjWBTjkinwWnyKU8NkQ2uAZnSGUlqJJMXQGHz0LmxSNNVVqckBBZzAKdZ+M1GhYEtkdmtW3r6vvhnDbMvJNTBENoxi0FDxSYWx043mXGuujyYTOV1bwmHIoppEm7fHsJt7E1aGhsdHM0I+1CKtEznjh18DPoICUkaze7MJBCUfgt7MiUEC2ZBsUJKWnh2gbhBK8gwK8UpKt1PCap4sZjvEo4a/WEzoohVosgKsaGwtlD9JlLchCPu6ggG2ixgqU0LbewTCsp2Rk+ZJcpxlViqLYyh5szkEJ8iku7lhb96el0+YOKznBeFWj2STXmW2i49R83L2iUXnKpEyJR9aqRyJvKfnnLtcQ22aDBAXENgSVztNNXGo3Ad8EcDKVYShAvAQFfpzsjM2Rg0EPvWR0DHBOkSeQH5ZL/XnZ8FjPwVDAx+XH0xN/JcNtVZuU8QULIyzGqiUv3agDRtr/WVbsy9mx8oG8KBlrHVuDUidVVk48KUlqKGGxP1/MXbbovRsWR/VBATrIH88j//po9dMp9ctBJbhN4xAOlF2OsFaXF2+yPbcH4c6zIBmprTz5K1GuVQAOLT/b8QHxPnQmZfGN51Fuhisbp9xMybUVstn66HzcsSEr9VQ5GvZhdGMrqRkzVVHBVxh5vNPBUJ+zrWp8/+FsqcPZI/EE+/xsOYWUxMbGWcrPf/6+vDK/p/Pnax5m9vmfbbOD2wUfZZGD9VFZaynonSfpXcP+XNfWfMUXUI4L6kl/6wJq1Wt5DX2/sYz/UhgGDf9qkVT86wL2lrxVT6sVnGd9d1BubWD8DeHvfhxM+4c52ZBvwj8EbexAm4ZW/0EB99hNS3hYDwXUaB3SiGX6sJo6vr/S9OfEk235wqWqJihgc9iyTXKaQ/ZB17d9mBqn8VbTHtRYD8HGXWt3enaqqc9/vC+TJg==
+sidebar_class_name: "post api-method"
+info_path: docs/api/csi/serv-8-csi
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/improvements/{id}/complete`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/improvements/{id}/complete"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A realised return only exists on a completed entry; the storage CHECK refuses
+one set earlier, and the domain predicate refuses the state move.
+
+Complete an improvement and record its realised return.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./complete-improvement.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./complete-improvement.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./complete-improvement.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

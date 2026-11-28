@@ -1,0 +1,71 @@
+---
+id: import-definitions
+title: "`POST /v1/definitions/import`"
+description: "Every record is created fresh in the target environment. Nothing is updated and"
+sidebar_label: "`POST /v1/definitions/import`"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "post api-method"
+info_path: docs/api/catalog/serv-8-catalog
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/definitions/import`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/definitions/import"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Every record is created fresh in the target environment. Nothing is updated and
+nothing is shared: an import that updated an `env_id` would make one row serve
+two tenants, and a change made in one would silently change the other.
+
+Import a definition set as new records.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./import-definitions.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./import-definitions.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

@@ -1,0 +1,73 @@
+---
+id: apply-approval
+title: "`POST /v1/internal/approvals/{id}/apply`"
+description: "The approval is only valid while the ticket is still parked. A record that"
+sidebar_label: "`POST /v1/internal/approvals/{id}/apply`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVcGO4zYM/RWCpxbQJDOLHlr3NC2KYk8tdqfoIRN0GYkTayJLXolOJgj87wVlp5nZLNofaC6xKZF8fHykTyi0Ldis0EfhHCng2qDjYrPvxaeIDT60DNT3Oe0pgC+QYjjCnoJ3cGh9YJCWQbzdsehxER8C9JR37BZwD5ltyg6kJXmMXdqzg+Kjndz0mgYPngvEJK2PW6Do6uHrpF2NB0UosNG8tn2MvsChJYEiqS9A4Nj64lOEQNFppBSBztAUANiW4pYdDNFxjkzSgpfFY3yM930fjkDxkvUcbYEGU8+ZlI/3DhtUwMe/zhfRYE+ZOhbOSuUJI3WMDXqHBr1S2JO0+CWvv5LwBXK9nPnz4DM7bCQPbLDYljvC5oRy7DVkkezjFg0+pdyRYIPD4B2O43py5iI/JXdUD5uicBR9rATbin/5XDT56Tp02jyzlSuU2v1NcsfakUPKu6eQDsBx6yNDn4poDzi+Yc6XWpdjt3hT1AqnK+xUZX1WVsVzmTFOJxdEm5QCU7yC9GfL0nIGL3CgAmfPBY6jQfES1Pl+BlP7WjkZ9fgtw9VQ+hTLBOLd7a3+vU13X+XpcDT43e0P1+fK0CzyKu8fr8RbVVvRFbZD9nKsMimc9983kzyb8/w1/MJ2EMZmtdaudixtUtEp11Vq0mKDy/3d8uyyPOcqy5N347LKEw1qqz9cRPHLC3W9cvOa7JkFH59SZX5m72OF9lChXfH/Pmpvo9RB1SK8VQZqIugo0pY7jtJA6qLXiYscwEehHcPBSwt0vs35hpzLXApk3no1mMqeDamwg+Cf2B6tjry0mRl8dNxzrNltSHan6kuFwQ5FUsf5puXgQHzHSjy/2DA4dga2JOzgkL1wMRV4R88pg59rKarU4C3HUhmaR/i+J9vyzbvFrbZ/z7lMFNwtbieTdqWj+Mrl0++/fXyA/+zPpy9pfTWx/69cNOclIPwiyz6Qj0r3kIMyNQ3BCvd3dcPOXy6D/xCNBpu6UadZWBtsdXyaFZ5OGyr8Rw7jqObPA2edxrXBPWVPG5X/6oTOF3122DxRKPwvvfrmw7xSvoWvbPSvVjEbKeqU7ikM+oYGd3ycPhvjejTYMjnOFc108POU8+ZB3S+OV9v9zdpQNaLBzfxV6JJTn0wH3cx0mBKnWlddgdV2wkBxO9BW704x9fc3dADhtA==
+sidebar_class_name: "post api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/approvals/{id}/apply`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/approvals/{id}/apply"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The approval is only valid while the ticket is still parked. A record that
+moved since the park applies nothing and the approval is marked stale, which
+is what stops a decision landing on a ticket that changed underneath it.
+
+Apply an approval decision.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./apply-approval.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./apply-approval.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./apply-approval.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

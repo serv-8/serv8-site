@@ -1,0 +1,1 @@
+{"parameters":[{"name":"correlation_id","in":"path","description":"The correlation id","required":true,"schema":{"type":"string"}}]}

@@ -1,0 +1,63 @@
+---
+id: check-owner-validity
+title: "`POST /v1/internal/owner-validity`"
+description: "Flags, reports, and does nothing else. No reassignment, no default owner, no"
+sidebar_label: "`POST /v1/internal/owner-validity`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVk1v4zYQ/SsDnrVOsiiKQregwH4culvsbtuDHWRH5FhiQg0VflhVDf/3YiglTpygKdBbfbEhcT745r033quEbVT1WvmRKUR1VSlDUQc7JOtZ1eqdwzZWEGjwIcUKkA0YTxHYp85yC+QireCTh0AYo225J04VsAdDW8wuQUktTzasHWGQKL+F1BFsLTlTA0KLA6QOE3QYoSFiuMuWkptga50jAzYup9g33kwbvmU/RsDG57Ta8IZ/7kjfAu0oTDAErynGuTJgi5ZjKgWtIU42TTA4ZFqpSvmBAsplPxpVKy1Zrkvc9Q6dNTZNqlKB4uA5UlT1Xr09P5evpzh9LqXuQxa8VKW050ScJACHwVldap3dRInaq6g76lF+pWkgVSvf3JCWwKfpv3UEgWKBcwvI89XeHOtlXpU+77INZGSi5SpkVKVaHKKqlKNtus48T6m8uEfjOhDqDhtHQoAhCCbJzre9T3Ns0XKiloKq1NaHHtP86McfnjX9wY/QIz/MgyKMFAiWlNJwb9n2uVf1+WHp81gHQ0AB3ybq4+sQXT6Mfex8pGX47MF5bikIfN7tKJ7itERdW1PGZUhVirGncgxlTs8xkVPHhmISTj9r6GOK8M6mr7+AnF+pw5L3XwUaGweHE0hECZ05GXNzjF8fE3B27rl4hTUxF7ggkPbBkAGMgFr7zEkGXrTzpbCVDARMHQVRIkPRKpm66GaHLpOIkHZCGk1Cw7HzkCMZSB4a2vCjtBWMndWdRIwia0dJBNzlHhkMaWuohFsxkrFc8NEcXkDogWo5l0E9v+gSX3Itg3sV6T+6qVxv5oqNoD1HayiQgdaLQRwOlUo2ObrX+HscpMLz+p7pdeodXhTdsc/Ge0fILzRKy2ROPQyQo6jKlEleihPMTqp9dkZsGkqhY5hY7CLBexeffX02Lcvthv+i4MVuI4wlTSCcmVNowdBY54QCHaFLXbnXqb38F8MoNiEJYbSp8zk9WB40pDFHOj4YMUJvY7TcFgg+lQVRFsbSCliBhGwQxDSt4GWrGAsuPhJDMwFu+MY38965P83H1DpldG56LCXY+nDiaafk+X3x6y/FytVBPpXqKXVets/go/jagKlTtTrbXZwJdIHRnT31e3FF3vqC8ZL/K4XdT/VlK8vmFNf3fidZRLZbP5MoynHYiadpdLPItz6HJLv3yf6MVXmJkhkay8ZyGwtfZkwxJ8++n8ChMbLol1fQYpIhGlHAvJeN79FyqW01FbFll4ojO6uJY5HCbJLqckDd0Zu3q3Nh145CnC9zsTqfHwlaPfKjkO+/fv76Df4Bt++n0OyPC/r//1dnkWOiP9PZ4NCyoJiDExhmzq3V7qJwa0ZPLWvnyLurSnVC0nqt9vsGI/0W3OEgj+8yhUnV66tK7TDY2dfWV4dKdYSGgqrXe3VLk0xWaxqEpWWryKY//Wd0uHqkChmqOhz+BikNxAY=
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/owner-validity`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/owner-validity"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Flags, reports, and does nothing else. No reassignment, no default owner, no
+clearing of the field: a gap that has been quietly filled is a gap nobody
+knows about.
+
+Check every process owner against the identity plane.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./check-owner-validity.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./check-owner-validity.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

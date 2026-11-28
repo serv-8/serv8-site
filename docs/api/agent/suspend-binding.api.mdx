@@ -1,0 +1,71 @@
+---
+id: suspend-binding
+title: "`POST /v1/bindings/{id}/suspend`"
+description: "Suspend binding."
+sidebar_label: "`POST /v1/bindings/{id}/suspend`"
+hide_title: true
+hide_table_of_contents: true
+api: eJy1VMFu2zAM/RWBpw1wk7anQbduKIadNrTdKQ1axmJidbbkUpJbw/C/D5Sdpm223ZZLZEokHx8fOUDEXQC9go11xrpdgHUBviXGaL37ZkBDSKElZ+7mF1BAi4wNRWLxHMBhQ6DBGijAOtDQYqygAEOhZNtKINDweXJX+RnTY7JMBnTkRAWEsqIGQQ8Q+1aChchTrq3nBiNoSMkaGMf15EwhfvamF4/Su0guyhHbtrZlhr58CJJ2OA7tNw9UxiN8NxWpjTe92npW6BSm6J1vemWotMF6t5DKWbiJloIEpM4aciXdMW0PCVYH8C7VtRB6nGnvqpi2xPmEqmXfeHmkmhSiKpG5X8A4FhBtrAX7DaMLVp5cTSTAKNdv6cyG0HoXJpjnp6fy9xbE9dRVMjl+oDKxjX3uZyDuPmnckYt6brqeRQB6tR6PCppjqfnx4tbdur0NX6zqsiPu1RPbSGrLvlGxIpXTKBuEiBTIqOSirRWTdSFiJCO0NxQrL1psfYhZgLECDcvubLnX7XKwZlzuYRYg7b86COXyGZtWKHzftX2zRtHu1uc2zmRfZx4uBOCRWr76jtih9E30IpVk2lQn8iix1tm29YkjkZPWlhSC8k+OOBSvSt8XoNAZMVs+SK9GY4iL/ZXaYSRVk9kRK8psGt+gdTm3LUmV3oVUxyCk1bYkF3LJ84RetFhWdHK+OJVyO+IwFXO2OJ1MQm+D7pXL/Y/v1zfqr0Tfvyfm1Tj+f1nMAx3pOS7bGq2TGhLXAmOSyAq6MygOy60AnffPXifrAiqRlF7BMGww0E+ux1HMj4lYxmFdQIdscSOSWA1gbJCzAb3FOtA/yv9wNU/lR/Vm9/0R9WxE14MkrJN8QQG/qJ9W67geC6gIDXHGMV18mbKd3Ij7wfFoD8rMvgyRtFRImfdn4434MD7JYsanKbHPFeX9kW0D1Oh2CXfydoopv98m/y3J
+sidebar_class_name: "post api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/bindings/{id}/suspend`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/bindings/{id}/suspend"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Suspend binding.
+
+Suspend a binding. Every write from the agent is refused until reinstated.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./suspend-binding.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./suspend-binding.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./suspend-binding.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

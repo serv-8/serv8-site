@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"A JSON-RPC response, which may carry an error object"},"503":{"description":"The listener is disabled"}}}

@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Recorded"},"409":{"description":"The change is not awaiting a decision"},"422":{"description":"The blast radius is stale"}}}

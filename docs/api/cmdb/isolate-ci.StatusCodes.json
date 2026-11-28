@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"CI isolated"},"400":{"description":"The evidence reference carries a credential"},"404":{"description":"No such CI"},"409":{"description":"The CI is retired or already isolated"}}}

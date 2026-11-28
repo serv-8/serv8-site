@@ -1,0 +1,1 @@
+{"responses":{"204":{"description":"Decision recorded"},"400":{"description":"Unknown state"},"404":{"description":"No such forecast"}}}

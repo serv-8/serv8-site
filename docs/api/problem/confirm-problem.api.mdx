@@ -1,0 +1,72 @@
+---
+id: confirm-problem
+title: "`POST /v1/problems/{id}/confirm`"
+description: "A problem manager accepts it. The confirmation is what turns a correlation"
+sidebar_label: "`POST /v1/problems/{id}/confirm`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVMGO20YM/RWCl7aAYnuDHFrdkqCHnrrYbE5eI6E1tDXZ0YzCoewVDP17QUnOrtdt79FFEmf4SD4+8oRK+4zlGltJ28BNxk2BjnMlvlWfIpb4HuYzaCjSngWoqrjVDF4XcF8zVCnuvDRkDuAzHGtS0E5iBoIqiXAYzx6ij5qAQJjCGbWAnEANhUJg+SWDdxzVa29QdkCd1km89ouH+BA/TsEMmaLzjpTPUAssMLUsY7C/HJY4Z/ZlvoAFtiTUsLJY1SeM1DCW6B0W6K3alrTG1xTczgSM14S/d17YYanScYG5qrkhLE+ofWtgWcXHPRa4S0YKlth13uEwbCZnzvohud48qhSVo9ontW3w1Zj68lu2sKdr6LT9xpVe5WdN2CbXwy7JuRs+7oFeMtOKcaOeswFKSvqloi7zM/z6OfXYhXAtBYszdWfn2cHovsBhKFC9Bktw7s5M2FjmYOeXpI2G3KaYp2Terlb2ugw2Q7HDocB3qz+ub1g6Z236DDHpS1WMeWWuOpPO2OzMcvi9nD1+vGe+sFxvrEMNa51MO23KOgpGayxxebhZnmdkefJuWJ79CrR23T039s8natrAr1k+kzuY0nZppH1m7dOY2O0PkV6WeWc1CMeKoQpdVjYYSAcWqELK7MDHamxLLs582OSQQoqhB37yWUFrSd2+HqevSuLY2d0mjUPruPLZp1gARQcEjzEdI7BIEnCktKXMcKxTZmi7bfC5ZgfHJI8kqYsug4qnPUNDPZiQexNc8BXHSV/zmL1vqar5zdvFylg4sOSpwpvFajIZ5w3FFy5fb//+dA//yf7X12y9mKmfbHPNI678pMs2kI9GSCfBappEuMbDzTTI06ousBw30lmJmwJrE225xtPJWvZZwjCY+XvHYjOwKfBA4mlrsluf0Pls3w7LHYXM/8Plr3fzBP8GF9vwX7OejRR7tIChsz8s8JH7adkOm6HAmsmxjHlMBx+naG/uzf3Z8WozXoyp6QML3M4btUnOfISOtqrpOAVOY0XT4jPbCQPFfUd7uzth2vMPzil4rw==
+sidebar_class_name: "post api-method"
+info_path: docs/api/problem/serv-8-problem
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/problems/{id}/confirm`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/problems/{id}/confirm"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A problem manager accepts it. The confirmation is what turns a correlation
+into a real problem, so the caller's identity is the authority.
+
+Confirm a candidate problem.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./confirm-problem.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./confirm-problem.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./confirm-problem.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

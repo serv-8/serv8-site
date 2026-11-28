@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Approved by the narrow automatic path"},"409":{"description":"This change needs a human decision"},"422":{"description":"The blast radius is stale"}}}

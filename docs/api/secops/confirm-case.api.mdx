@@ -1,0 +1,72 @@
+---
+id: confirm-case
+title: "`POST /v1/security-incidents/{id}/confirm`"
+description: "Only a human analyst confirms. The analyst's identity is the authority, and"
+sidebar_label: "`POST /v1/security-incidents/{id}/confirm`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVVE1P3DAQ/SvWXNpKKbsgDpVvFadeStWlp2VVBnuWWCS28UwCqyj/vZokWxBUVa89JZnv9+ZNBhC8Y7BbcMjEsKvAE7sSsoQUwcJlbA4GTd21GA1GbA4sxqW4D6XlE3NV09H6jk3wFCXIwQQ2op5O6lSCHCqD0V9HtS25qPUNtUHmUOopipEaxRA7bFBoduhcJ9fxOl7MiQYNd5zJCfnZCRWkTGWq+MWDhaXFT/VCBRkLtiRUFOcAEVsCC8FDBUEhZpQaXuO+QCYzxRR66EIhD1ZKRxWwq6lFsAPIIWsllhLiHVSwT4oLLHRd8DCOO03mnKIyawc4W6/18arRPCx5GCs4X5+/jfiaDHeuNilTnBDDOFbA5DqldsLEVPpPlsmlzDZENy3CLjyA3e50lpakTspPTiwTL1KDhVV/ujoW+3jM5dUQ/Lg6VlCm9mnCHKRR0Jup44bcZeY35G2WctO0PG+VSfcgZB5rKvR7tSqVfUmtedSgIEa6Esmb1ImRZG6pMo+p3Jsg1PIkI1WQYIitCgadtlxaROqpGHoi12mfILVWQVPIpeLJG8y5pB4blUwTHEUmxbQo4nNGV9PHs5O1rqKnwjOa05P1bFLeWowvUm6+XW6uzD8wePOao0FVKhTlv7mxRe1CT7LKDYaolHSlUSyzlLbQn8KzMp+pgArsdEtHPe0qqFWEdgvDcItMP0ozjmp+6KiopncV9FgC3qratgP4wPruwe6xYfoLm++/Lwf7wTwf8R+HX4wYD6Ddmk6/oIJ7Osw/iHE3vjgb3TWM4y+fo9AE
+sidebar_class_name: "post api-method"
+info_path: docs/api/secops/serv-8-secops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/security-incidents/{id}/confirm`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/security-incidents/{id}/confirm"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Only a human analyst confirms. The analyst's identity is the authority, and
+the confirmation emits the event that escalates the case.
+
+Confirm a suspected case.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./confirm-case.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./confirm-case.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./confirm-case.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

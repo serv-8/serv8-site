@@ -1,0 +1,72 @@
+---
+id: publish-known-error
+title: "`POST /v1/known-errors/{id}/publish`"
+description: "Publishing is a human decision: a wrong workaround is worse than no"
+sidebar_label: "`POST /v1/known-errors/{id}/publish`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzVlMFu2zAMhl+F4GkD3CQtehh023EYsBVtd0qDlrEYW6gtuaScNDD87gOdBO3aovedHCukyP/jTw+YqVJ0S3xkv8ZVgZ61lNDlkCI6vOrXTdA6xAqCAkHdtxTBcxk0pOiAYCcpVrBL8kiS+ugtbpdEGXJNEWK6iy9/zuC2ZtCchCqGLKGqWEB40yvb9Z2VK8mKwy7kGmKCSC17aClSxTK7i3fx2BQQPMa0i8AiSWZYYOpYpuQfHh12h7D7Keh+CsICOxJqObOY6gHtdnQYPBYYTHFHuca3GH6+1IEpVPipD8IeXZaeC9Sy5pbQDZj3nV2oWUKssMBNkpYyOuz74HEcV5asXYrKavEXi4U9PsTOHscCLxeX7yN+JfBCm3zAlOugMF1foHLZS8j7SZ6ybL+5TtK64dbZjN0RC7rlypppOddpwpU0T3xyjQ7n2/P5BO5sUq3zIfhxfso1Vps0yQ25Mb03U6GrQ6F3/K6tJ+FYMpRNr5kNDqQtC5RNUvYQYhk8x6wFHLtVM1CGFJs98HPQDLmW1Fc2d+EyiWdvsW2a7HLyZAEU/b/WAE+Z1qQMuzopQ3ei+8q2am40U7a0B+q6Zm+GakLJUdmEHo3yvaOy5rOL2cJGs2XRg8Lz2eJwZBhbiq9SHq5+39zCp0Af3hIbsEwxc8z/3Q4e/Z/5Oc+7hkI0KL00pungrSVuz7HA1zCwQDft1clgqwJr86Nb4jDY6P5IM452/NSzmLdXBW5JAq3NfssBfVD77dFtqFH+hOeX6+PyfoV3e/1h98dDinu0ok1vb6aA94dPx7gaXy2SjRvH8S+QdOFo
+sidebar_class_name: "post api-method"
+info_path: docs/api/problem/serv-8-problem
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/known-errors/{id}/publish`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/known-errors/{id}/publish"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Publishing is a human decision: a wrong workaround is worse than no
+workaround. The storage trigger refuses a publication with no named manager.
+
+Publish a known error.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./publish-known-error.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./publish-known-error.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./publish-known-error.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

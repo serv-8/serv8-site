@@ -1,0 +1,72 @@
+---
+id: advance-reembed
+title: "`POST /v1/internal/reembed/advance`"
+description: "The advance is a conditional update, so two workers cannot both claim the same"
+sidebar_label: "`POST /v1/internal/reembed/advance`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1z2zYQ/Ss7uPRCyd9Kwp7cTmfaS+tJ0unB9kRLYEUiJgFmAUrRaPTfOwuQtmO57sHprbqIBBeLt2/37WKnItZBldeKibqKjLotlKGg2fbReqdK9bEhQLNGpwlsAATtnbHyEVsYeoORCgge4sbDxvMdcQCNzvkIlY8N6BZtB7EhCNjRjWO/CYDOAFPvOYLxQ9US9OxrphDmcAk8OIgNRmBC3VAAGwNEH7EF7bu+pUjhR0Cxu3HJ0AbocQhk4I6ozxt6HxLMAjaN1Y3YbMS2w7vkEpjC0KEczhgb4uTLyXJEjvJhfuNu3OUYfDrvh/CAVBXK98Qoh/xmVKlGmj5NXBaK6ctAIf7kzVaVO6W9i+SiPGLft1anvUefgzC9U0E31KE8xW1PqlS++kw6qudSUnmzhZXnMTfW1RngfDzVMhnJqxUYE2vyHCJGkjT3LOijpZChTSYPx1sXqSZWhVp57jDmpcX5AaBf/QY6dFtIyY2NDVBh1M19usxc7QvB8uA8RLaufux7GBLYw1ilHipKIWaGs7scyTMev/Ww5ME56+plActcJPJ0j2wJnmG5QtuSWc7Vfl+oaGMrDt/nPI4FkJK4l+8P/EYeKC2E3ruQmTw9Ppa/b0FcjUUDTNqzoZyV71YNiQrwK6kBmiXU/1gMEbmm+Knzhtr7eiiU8U7+ksxUoXpiLeCSAUcyn1BesuDTy0EJJQ+vrh5kAvH02opJ+6coHpy4oau+BZUb0LOoVsgQG/ZD3RSA0vxGh1jTVIITNy/hFM5m0XaHp/zVkJNeNDr6D+v6SeL/1b3QmExT716Tjp5zdrIUe/Zm0GSg2mbvqXC+Q/PIetd+TRyS50c19zqSWwwROr9OPB/qfNKoiHxfqPPj80Md/+4hDLoRiCrZvDu0mVqWDSBT0DrAUaBpVml0Ux9LKALpgW3cqvJ6pwLx+m3Zs69a6soEy1hXl3nQkCqvb/e3heooNl5GTu+DyLLH2KhSHa1PjoR3dtgejVPoaDqrUNJZ3j9MpF++otTKk+5/nFWnzlb49mK1OJ9dvDl5Mzu/WJzOqrOVnp3qd4uz1WKBK1zct4/7fIhm3cqnRI3sfkghXeWQDnLzXqJnkgGr2yFEEjcgyQfdepno1mlryMVQwMhLyER6126BvtoQJ5Gm9pf7q9h2Xg4BQ9qGdBGQawfCnfMbB8TsGQxGrDAQbBofCPqham1oyKSrDLIfnAkQ2WJN0OEWpFFvpa22VpMLiTyHncR52ctlZXY6PxYWpHpzhCfz47wkuerQPdqyvPrjw0d4KWvLp4Q9ukT8fzV76Wo29olIX+NR36JNeh04tagsl2u1PlGFmqhPs3K6uE2iuS1UIxIrr9VuJ4XyJ7f7vSx/GYhFs7eFWiNbwZTUWaiG0BAnOd/RVpXq55yx2UeBJObtINAOhv6+mHZcak19fNH2cReQMlKFqsZrprRtVSrGjcSEG1WqdFeV3WlSp7WdatHVA9Zim33K728MIzPZ
+sidebar_class_name: "post api-method"
+info_path: docs/api/problem/serv-8-problem
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/reembed/advance`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/reembed/advance"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The advance is a conditional update, so two workers cannot both claim the same
+rows and report double progress. A run that reaches its total completes; a run
+that is paused keeps its position, which is what makes it resumable rather
+than restartable.
+
+Advance a run's progress.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./advance-reembed.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./advance-reembed.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

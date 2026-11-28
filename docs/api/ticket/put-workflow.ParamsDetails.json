@@ -1,0 +1,1 @@
+{"parameters":[{"name":"resource_kind","in":"path","description":"ticket, request or major_incident","required":true,"schema":{"type":"string"}}]}

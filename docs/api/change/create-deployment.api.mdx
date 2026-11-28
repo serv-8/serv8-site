@@ -1,0 +1,71 @@
+---
+id: create-deployment
+title: "`POST /v1/deployments`"
+description: "A deployment without an approved change is refused outright. The refuse is a"
+sidebar_label: "`POST /v1/deployments`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVU2P2zgM/SsCL3txMt9p61s73cMe9gPt7CkTTBmJtjW1JZWSkwkC//eCcnbytVgUvW4uMWiRfHrvkd5CwjpCOQemljASLAowFDXbkKx3UMJ7ZSi0ftORS2ptU+P7pNApDIH9iozSDbqalI2KqeojGeX7xLZu0lQ9NLSLynt8dA2yUd5RoZxPCtUa2VlXlwoP26SGlOcanY0oMJSxZkwYmyobHx29oE7tJh/uHfap8WzjHpDE73//+EEZtlVSTMFzEhgdofTwKvZcoabpo3t0n0h7NkcwplCAD8QZwm8GStBMmOhpfwQKYPrWU0wfvNlAuQXtXZIX5RYwhNbqnH3xHIXMLUTdUIfylDaBoAS/fCYtdY5ZF+KW3mxU5VlxxmZdfQZPmlsmc6DgkzVQwMjB+BxsoNY6emKqRN/AcqtkKWbAryf3oGJi62oooPLcYYIS+j6XOgd5aoPUYFKvYkRl0xSGEwz/0ui88D8Zv0Tl105cRExOUy53cNefQr3LV0sSVg21dkVMZgrDUECyqZV691ntj6+EZ4mHYTikPXFPORCDd3Fk9PrySv6Ou45lBN9QwO3lu/MTf/hTMgvlWSTvRx+R0ti2S9RfM8xIumebNlDOtxCJV2/LMa3ce6QcHQvlfDEsCugoNV6MHHwUzwVMDZRwsbq62OdEKEDs+mlv7F9fsAvCyZFd4KbCt3fV7HZy9+bqzeT2bnY9Wd5UenKt381uqtkMK5yd+u9ApkMRf6zWUIB1lc+a70T6nC9+n1GdST2GlW4xRlvtZrEY14sj5ZDZr5X27rl3Oi+abN9A3NkUxca+w2T1Thhsx9yYPJNRyxZjUozG9lHFhF0go7BG66Kstrx7mFY25qbozMHwxrGTRidrjV5s/K/lKqPeWk0uZg0cdnL19wF1Q5Pr6aUQsyKO462vppdjSFTu0B2kfPnrz88P6kTvL6e8HWyx//n6322WRC/pIrRondDacyscjcMzh9VV5m8/PosCGpmvcg7b7RIj/c3tMEj4W08s87ooYIVscdmOo1lAQ2iI8yh/pY1Yd1Rg8iAI5HjbC5Kzb8rRWIu6UMBy9y3qvJEcxrVMG66hhPxJk+y8qXJsCy26usdazo415fcdF9rVzg==
+sidebar_class_name: "post api-method"
+info_path: docs/api/change/serv-8-change
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/deployments`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/deployments"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A deployment without an approved change is refused outright. The refuse is a
+hard one, not a warning: a deployment the organisation did not approve is
+exactly the unauthorised change the CMDB drift report is meant to surface.
+
+Record a deployment.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./create-deployment.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./create-deployment.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

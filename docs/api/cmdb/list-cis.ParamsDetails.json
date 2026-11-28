@@ -1,0 +1,1 @@
+{"parameters":[{"name":"class","in":"query","description":"Class filter","required":false,"schema":{"type":"string"}}]}

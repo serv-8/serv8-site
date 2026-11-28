@@ -1,0 +1,73 @@
+---
+id: list-parked
+title: "`GET /v1/gate/parked`"
+description: "Ordered by deadline, not by arrival: the most overdue decision is the one that"
+sidebar_label: "`GET /v1/gate/parked`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV01vHDcM/SuEzpO1ExRFsTcfAqdA0RRpihy8xoY74s4wq5EmEme3W2P/e0FpvJ+O4/RcXwyPRD7qkXykH4xgk8z0zjQoZO4rYynVkXvh4M3UvI+WIllYbMESWseeKvBB9APGyGt0U5CWoAtJIKwp2oHAUs2JgwdO+TB4AmlRZr7FBAsiDwsX6hX7BtADNuQlX3TBN5SkAvQWEL4ONBCEQwwjJCyGyJRmngUGbymCpw1F2IS4ykCgOBrmlgQWVIeOYIgKM5n5mf+NU8HrMa7Igr49wQZZNKJliID7N0xMZUJPEZWRX62ZGsdJ5sXSVKbHiB0JRWXxwXjsyExN7ZA7svPF1lSGlcmvA0X945TfD5Qkci0gIbNU7KKpTKSvA0eyZrpEl6gyqW6pQzN9MLLtFUMtfWN2u2oPOyZgHrz7DvD7MVXjze+jLUJwhP4EznHH8jzOH9gQJP6HKn1b12fOvo/GXqjJPCxD7FDKp59/MrvdvdqnPvhESS3eXF/rr3PYQ2Kr0+JcckwadB28kBe1xb53XOcMX31J6uDhMiSMETOpQl06+h4WX6iWi4ffHBcXYGkEi6ldBIwWImndJmCZnBByZ7gwVIdo55GWpjJYZ5+VyY0yz+RXJnJazWuHKWmFlsfpHdEu7qPWrHChaHRwUTrnMX9sCcrd0kUbTDl8OzG7E/SXeRrbGgUwrR6dyFPG+yRbFHolnB946vFTSz5zmPks3GaPNXrLajdvYhj6g/u7g38/OHcpbhpkO3ToE2zaAB1uc9dbyllR14cufrnXT23I8jMaA0sFGw0+hY4WwW71NLu35CjTO5fwgwBcJC5L6d4NSBihynEBGWh+TPoT7n+E/WNptwNlCLbP5nQYcklfcn+Q2F1lOvaDUJpLmGshH8V70IKLgIsmnPt+FzZ5ksDghd0Y9uPwYg8j1AR+V954TYW0sYdyNI/9dKl/TzAjLcUTlJybHlMim+fNB+pD1ARFHO+iB0dLybNGLevg09DpUYA6dP0gNIWZJg9kE8DiNgE2YWZmXkdjOWG/P5wZwEhgebmkqG0XFo6brGipTFNaU9we4eRxbCnymkZtGm1rAhtIlQmS46YVtz34ddtMTyRMx4LygprdPtm8Rzr3Ik0p97OrUahUowRXpGsEsk+lc4/E8WV+Oa0g39cO4rqFRJJOkjrR0WeExdF+wNzq0rTLP5VJVA+RZZv3gERx/cs0S+BUHz2NhCrv9zq/OpI26CrRkOQVQlozNVfr11d69Wq/W7BfFmEYQf/MTm/U6cUrbrVkPWr6HosqxwBrnQP14562DEMUVY0+hppSgrDxFFNVKM2KvWBv2Tcpl420xBFwkOBDtwWH1lKsHo9KPh3ZhuJYYTZ0yD5jcz0WtpOkU85xTT7lphoXiJse65ZevZlca9LWFFN5zOvJdfnUhyQd+iOTz7dvP8IZVZ/P2Xg4TPf/V9i8wo4tIPS3XPUO2Su7Q3TKVam/O7N+baryf0Bea7UG7yvThiR6+vCwwER/Rbfb6eey7mmpW064cEfb3DdT8e1t98nwVrQ9X6XX6FSVjdEt9OXAZ9vuM2hnG/R/xHty630G9XGRPsDd6x+RFS+rRmVaQksxM16Mbuqa+mOrizX2RGtu3340u92/wBzZYw==
+sidebar_class_name: "get api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/gate/parked`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/gate/parked"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Ordered by deadline, not by arrival: the most overdue decision is the one that
+has been blocking an agent the longest, and a queue ordered by arrival buries
+it under newer work that has not yet become urgent.
+
+List the parked gates waiting for a decision.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./list-parked.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./list-parked.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./list-parked.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

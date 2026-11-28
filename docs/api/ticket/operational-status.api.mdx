@@ -1,0 +1,63 @@
+---
+id: operational-status
+title: "`GET /v1/internal/status`"
+description: "Read-only and cheap: three aggregate queries over indexed predicates. It is"
+sidebar_label: "`GET /v1/internal/status`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVk1vG0cM/SvEnNeyExRFoVsOQZpLCyQuerAMm5qhdsea5WyGXMmKoP9ecFfWh9W0QNOeqouE0Qw/Hh8fuXWKtbjpnRNF7cXdVy6Q+BI7jZnd1H0iDFeZ0waQA/iGsJuCNoUIsK4L1agEX3oqkQTyigpEDvRMAbpCIXpUkgl8VIgyY8EFgWbockqQGRCkyUUhslJZYapg3UTfQBRYN6jQ4pIEokIvtOgToABCQ5i0mbHEmjFBQW2ogDbIILklbSLXgAy5o4KaCxRqqZ1TEXOdcl4C6mTGM/5EnXnXhvaXYzaLCWuZuModzj4GN3UnNx72YFWukHSZhcRNt+7tzY19neP367lhKINPVzmfWYnVXmDXJUMqZr5+Enu2deIbatF+6aYj8z9/Im8Pz+3fXga/9zEZ4vvSx0JhqDCVVfRkifU6z88PHXGIXB8P6LnBXpSCq9xT7oulerwU0peHQJ02Qwx1wUDB+NIV869xBMFnlr6l8pCwfhDymYMcs7hzVuqaiqsc9ynZ+0UuLaqb2l8//nCR4M95DSlzDRLZ01CsfSaQUBTUChrZKk7PShY0jNSo7HgfwlDvx18y0yMscjHm7Y2oEU0HonF+bQJEC2E7gVu7FcXcz7jJTKKALGsqU0D4SiXDOvcpgE8YW0DrFL8EzvMcNtBRsSxl4nYn2B1rO885EfJF7r83NJAbeQN5MeQ+tp5RFBoU8CWLUICoAmssbNy3K9LkFEZ3h7Id/R2L8DfgG7uGxy/ug8lBIlUq1vU9WcsSgzZRDpAG8gmL6QHTAPy7vZHTXkVYJKwNvcEOrKN5YQLR3i+hJRGsyTBH6PqvXxOZAs347L4OrnMvJk52lSH3ijVVg1wNgK0zrJEVQlwsqBDrjFGt9WJm65E2cmz71k1vdkfa/1vsHdozBaNLz10vDQXAPkSFktdnBHW7y6b7BxWzdmmNLwcvAlgI1hg1cn2R8EXrf4/PBlcEB1MGfzT51bKBeR9q0m+5/0/gLpRwQwFoRazfEoOWkK3zx7Fhg2cE6mQUGYvGobPZ9zyMdJvxgVOwKLkddeDqVA7M/DhgxqiGWIbOfepNQkqJKxob9ZUqf08dBi9/XfeXaXB0I1r2Qn8B6ZlWjhAMQe8qp1ETnc+5z+N03NmncjaRsw3Qmmx6dWhK5K5Xb66Hqc+Yrg/jNPIiDxHtjX6msvppehv9ki4n30f2MRiaVoyXCG3gGc4tMtbUEusUcsvRN8hMyTYNXO7FA19uU7nCEAqJQKE62kE1FM2nbOKa4oL8xieq9vJrK47Vybz7lP3S9pUsBL4XzS2Vq4ZSAI3tIGD07FMfKFRg21KAdYlKMkpUi0/ZdqYxl2HvSNETy1AaxtZweNehb+jq7eTGiLKiIiMEbyY341GXRVvkkyePH97fwp+g/Pgax+1xE/k/L3v7JlB61usuYWSDtS/JABo5e+dWbwaOjni66mRnbrKo3dhu5yj0W0m7nR0bVBs3vbuv3ApLxLmx+u5+V7mGMFBx07utW9LGSuw9dUbyFabeIrlYCnf3J8304f2t2+3+APTBKms=
+sidebar_class_name: "get api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/internal/status`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/internal/status"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Read-only and cheap: three aggregate queries over indexed predicates. It is
+safe to poll on a short interval, which is what makes it useful as a health
+signal rather than something an operator remembers to look at.
+
+Report the operational lags.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./operational-status.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./operational-status.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

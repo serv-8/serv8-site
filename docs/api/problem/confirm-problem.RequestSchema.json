@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for confirming a problem.","properties":{"root_cause":{"type":["string","null"],"description":"The identified cause."}},"title":"ConfirmProblemBody"}}},"required":true}}

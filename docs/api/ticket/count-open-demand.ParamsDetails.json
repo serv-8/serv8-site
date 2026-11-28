@@ -1,0 +1,1 @@
+{"parameters":[{"name":"catalogue_item_id","in":"query","description":"Catalogue item","required":true,"schema":{"type":"string","format":"uuid"}}]}

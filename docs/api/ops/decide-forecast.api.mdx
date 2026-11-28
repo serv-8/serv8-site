@@ -1,0 +1,73 @@
+---
+id: decide-forecast
+title: "`POST /v1/capacity/forecasts/{id}/decide`"
+description: "The decision is recorded rather than the row deleted: a dismissed forecast"
+sidebar_label: "`POST /v1/capacity/forecasts/{id}/decide`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVU2P2zYQ/SvEnFpA/tggh0K3tGmBHtoUyebkNeoxOWsxK5HKcCSvYei/F0PJXjteND8gPtjycL745s3TEQR3CcoVWGzRejnAugBHybJvxccAJdxXZBxZn3wMxifDZCM7coZRKmIjFQYjFRmOe+OoJiFXGjTOp8anRM48RiaLSR6CVCimx+BTRc7sY1c7syXDNHPEvidntoecK9CzGO6CweD0mNFrJkwm0L5QqyYjE1tilMhTrqlmTpGwIbNHDj7sDPXEB+PwMH8ID+E9We/I4LmzORQwpvIx/OmgBJdd/j05QAEtMjYkxIrXEQI2BCV4BwV4xalFqeBb8P6Y4k32Y/raeSYHpXBHBSRbUYNQHkEOrWZLwj7soIDHyA0KlNB13sEwrMdgSvJrdAeNsDEIBdFHbNva29z74kvSusfb1HH7hazcNPgX8tMFEIowWj0jZyK/DHF+1f4KkqCQkqVlBU48pVw2m1+50HXVzanGRotszlU2cxiGAsRLTRfovZ/ol+8+qMc1ktmQ2hjS2MWb5Vv9ua55SnImMAwFvF0ubz0/h6cQ98GMl8ler+T7O5rU2eoMXe48ke1Y10gpkoj7X8rYpvK0XeWeveKzWutEG5IqKtnaODFMKihh0d8tTgGLU/a0OHo3LEZaQgE6548vjPj9GZu2posRnKAflJ6PMc9kgvVT7utDm27m8q5HX+PW114OefWUZT50Xg6FOfVkpGJKVaxdyj7nFou8dy3xzMam8dJQELNlQluZPYp+VzGRoRpb3WbxDRl6tnXnKBnbJYkN8ayi2pnGh04oFZMAtJElTeGha7bEySCTsbFpOxl1w0ZHStPaWwopYzEt6bsWbUWzN/OlwtETp/G6d/PlaNIBNBguQjb/fPh0b74/is23GF5s5g8jndOyCz3Loq3RB8W041rRGEm9gv4Oipe3TFa4EU0ooMzqOHF7XUCl+1Cu4HjcYqLPXA+Dmr92xLpZ6wJ6ZI9bZfPqCM4nfXZQPmKd6H8G8tPHSTd+NtfK/OoNJiMG7bfHutN/UMATHUblH9ZDARWhI86NjAe/jeVm9xr+Enij0lcSoHSDAraTujfRaQzjXnUX92PhmK+UJS7bjlBj2HW4U98xp37+Azh8vvg=
+sidebar_class_name: "post api-method"
+info_path: docs/api/ops/serv-8-ops
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/capacity/forecasts/{id}/decide`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/capacity/forecasts/{id}/decide"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The decision is recorded rather than the row deleted: a dismissed forecast
+that vanished would be re-derived by the next run and re-raised as new, and
+the operator would dismiss the same warning every day.
+
+Decide a forecast.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./decide-forecast.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./decide-forecast.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./decide-forecast.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

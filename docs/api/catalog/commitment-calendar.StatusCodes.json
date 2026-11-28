@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"The calendar the commitment resolves to"},"422":{"description":"No calendar resolves"}}}

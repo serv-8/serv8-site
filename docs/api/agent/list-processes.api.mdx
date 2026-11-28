@@ -1,0 +1,63 @@
+---
+id: list-processes
+title: "`GET /v1/processes`"
+description: "A process with no owner is returned as such rather than being hidden: the"
+sidebar_label: "`GET /v1/processes`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzllMFu2zAMhl+F4NlL054G33ooigE7DFh3SoNVkRhbgE15JO0uCPzuA+10TfcKO1km5f8nPxI+o4VGsd7hICWSKinuK0ykUfJguTDWeA+XJLxma4ELlFcmgawgZKMwJQgKOsYWJFhLAtYGhgNlbqDNKRHXYC09c1MmEg4cCXSUY4gE/agG2pZXCLwKd251sazgQDGMSi5pbrnoxMIpe3n+CnpSox6EjqOSghU4ZE6uFxpig9CEzGqbZ37mr1kNaCI5fewqm67uG6ywDCTB5b8krLHLaj/f+VQopENhP9dnvNtu/fER2be326v4Iqw4zxUqxVGynbDenVFJps/1UmR9MaiFQsJ6t5/3FfZkbfESGjKscAjWYo030+3NdTmZj8VLsGwdYY3fF9V7V8V/Z/n4PoBjkZWeX4eJxHIM3TIoOJZRjIj/Mlo7qJbkCtURZ24UAicPZ4EwWuHSn6ALKZFUbyloghF0lBqSC/tU+pB58c6RIBbWsTN1+F2OxEreEYfeG7ofQmzp091mi3OFE4muzdxutmtoKGp94KtPXh4fnuADqJd/WZwxFjaH9D+uuJ0G52T0226GLmR2jqN0zmXdsx1Ot7501z+Gtqh55nw+BKUf0s2zh3+NJL7R+wqnIDkcfA93+/lqgx8fnnCe/wDcYZSH
+sidebar_class_name: "get api-method"
+info_path: docs/api/agent/serv-8-agent
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/processes`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/processes"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A process with no owner is returned as such rather than being hidden: the
+governance surface must show an ownerless process, because that is the
+condition the system refuses to bind an agent against.
+
+List every process with its owner.
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./list-processes.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./list-processes.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

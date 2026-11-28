@@ -1,0 +1,72 @@
+---
+id: run-scan
+title: "`POST /v1/internal/scan`"
+description: "Groups a supplied set of human handling patterns by their stable signature."
+sidebar_label: "`POST /v1/internal/scan`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVE2T2zYM/SscXHpRbO/20tFtm+lkckonuz3ZngamYIlZCWQI0Lsej/97B9Q63a9jj9VFIgQ8POIBOIFiL9CuYR+4C9wLbBvoSHwOSUNkaOFTjiWJQyclpTFQ54TUxb0byoTsBuRuDNy7hKqUWdzu6HSgkJ0o7kZyEnpGLZkWG75xmRKhGsrF7ErqUEksytFjEDW4J0K/iPOxsLqMOlB2OiA7nwnNacPohHzkzkWmxkmsGBn53iBE8ShuIuTA/b6MLh4MIUy0cDeuy7g3HpiV9ujVBdkwk7mg13CoJAfK1F7OIbILM83eoBjZk0s5TrH+S6jDYsMb/lq4esWkYQoyR4pHXkADMVGuls8dtJAL/21/oIFMPwqJ/h67I7Qn8JGVWO0TrfC+Bi2/i6lyAvEDTWhfekwELcTdd/IKr+W7G8jtYnd0+5grKQvsykjd+/RSNoIaSCr2kEmGOHbPEgVW6ilDA/uYJ9TZ9Ov1u6lNbg01w08sh663pnJTEXU+R5EFnM8NaNDRMtx65FqGs1mtLiFTB63mQtUgKbLMDK9XK3u9zGwAzscpjaRUoYV8yUGP0K5PIJQPv7VeQmt3yYxjWzVo19vztoGJdIgmTopiBTVdoYXl4Wp58V8+aWZqfP1Xtz8e0XK+qtzq3EDgfazmyxUrhY+3n9+tWphSjgeayBqf+iA6t76d9kVIXMzJJiF0hNI45K5q+0B0Px7fCjvHphy74kkusyUvhkrCaOmwaJxqpHXDGDyx1AsxTkb8JqEf6MP1YgXnBg6UZaZ9tVjNJivahPws5NufX27v3JvyfXt99Wc9///W+Y+3ztPsKj3qMo0Y2KQqebSqz/29hsMVNHCRCBqoPb5tYLAxaNdwOu1Q6K88ns9m/lEo2zxtGzhgDlb1OkENDIQd5Tpq93SEFj7Oun64MxbmPhZj82avvZg+6xpoYPe0D6fYWUzGB9uV+AAt1G1q0XUTVNsJRuS+YG++M6Y9/wA7BHYY
+sidebar_class_name: "post api-method"
+info_path: docs/api/csi/serv-8-csi
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/internal/scan`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/internal/scan"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Groups a supplied set of human handling patterns by their stable signature.
+A repeated signature updates the existing finding's count rather than creating
+a second one, so the ranking stays meaningful over time. A drafted artefact is
+never activated here: activation is the governance promotion path.
+
+Run the optimisation scan.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./run-scan.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./run-scan.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

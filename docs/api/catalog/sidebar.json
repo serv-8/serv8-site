@@ -1,0 +1,239 @@
+[
+  {
+    "type": "category",
+    "label": "catalog",
+    "link": {
+      "type": "doc",
+      "id": "api/catalog/serv-8-catalog"
+    },
+    "items": [
+      {
+        "type": "doc",
+        "id": "api/catalog/serv-8-catalog",
+        "label": "Overview",
+        "className": "api-overview"
+      },
+      {
+        "type": "category",
+        "label": "v1",
+        "link": {
+          "type": "doc",
+          "id": "api/catalog/render-page"
+        },
+        "items": [
+          {
+            "type": "doc",
+            "id": "api/catalog/render-page",
+            "label": "`GET v1/admin/ui/{page}`",
+            "className": "api-method get"
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/ical-sync",
+            "label": "`POST v1/calendars/{id}/ical-sync`",
+            "className": "api-method post"
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/deadline",
+            "label": "`GET v1/deadline`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/definitions",
+            "link": {
+              "type": "doc",
+              "id": "api/catalog/export-definitions"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/catalog/export-definitions",
+                "label": "`GET v1/definitions/export`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/catalog/import-definitions",
+                "label": "`POST v1/definitions/import`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/escalation-plan",
+            "label": "`POST v1/escalation-plan`",
+            "className": "api-method post"
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/health",
+            "label": "`GET v1/health`",
+            "className": "api-method get"
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/operational-status",
+            "label": "`GET v1/internal/status`",
+            "className": "api-method get"
+          },
+          {
+            "type": "category",
+            "label": "v1/items",
+            "link": {
+              "type": "doc",
+              "id": "api/catalog/list-contracts"
+            },
+            "items": [
+              {
+                "type": "category",
+                "label": "v1/items/{id}",
+                "link": {
+                  "type": "doc",
+                  "id": "api/catalog/list-contracts"
+                },
+                "items": [
+                  {
+                    "type": "category",
+                    "label": "v1/items/{id}/contracts",
+                    "link": {
+                      "type": "doc",
+                      "id": "api/catalog/list-contracts"
+                    },
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "api/catalog/list-contracts",
+                        "label": "`GET v1/items/{id}/contracts`",
+                        "className": "api-method get"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "api/catalog/create-commitment",
+                        "label": "`POST v1/items/{id}/contracts`",
+                        "className": "api-method post"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "type": "doc",
+                    "id": "api/catalog/advance-lifecycle",
+                    "label": "`POST v1/items/{id}/lifecycle`",
+                    "className": "api-method post"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "api/catalog/retire-item",
+                    "label": "`POST v1/items/{id}/retire`",
+                    "className": "api-method post"
+                  },
+                  {
+                    "type": "category",
+                    "label": "v1/items/{id}/workflow",
+                    "link": {
+                      "type": "doc",
+                      "id": "api/catalog/get-workflow"
+                    },
+                    "items": [
+                      {
+                        "type": "doc",
+                        "id": "api/catalog/get-workflow",
+                        "label": "`GET v1/items/{id}/workflow`",
+                        "className": "api-method get"
+                      },
+                      {
+                        "type": "doc",
+                        "id": "api/catalog/put-workflow",
+                        "label": "`PUT v1/items/{id}/workflow`",
+                        "className": "api-method put"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "type": "doc",
+                "id": "api/catalog/list-items",
+                "label": "`GET v1/items`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/catalog/create-item",
+                "label": "`POST v1/items`",
+                "className": "api-method post"
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/resolve-commitment",
+            "label": "`POST v1/resolve-commitment`",
+            "className": "api-method post"
+          },
+          {
+            "type": "category",
+            "label": "v1/service-levels/{id}",
+            "link": {
+              "type": "doc",
+              "id": "api/catalog/commitment-calendar"
+            },
+            "items": [
+              {
+                "type": "doc",
+                "id": "api/catalog/commitment-calendar",
+                "label": "`GET v1/service-levels/{id}/calendar`",
+                "className": "api-method get"
+              },
+              {
+                "type": "doc",
+                "id": "api/catalog/replace-levels",
+                "label": "`PUT v1/service-levels/{id}/levels`",
+                "className": "api-method put"
+              },
+              {
+                "type": "category",
+                "label": "v1/service-levels/{id}/targets",
+                "link": {
+                  "type": "doc",
+                  "id": "api/catalog/list-targets"
+                },
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "api/catalog/list-targets",
+                    "label": "`GET v1/service-levels/{id}/targets`",
+                    "className": "api-method get"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "api/catalog/replace-targets",
+                    "label": "`PUT v1/service-levels/{id}/targets`",
+                    "className": "api-method put"
+                  }
+                ],
+                "collapsed": true
+              }
+            ],
+            "collapsed": true
+          },
+          {
+            "type": "doc",
+            "id": "api/catalog/validate-composition",
+            "label": "`POST v1/validate/composition`",
+            "className": "api-method post"
+          }
+        ],
+        "collapsed": true
+      }
+    ],
+    "collapsed": true
+  }
+]

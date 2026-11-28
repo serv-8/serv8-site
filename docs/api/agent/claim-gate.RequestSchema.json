@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for claiming a parked gate.","properties":{"candidate_group":{"type":["string","null"],"description":"The group the decision was offered to. The claimer must be a member."}},"title":"ClaimRequest"}}},"required":true}}

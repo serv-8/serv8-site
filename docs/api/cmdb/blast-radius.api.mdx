@@ -1,0 +1,72 @@
+---
+id: blast-radius
+title: "`POST /v1/blast-radius`"
+description: "A cache hit at the current revision is returned as-is. A hit at an older"
+sidebar_label: "`POST /v1/blast-radius`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztV8lyGzcQ/ZUuXHIZarfszE1WUhUfstlO+SCpxCbQw4GFAcZADymWiv+eaoCbRHlJxZVTeCLBQS+vX7/ueVCM06TqKzVxmFjdVMpQ0tH2bINXtboAjbolaC0DMnBLoIcYyTNEmtlkgwebIBIP0ZMBTCObDuBifQE9BGcoXvtnH59bbmGcGB2NIRFDRG4pArfoIZIOXT8wGbDeWU+1+L/2Gp2jCJjuyEATojhBn+YUK/CByxFwxBnFhK4C9AYQdPBp6IpxBk9kEuC1byKlFoInMZhWEUXKx2PJpLMpSdDrYCpIHKLk6s0mk4Nrf+3fEoqjyzc/JMh4QkRjh1RBE0NXwMtozlvyYFmsztBZc6AqFXqKKKi/Maou5bgt11WlIn0aKPHrYBaqflA6eCbP8hX73lmdLx5+TFKzB5V0Sx3KN170pGoVJh9Js3pa3PctwSSYxQqxHJspkY+Ka4iEOToJwEYyQpUYAt9qK2Tpo4TNlpJ4M9Rzu3V7paxnmlJUlfKDc3KhCbFDVrX8dXqyF9EvYQ4NRuAAc3R3B3DpsOvJyIHAZ4IeOvJCiUkYfA6ts952Q6fqo2WljI2ki7FtGImj9dOdKB47HQ994kjYjSsYmzD3q18QIowngdvxgVoKBJkTO7BOQnCEfi+Lt2viAs3Il2pv4C1MBbq3iVMxvMJza3gT8AauYbDm2fpdvhFsEmPkzLIDtVxWii07MfRaavnnQHGhlsvlbhk5DpQPUh98KvU7OToqZdwjyQ6ZVfW96HfxiHEr858jW6WwaUgzCQy6M5PbtaDI7yJJu0dZU4QdeH9beFkpjoPXWEzYdCtFcsRUfqXeWc7JlTa/Rd5n+CaGbXIYIy7EBFOXvl7D5fNFTLA2nSnxOMGt0W1D7TbS+dmz1JhG7NutTEv/rMg3x62cAU7R+sTF707yX0rFINOIbUd7jj8I2T/jqrh4Wqvvk50P82x+t65f79QPLeV5QzOKC5hE9LrNITfBuTAvwmM5AXmzNl+I8u22EXpMacRtDMO0lYbNFjJImyGVjW+5+jVMnpFOwSRffmxYFFyabE8p/7XqPPKSBUjGcZGgdf99O0q8KWmLCbowIwPJek2fJZNM3AvIftb/2wSJrXOQKM7I1KsZKxYmlHj9GM7QOpw4yquBrCbNkKyfwjwMzoBMdEBILszz/APrOYAPZRiC5N84nIrluawSHd5RKquJsU1DkSTsCfGcivCvF4/ixDLc+TC3fuoWeYfYHE+cXdFsq1T/DMFCAGc7y6AHflqkNkR+ZkC8LcK+zCPi7Ohsfwj8FiANWsibbyfSQ7S8UPXVgxKsX9WiWLW2tWCk6qub5U2lOuI2yDbThyTS2qNQWx3Ojg93lwxVKRkdb7c7zs/3KC28s1McPRrtW6puhrLMsx1Sq9MGX71ozs9GL14evxydvTg/GU1OGz060T+enzbn59jgeW5o34QM8gqQdzmby19/er0H9GXwjZ0OZUuDrPcVSHGM4E7ekNcLIDOlVJX1RPRjg35eOyP1IXKCVYFt8BWs9cpTSpkQk0h4FwaGRD1GZHKLssQam3TIUiW7sdfW2RJMtt3HYAZNCRrrjfXT9GibTtaVrV2HaEC36KeUp62zmnzKYHvsBIOLXiRjdHJwJAhJ+AWA44OjciT17NDvXBn/8fu79/C0suOnGO6srv+/WvxnrxYrAWG658PeofVSwyE6qUfpySs1O1aVetSVN5VqpW/rK/XwMMFEf0W3XMrxp7xQ1lc3lZphtKKkueUr1RIailkW7mhRekbKPXovIcjjbshL09O1cVmtb1xoTT1/8dldaRHeSeSrN6MuGLkTcS7igHNVq/xuJbfzdpbPHpRDPx1wKs8Wm/L5GzfpQ3E=
+sidebar_class_name: "post api-method"
+info_path: docs/api/cmdb/serv-8-cmdb
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/blast-radius`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/blast-radius"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A cache hit at the current revision is returned as-is. A hit at an older
+revision is returned with `stale` set rather than recomputed inline: the
+caller asked for an answer, not for a traversal, and a consumer that needs a
+fresh one asks with `refresh`. A miss is computed, stored and returned.
+
+Read a CI's blast radius, from the cache when it is valid.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./blast-radius.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./blast-radius.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

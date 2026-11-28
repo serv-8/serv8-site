@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for deciding a gate.","required":["approved"],"properties":{"approved":{"type":"boolean","description":"Whether the action is approved."},"note":{"type":["string","null"],"description":"A note for the trail."}},"title":"DecideRequest"}}},"required":true}}

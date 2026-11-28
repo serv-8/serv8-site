@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The body for a bounded acceptance.","required":["finding_ids"],"properties":{"finding_ids":{"type":"array","items":{"type":"string","format":"uuid"},"description":"The findings to accept, each one a judgement."}},"title":"BatchAcceptBody"}}},"required":true}}

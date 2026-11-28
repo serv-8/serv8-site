@@ -1,0 +1,73 @@
+---
+id: submit-observations
+title: "`POST /v1/discovery/runs/{id}/observations`"
+description: "A run never changes the recorded state. The difference becomes findings, and"
+sidebar_label: "`POST /v1/discovery/runs/{id}/observations`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzlVU1z2zYQ/SuYvaT1MJKdU4c5JW4PPXTcsd2TrEmWwFJEQgIMsJCs0fC/dxaUqS+39b26iAS4X2/3vd0B4ypCuQBjo/ZrCltYFmAo6mB7tt5BCZ9USE45WlNQukG3oqi4IRVI+2DIqMjINFOPDSlj65oCOU2qIu07iqq2zli3ioVCZ54cOuWrSGFNRmGMxGpjuVHOH/xpnxxT6DHw5AWdurpKDhM3PthI5urqye1dq4DcUFDcoFOoHG2U9q62qxRQalCWqZs9uSf3kKrOskJVIetG+XqfS/5MgpichdO2Jamxm0EBvqfRz+8GSojZxZdjOyigx4AdMQUBcwcOO4ISrIECrGDYIzdwDux9cip/EuhHsoEMlBwSFRB1Qx1CuQPe9uIocrBuBQXUPnTIUEJK1sAwLEdjivzZm61YaO+YHMsj9n1rdc5x/i1KyN2la199I80XuUkzK2+2qvZBjTWzQH1c9+wk9QWcYLIsoA8CHVuKEu/k9hAfQ8CtwMTUxf/O687R2fycZ0HPTMFh+yVQDQXoFqN0KLfkIqnx9hWgL9HIn+bBjz4FLfPf+8BxBkNxGvRN7kYn76Kyhhzb2lLInsbReYuHXP27qMRiBsNQAFtuxejuAHUei+HV7goF/tEujoZyezqd+SD23sURwQ/X1/J3NtkvJDIfJ/5P/M4hI+kULG8zXSTqL6XuTFVOOlRugmWCcrGUIe+IGy/0633kzDduoIT5+mY+WcxDcnG+s2aYn7FThv/+QJPfnrHrW7ocysU0EAfcTzt7ON9TfP8+LAdheu1z6/ZwPuSybv/49fNF/24v9CkWSlpulKGenCGnt4rMimKhKp+c6CIHXFOI2IrS8cv8KQ7JjSwvlPZSGZOjOMpZFQi/+8QqkmgUU7vNQqwm2CbFs2My2XcfvEn6SL1PNDbalhzvG/qyE4SHrdXkYkZ2j8+nHnVD7z/MrmUKJf0RgJvZ9XgkDe3QHZl8/fPu4VG9pbVfz3E9kr///draCwjTM8/7Fq0TtFNoBaWRPgtY3wiC0+ovQHCGAsq8ls71vBHulQvY7SqM9Fdoh0GOfySxLRfLAtYYLFYy/Iud+JVnA2WNbaR/adVP93uJ+VlNO/HV9F92hpNc19gmeYMCvtN2XLeZhw2hoZBzGC9ux0jvH8X8YHixH0+URqYQCqj2e7XzRmwCbgQm3IyBfT/ts3y2gxbdKuFKvh19yu9vXbRSjw==
+sidebar_class_name: "post api-method"
+info_path: docs/api/cmdb/serv-8-cmdb
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/discovery/runs/{id}/observations`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/discovery/runs/{id}/observations"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+A run never changes the recorded state. The difference becomes findings, and
+an observed asset with no recorded counterpart becomes an **unauthorised**
+finding rather than a new configuration item.
+
+Submit a batch of observations and reconcile them.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./submit-observations.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./submit-observations.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./submit-observations.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

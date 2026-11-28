@@ -1,0 +1,71 @@
+---
+id: open-vendor-ticket
+title: "`POST /v1/vendor-tickets`"
+description: "One ticket per supplier and incident: a duplicate attempt updates rather than"
+sidebar_label: "`POST /v1/vendor-tickets`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVU1zGjkQ/SuqPg8YcEyyc8tu7SEnp9bevWDKaaSGUTwjKVIPzhTFf99qCQKYPaRyXC4wmu6n915/sAPGTYJ6AVtyxkdYVmAo6WgDW++ghntHiq1+IVaBokp9CK2lqNAZZZ22hhzXCpXpQ2s1Milkpi6w6oNBpqQickNRcYPuyflAzrqNQpVIe2eUd1Sp5BU3pKxjig7bH8AK21cckmowSaAqJJ+c9r2EBow8fnJP7j6QU3h4faS79sLyB9YYKvCBIoqwTwZqeXLPJee55EAFkb71lPh3bwaod6C9Y3IsPzEUhda7m69JzNlB0g11KL94CCSYq6+kBefSxceG1MqbIZM6eXBBeHy43UYyUpGj1c/WQAVHGeUp9eWeZQUhiiq2lITGediJVeJo3QYqWPvYIUMNfZ9xrlle18Cy4oj6JY1hf7r5P8AvwT6q1HcdxuGQdhLzS7yOAGPY7ytgy60A/JMNfMz+5ZLt5e3JRY495YMUvEvFotlkIl9v2LaR0AxFKRmhPJtMr+Ok0+S1SCLdR8sD1IsdJIrbD/WRZH3RVfVrtExQL5b7ZQUdceOl/YJP0igBuYEabrbTm5I1KlkJKpA2++vUkH9+xy6I7jd1hts1frhbz9+N7t5P34/e3c1no9XtWo9m+rf57Xo+xzXOz7rmzPiLuvwczl6ace1zGQ9leMjqHw5YV/U7vkh5a8iky1hF1JxkLbBa2XLeKfZ5NcSt1VTl0MuhzuGlHRUqbmw0I1kDgzIUyBlyeih5uk/sO4oq0sYmpljl28X10XFDEJkV6heZvNZqcil767ATUR8D6oZGs/FEJG8ppqJmOp6UI4Hq0J2lfPl8//Corkv55a0lZ4vl/7VhD4PN9J1vQovWiVF9bEVy6fQFbKdQwZteX1bQyDzUC9jtVpjo79ju93L8racoM7asYIvR4qoto1RBQ2go5vF7oQFq+KN4OnoUEhLe9kLmanFfjKGUDCpYHRZ+543kRHyVdYyvUEP+45DsvD7y2Q5adJseNxJbMOXzL8SujFo=
+sidebar_class_name: "post api-method"
+info_path: docs/api/supplier/serv-8-supplier
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/vendor-tickets`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/vendor-tickets"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+One ticket per supplier and incident: a duplicate attempt updates rather than
+opening a second one, so the internal incident always has one vendor
+counterpart.
+
+Open a vendor ticket for an incident.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./open-vendor-ticket.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./open-vendor-ticket.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

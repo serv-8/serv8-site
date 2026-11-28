@@ -1,0 +1,1 @@
+{"title":"Body","body":{"content":{"application/json":{"schema":{"type":"object","description":"The values a form currently holds.","required":["values"],"properties":{"values":{"type":"object","description":"The field values typed so far.","additionalProperties":{"type":"string"},"propertyNames":{"type":"string"}}},"title":"ProjectionRequest"}}},"required":true}}

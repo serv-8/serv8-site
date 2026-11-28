@@ -1,0 +1,1 @@
+{"responses":{"201":{"description":"Improvement created"},"409":{"description":"The finding is dismissed or already promoted"},"422":{"description":"No owner or no expected benefit"}}}

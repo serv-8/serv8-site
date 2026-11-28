@@ -1,0 +1,75 @@
+---
+id: count-live-assets
+title: "`GET /v1/counts/live-assets`"
+description: "Published for the catalogue's retirement guard, which asks the owning service"
+sidebar_label: "`GET /v1/counts/live-assets`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVU1vIzcM/SuELm2BWSdZFEUxtzRdbBdogWKbnuIgS0v0jDYaaZbkODUM//eCGjtf3vbcQ30xoBHJx8f3qJ1T7MS1N86XKau428YFEs9x1Fiya93v0ypF6SnAujBoT+BRMZVuom8EmDQyDZQVugk5NPDQR98Dyr3Uy+Uhx9yBEG+ip2Vm1J4sD2ZgwmAfowoorhLJAi4zoAgplElT3NCchamLosRAWXkLUeEBZZmHEiglCoAdxizagBRAsDi4+gBRYORS1jXFAYEdisaUIBMFCgu4XOYxYc4ULGamAbSUFqQMpH1FKIDJ4G5hRXawmmLSY9maPyoNDWAOy1xJmRuDhzKlAKKMOVjXdsL3i2Ve5isrNTNa8jp2E6NxXjMdQTJhimK58In3emPhGldGmmM+BNfOE7yz5u8qheIaNyLjQEpsM965jAPZzWOmO8t0F4NrXLRhf5mIt+61BK5eFHaNY/oyRabgWuWJGie+pwFdu3O6Ha2AqPXvGrcuPKC61k1TDG6/v7VgGUsWErv/9vzc/l7W+9XmN7fwjIAjya5xvmSlrBaJ45iiryScfRYL353CKavP5PWkr+tKvQ0BYSTiR43YpAVWtC5sNcH3mDsSQJAe2ayAXhcviDgYyIgM1UUj23Q0zn3OH58QxazUET9nKGb94fsTjL+UBxgwb4HJFw5GyJqYsqdZ1VNtzbAMMcdhGlx7vp9BPFVDZrSxVmWdjmn/uuglrMqUAwUQHMZEcPDQsXbVdqCscR2JZeH2+8Zp1GRJPx4BVn27vf0aJ+QnjrqtMjSef2z9EFatj62x7dqbWxOHGa6YmDvSKl/tXevONhdnszHPTN5vHuUd87rUfg61/6iJr377+adTEZ96rAHjIUCgkXKg7LdAoSNpHttXxg2xYJqtyzQWtu3AU54114AvxpBSJhGzP6yY8L5MCkLmPqW0rXsBQhRfNsTzLLOPKc5gau6RS5g8Caxjtq0o8HxVSky2Y2cRHPVoU0/RUxYyEg7mvhzR9/Tm7eLcBmvwZwIuFufz0VhEB8zPQj69f3cNXyf502sid0/u+/9t+A+/DQeLK/2lZ2PCmG30Eyeb4GyrG7e5qMu0PvwmpSdr3TauL6J2abdbodCfnPZ7O56fCHNxiGKDCa5dYxL6F518+/GwJ7+Dk7fkqzjvafsPz9QG02T3nW2LDXI0CHV7NK4nDMQV25zg0nsa9VnUyWvxYue8f3ft9vu/Af0KOLk=
+sidebar_class_name: "get api-method"
+info_path: docs/api/cmdb/serv-8-cmdb
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`GET /v1/counts/live-assets`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/v1/counts/live-assets"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Published for the catalogue's retirement guard, which asks the owning service
+rather than reading its tables. An asset outlives the register entry it was
+modelled against, so a live CI is proof the service is still needed. A
+planned CI counts too: something is already being built against the item, and
+retiring it would strand that work.
+
+Count the configuration items still realising a catalogue item.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./count-live-assets.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./count-live-assets.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./count-live-assets.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

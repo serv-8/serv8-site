@@ -1,0 +1,73 @@
+---
+id: triage-ticket
+title: "`PATCH /v1/incidents/{id}`"
+description: "The commitment resolution is one call to the catalogue's resolver, and the"
+sidebar_label: "`PATCH /v1/incidents/{id}`"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVk1vIzcM/SsCL22BseN8eXfntg0KdC/FYpuekiCmJc6MEn3MShonhuH/XlAax04cLLr3+mKHEh/Jp0cyG0jYRqhvIGn5SCnCXQWKogy6T9o7qOG6IyG9tTpZckkEit4MfCZ0FN6RkGiMSF4kvogJjW8H+iWWmysKlUCn+PTWWUyyIyXCYIjdA0kfFCnhXXYvSYg4gnVey3wPB6UTLg1NxV8+B6Rw6wJp2xvitGJ2iGRI5tT6QJIUOUnTW3frrgzGqJt1ziT4IZHAMVg15qldK3SKh6XqklRESwJlmkIFvqeAHOGLghpS0NjSfQGCCnoMaClRYEY34NAS1KAVVKCZyh5TB0f8lprzrUDfBx1IQZ3CQBVE2ZFFqDeQ1j1jxRS0a6GCxgeLCWoYBq1gu70rzhTT716t2UN6l8gl/ol9b7TMeZ88RI66OYb2yweS6Ti9jsTSq7VofBC5YGZqxx5z0gdmJWmKOVaMunWk7uOw3KPf7DN3gzHvq6wbLDoxAtAUthVo26NMP4lTnIp/Inuv1Q8BXlP5rvx3qhaMx1qXL4JqUbtYgvVB+6DT+jCadolaCu+F0y6dnx3F+zqCiFOOc8EEW+20HSzUs2019ul9wf/PtCy0k1qRSwvhg1iMUlnktIfQkpPrnyR59JrCNieVDGvoOjdEVuCW7a/1nA2x9y4WqZzNZvz1BjtDKE7sYvbp+PyLMdSiESmgizobOVIkORTubzYQKaw+1oWpeld5PfQKE5d3x91iKXVelaaUXW7e1EENJ6vTk51LPNlotYUKuGm+7dvrj2fkwXMs9z1xO+EeWHZShPMGP14284vJ5YfTD5OLy/nZZHneyMmZ/DQ/b+ZzbHAOh3KavXn2PejL2+1MrHnX+PyY46P8ndm43g2pN3SOpebJyLzxxB3lISw6bPN8rYW3TssOnSMjtEv4SOJJp07g7jaFCSoVKPJYbzUbqjLGjY+khNENybU0xNZAJLRT1JPL0aXx8jGKp85HEnKIyVsKk46MEknbvAPoWZpBkapEi4mUeAo6USzLxeKDD+Ll2bhpjJbkYn6jcQ5/7lF2NDmbzpilFYVYKDidzoqp9zFZdAcui6+fr6/+FMeaWLwl8mDe/r8xDzfmqNhEz+mkN6hdGTmGKSstdwOr07whR4Khglornjqdj4nPN5slRvonmO2Wzd8HCtzodxWsMGiuMre90pF/K6gbNJF+8EK/fhsH02/icP2+m+toRLcGjmcG/gsqeKR1We7bu20FHaGikNMoB1cl2OSa3feOR6v41SzKcoMKluMOt16xU8An/ucAn0pknyvKIzTbNmDQtQO2fLeA8udfdyJt1w==
+sidebar_class_name: "patch api-method"
+info_path: docs/api/ticket/serv-8-ticket
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`PATCH /v1/incidents/{id}`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"patch"}
+  path={"/v1/incidents/{id}"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+The commitment resolution is one call to the catalogue's resolver, and the
+matched rule is recorded on the ticket so the choice is auditable. No caller
+reimplements the selection precedence.
+
+Classify and route a ticket, resolving its commitment in the same act.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails
+  {...require("./triage-ticket.ParamsDetails.json")}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./triage-ticket.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./triage-ticket.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

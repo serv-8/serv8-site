@@ -1,0 +1,70 @@
+---
+id: lookup-known-error
+title: "`POST /v1/known-errors/lookup`"
+description: "Read-only, bounded and filtered to published records. A weak match returns no"
+sidebar_label: "`POST /v1/known-errors/lookup`"
+hide_title: true
+hide_table_of_contents: true
+api: eJzdVNtuG0cM/RWCzyvJl1hJ981p81A0QAPHfZIFhztDaSeaHW7mIlkQ9O8FdxXbsd0fqF60GAznkOfCA2ZaJ6wXuGHb4LJCy8lE12cnAWu8YbITCX5fQSMlWLZAwcLK+cyRLWSBvjTepZYtRDYSbZrCNeyYNtBRNi1EziWGBEHuQirrNSd9GyLlliPklgIQ9CIRJHA1PE/w16c/PoKUTGuGwFuO0HgxmwQuZNrw9C7chc8iGyi9Vj+2sJO4oaidwkoi5OhozVOsUHqOpMB/WqzRi2xKf78Jsgv3HKNErDDyj8IpfxS7x/qARkLmkPWT+t47M5TPvicl5oDJtNyRfuV9z1ijNN/ZZHzJ4G3LpzZgRIUTzvQE6SJbFaBz4T65znmKLu9Vij5q19lxUhiXubt39glxgSlHF9ZYYSjea8VKYkcZayzF2TdbSRy3zjDklsEFI50La/1wlkMGI8FwDGmKx+plQ0+ThtI1rIw9wq280NujPz0AuY2cWvGq72iNrqQMxjPFKR6PFWaXvQJ8HogahDjq+RNNORYeDlIvIY3EXJyd6d+v2NcZOklZPTWCVSARggQekBKbMk61OKBy8qHuozSeu1qDUI9SYb1YHpcVdpxbUd/0knTMnnKLNc6257PBQpPBQml2qqpQTXLzZKdPD9T1OtkzFfFyRR+uVvN3k6v35+8n767mF5PmcmUmF+a3+eVqPqcVzfG1CmfHCl1YyaDHia+vwwBfxgFeyXCjs0YOhsH4kjKraUA0VMZLYvuof6rgxELSYCp7fg/84FJW9aSsW6BTzNnq3U6GMFs2LjkJP+M7sAIDK2ApU0OJYddK4jezmn4mpKM9aNj2Gg7vDIc0sBao0zmvezItTy6mZ+rPLcc0Tng+PRuPVJ+OwrOSb1/+/noL/6HUt5dcPUv9/2f1nVKb+SHPek8uKFMleh13dPICt+dY4XOGlP/RzcsKW7V9vcDDQYX8J/rjUY9/FI6aoGWFW4qOGjXjYnmssGWyHIdwbXiPNf4+0jq51V70ui/a06vF+kvaVDqssDkt5E6s1kTa6eakHdY4LHatHhbBcHZAT2FdaK13xzf19y9DJ2xU
+sidebar_class_name: "post api-method"
+info_path: docs/api/problem/serv-8-problem
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"`POST /v1/known-errors/lookup`"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/v1/known-errors/lookup"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+Read-only, bounded and filtered to published records. A weak match returns no
+suggestion rather than a poor one, and a KEDB outage never blocks intake.
+
+Look up a published workaround for triage.
+
+<Heading
+  id={"request"}
+  as={"h2"}
+  className={"openapi-tabs__heading"}
+>
+  <Translate id="theme.openapi.request.title">Request</Translate>
+</Heading>
+
+<ParamsDetails>
+  
+</ParamsDetails>
+
+<RequestSchema
+  {...require("./lookup-known-error.RequestSchema.json")}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  {...require("./lookup-known-error.StatusCodes.json")}
+>
+  
+</StatusCodes>
+
+
+      

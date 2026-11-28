@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Transitioned"},"409":{"description":"Illegal transition"},"422":{"description":"A resolution needs a resolution code"}}}

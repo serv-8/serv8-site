@@ -1,0 +1,1 @@
+{"responses":{"200":{"description":"Concluded"},"409":{"description":"The case is already concluded"},"422":{"description":"A duplicated verdict needs the case it duplicates"}}}
