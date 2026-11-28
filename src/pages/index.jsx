@@ -2,12 +2,44 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import {
-  Hero, Section, StartHere, ProductGrid, AppGrid, SdkGrid, VerticalShowcase, SecurityPillars,
+  Hero, SystemMap, Section, StartHere, ProductGrid, AppGrid, SdkGrid, VerticalShowcase, SecurityPillars,
 } from '@sentin8/site-engine/components';
 import site from '../../site.json';
 
 const isPlatform = false;
 const productPrefix = 'products';
+
+// The hero map: the eleven services grouped by the plane each one owns, so a
+// reader sees the shape of the vertical before reading a word of prose. The
+// governance plane comes first because every other service asks it before an
+// agent writes - that ordering is the vertical's central claim, not a
+// presentation choice.
+const mapPlanes = [
+  {
+    title: 'Governance',
+    items: ['Serv8:Agent'],
+  },
+  {
+    title: 'Definition',
+    items: ['Serv8:Catalog'],
+  },
+  {
+    title: 'System of record',
+    items: ['Serv8:Ticket', 'Serv8:CMDB', 'Serv8:Problem'],
+  },
+  {
+    title: 'Acting on the record',
+    items: ['Serv8:Change', 'Serv8:SecOps', 'Serv8:Supplier'],
+  },
+  {
+    title: 'Report & improve',
+    items: ['Serv8:Ops', 'Serv8:CSI'],
+  },
+  {
+    title: 'Surface',
+    items: ['Serv8:MCP', 'Serv8 SDK'],
+  },
+];
 
 const startHere = site.startHere || [
   {
@@ -36,6 +68,19 @@ export default function Home() {
           eyebrow={site.heroEyebrow}
           title={site.heroTitle || site.name}
           tagline={site.heroDescription || site.tagline}
+          visual={
+            <SystemMap
+              name={site.name}
+              planes={mapPlanes}
+              certified={{
+                label: 'Platform',
+                items: ['Sentin8'],
+                mark: '/img/openid-certified.png',
+                alt: 'OpenID Certified',
+                href: 'https://sentin8.dev/certification',
+              }}
+            />
+          }
           actions={[
             { label: 'Read the docs', href: '/docs', primary: true },
             { label: 'Security', href: '/docs/security' },
