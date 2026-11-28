@@ -12,7 +12,7 @@
 
 SHELL := /bin/bash
 
-.PHONY: help harvest install build serve start lint clean
+.PHONY: help harvest install build serve start lint clean icons og-card brand
 
 help: ## Show this help
 	@echo "serv8-site (Docusaurus docs site)"
@@ -32,6 +32,14 @@ start: ## Docusaurus dev server
 
 serve: ## Serve the production build
 	@npm run serve
+
+icons: ## Regenerate the icon set from static/img/serv8-logo.png
+	@python3 scripts/make-icons.py
+
+og-card: ## Regenerate the 1200x630 social card from the logo + site.json
+	@python3 scripts/make-og-card.py
+
+brand: icons og-card ## Regenerate every brand asset (icons + social card)
 
 lint: ## Site is content-only - npm ls as the sanity check
 	@npm ls --depth=0 >/dev/null

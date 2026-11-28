@@ -3,4 +3,99 @@ import { makeSiteConfig } from '@sentin8/site-engine';
 import site from './site.json';
 
 const config = makeSiteConfig(site, { devPort: 3035 });
+
+const domain = site.domain;
+const name = site.name ?? site.vertical;
+const absolute = (p) => `https://${domain}${p}`;
+const cardUrl = absolute('/img/og-card.png');
+const cardAlt = site.heroTitle || site.tagline || name;
+
+// ---- the head the engine leaves unfinished ------------------------------
+//
+// The engine emits a working but partial head: og:type, og:site_name, the
+// og:image family and a twitter:image - as STATIC tags. Static tags are pasted
+// into every document unmodified, so they cannot be deduped against the
+// per-page og:image Docusaurus writes, and a document would carry two of each.
+// A scraper that reads the first og:image would then ignore a page that had
+// legitimately overridden it.
+//
+// So those keys are removed and re-declared through the two channels
+// Docusaurus actually merges:
+//
+//   themeConfig.image      the og:image / twitter:image pair, resolved to an
+//                          absolute URL and overridable per page.
+//   themeConfig.metadata   the descriptors around that image. Docusaurus
+//                          renders this in a later <Head>, so it overrides the
+//                          defaults rather than colliding with them.
+const SOCIAL_KEYS = new Set([
+  'og:type',
+  'og:site_name',
+  'og:image',
+  'og:image:width',
+  'og:image:height',
+  'og:image:alt',
+  'twitter:image',
+]);
+
+const isSocialTag = (tag) => {
+  const key = tag.attributes?.property ?? tag.attributes?.name;
+  return SOCIAL_KEYS.has(key);
+};
+
+config.headTags = [
+  ...(config.headTags ?? []).filter((tag) => !isSocialTag(tag)),
+
+  // Icon set. The engine already declares the SVG as the favicon; these are
+  // the raster fallbacks a browser picks when it cannot use SVG, plus the
+  // touch icon iOS uses when the site is saved to a home screen. Every file is
+  // derived from static/img/serv8-logo.png by scripts/make-icons.py - one
+  // mark, no second drawing.
+  { tagName: 'link', attributes: { rel: 'icon', href: '/img/favicon.ico', sizes: 'any' } },
+  { tagName: 'link', attributes: { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/img/favicon-32x32.png' } },
+  { tagName: 'link', attributes: { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/img/favicon-16x16.png' } },
+  { tagName: 'link', attributes: { rel: 'apple-touch-icon', sizes: '180x180', href: '/img/apple-touch-icon.png' } },
+  { tagName: 'link', attributes: { rel: 'manifest', href: '/manifest.json' } },
+
+  // theme-color is the page background, measured from the rendered site
+  // (html background-color #1b1b1d) rather than assumed. The site is
+  // dark-first and its own toggle outranks prefers-color-scheme, so a
+  // media-query pair would repaint the chrome bar light on a machine whose OS
+  // is light while the page is dark.
+  { tagName: 'meta', attributes: { name: 'theme-color', content: '#1b1b1d' } },
+  { tagName: 'meta', attributes: { name: 'application-name', content: name } },
+  { tagName: 'meta', attributes: { name: 'apple-mobile-web-app-title', content: name } },
+  { tagName: 'meta', attributes: { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' } },
+  { tagName: 'meta', attributes: { name: 'mobile-web-app-capable', content: 'yes' } },
+  // Windows pinned tiles: the og card's plate colour, so the tile edge matches
+  // the icon it frames.
+  { tagName: 'meta', attributes: { name: 'msapplication-TileColor', content: '#0a0e1a' } },
+  { tagName: 'meta', attributes: { name: 'msapplication-TileImage', content: '/img/icon-192.png' } },
+];
+
+config.themeConfig = {
+  ...config.themeConfig,
+
+  // The social card. A scraper never renders SVG, so the og:image has to be a
+  // raster; the card is 1200x630 - the size LinkedIn, X and WhatsApp crop to -
+  // and is generated from the same logo PNG by `make og-card`.
+  image: '/img/og-card.png',
+
+  metadata: [
+    { property: 'og:type', content: 'website' },
+    { property: 'og:site_name', content: name },
+    // Descriptors of the image above. `secure_url` is the https form some
+    // scrapers demand before fetching at all; `type` lets them skip a
+    // content-type probe.
+    { property: 'og:image:secure_url', content: cardUrl },
+    { property: 'og:image:type', content: 'image/png' },
+    { property: 'og:image:width', content: '1200' },
+    { property: 'og:image:height', content: '630' },
+    { property: 'og:image:alt', content: cardAlt },
+    // Twitter falls back to og:* when its own tags are absent, but the alt is
+    // what a screen reader announces in place of the image, so it is stated
+    // rather than inherited.
+    { name: 'twitter:image:alt', content: cardAlt },
+  ],
+};
+
 export default config;
