@@ -3,3 +3,8 @@ node_modules/
 build/
 docs/reference/
 .tmp/
+# GitHub creates a root CNAME when Pages is enabled with a custom domain.
+# The site ships its own at static/CNAME, which the build copies into the
+# published output - the root file is a duplicate that the engine does not
+# produce and the deploy does not read.
+/CNAME
