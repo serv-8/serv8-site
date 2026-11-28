@@ -3,8 +3,7 @@ node_modules/
 build/
 docs/reference/
 .tmp/
-# GitHub creates a root CNAME when Pages is enabled with a custom domain.
-# The site ships its own at static/CNAME, which the build copies into the
-# published output - the root file is a duplicate that the engine does not
-# produce and the deploy does not read.
-/CNAME
+# GitHub manages a root CNAME when Pages is enabled with a custom domain, and
+# recreates it after a removal - it is tracked, not ignored. The site's own
+# static/CNAME is what the build copies into the published output;
+# `scripts/fleet-check.py` in the group repo keeps the two in step.
