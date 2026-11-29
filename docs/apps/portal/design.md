@@ -105,3 +105,4 @@ search is on demand, never on mount, so the page does not search for nothing.
   Sentin8:Storage; deferred until the ticket service declares the contract.
 - **Status notifications.** The portal could subscribe to ticket events through
   the BFF SSE tier; deferred.
+

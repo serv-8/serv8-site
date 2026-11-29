@@ -56,3 +56,4 @@ security incidents - in one place, without a form-per-field admin page.
 - `DESIGN.md` - the architecture and the BFF contract
 - `BUSINESS.md` - the requirements and the role traceability
 - `SECURITY.md` - the platform security model this app inherits
+

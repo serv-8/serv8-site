@@ -4,8 +4,8 @@ sidebar_position: 1
 
 # Get started
 
-Serv8 is eleven Rust services plus a shared SDK. Each is an independent
-repository under [github.com/serv-8](https://github.com/serv-8).
+Serv8 is a set of services plus a shared SDK. Each is an independent repository
+under [github.com/serv-8](https://github.com/serv-8).
 
 ## Build one service
 

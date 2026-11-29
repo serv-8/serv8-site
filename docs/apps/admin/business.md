@@ -70,3 +70,4 @@ gate (Serv8:Approvals).
 | Processes with a resolvable human owner | 100 percent before any binding is enabled |
 | Bindings created above shadow at enrollment | zero |
 | Autonomy changes that skip a rung | zero |
+

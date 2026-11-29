@@ -73,3 +73,4 @@ governance or operations surface.
 | Demand that arrives machine-classifiable | 100 percent (no retyping at triage) |
 | Requests closed by a workaround without a ticket | measured upward per release |
 | Client-held tokens | zero |
+

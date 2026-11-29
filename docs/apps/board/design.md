@@ -89,3 +89,4 @@ the board is internally consistent after a write.
   through the BFF SSE tier rather than refresh on demand. Deferred.
 - **Report rendering.** The per-period report is read by id; a rendered report
   view is a later story.
+

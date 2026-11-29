@@ -96,3 +96,4 @@ Every requirement above traces to the serv8 process it supports:
 | Parked writes reported as parked | 100 percent (never as an error) |
 | Reads that name the missing scope on a 403 | 100 percent |
 | Client-held tokens | zero |
+

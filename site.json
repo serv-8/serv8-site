@@ -210,10 +210,10 @@
     {
       "slug": "sdk",
       "kind": "sdk",
-      "name": "Serv8 Rust SDK",
+      "name": "Serv8 SDK",
       "repo": "serv8-sdk",
       "org": "serv-8",
-      "summary": "The vertical namespace facade, the eleven service contract crates, and the form-time validation plane every service compiles against.",
+      "summary": "The vertical namespace facade, the service contract crates, and the form-time validation plane every service compiles against.",
       "href": "/docs/sdk/"
     }
   ],

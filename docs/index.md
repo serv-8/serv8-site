@@ -5,10 +5,10 @@ sidebar_position: 1
 # Serv8 - the IT service management vertical
 
 Serv8 is the Sentin8 vertical for AI-driven IT service management. It implements
-the fourteen FitSM processes as eleven Rust services on the Sentin8 platform:
-service portfolio, service level, reporting, availability and continuity,
-capacity, customer relationship, supplier, incident and service request, problem,
-configuration, change, release, information security, and continual improvement.
+the fourteen FitSM processes on the Sentin8 platform: service portfolio, service
+level, reporting, availability and continuity, capacity, customer relationship,
+supplier, incident and service request, problem, configuration, change, release,
+information security, and continual improvement.
 
 The vertical's distinguishing property is not that agents do the work. It is that
 every agent is bound to a **named human process owner**. An agent proposes,

@@ -71,3 +71,4 @@ read.
 | Client-side recomputation of a service figure | zero |
 | Breach risk visible before the promise is missed | the majority of at-risk tickets |
 | DR tests with a recorded result | 100 percent of scheduled tests |
+

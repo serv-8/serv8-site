@@ -70,3 +70,4 @@ any definition, ticket or operations surface.
 | Agent decisions that a human decided | 100 percent of gated writes |
 | Gates decided by the proposing agent | zero |
 | Refusals carrying a reason | 100 percent |
+

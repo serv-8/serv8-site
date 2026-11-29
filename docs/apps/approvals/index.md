@@ -44,3 +44,4 @@ Where an agent's risky action waits for the person accountable for it.
 - `DESIGN.md` - the architecture and the gate contract
 - `BUSINESS.md` - the requirements and the gate traceability
 - `SECURITY.md` - the platform security model this app inherits
+

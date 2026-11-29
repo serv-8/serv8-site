@@ -162,3 +162,4 @@ the rest of the page.
   cadence is measured against operator expectation.
 - **Bulk actions.** Mass-triage and mass-assign are deliberately absent; they
   change the per-record audit trail and need a design of their own.
+

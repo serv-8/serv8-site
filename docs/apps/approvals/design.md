@@ -91,3 +91,4 @@ so a decided gate leaves the queue and enters the ledger in the same render.
   for now.
 - **Evidence attachment.** An approver often wants a link to the run record; the
   `correlation_id` lookup exists in the agent API and could be surfaced here.
+
