@@ -3,10 +3,10 @@
   "name": "Serv8",
   "org": "serv-8",
   "domain": "serv.sentin8.dev",
-  "tagline": "Open-Source Secure Post-Quantum-Safe IT Service Management, Executed by Accountable Agents.",
+  "tagline": "Open-source IT service management where AI agents do the routine work and a named human stays accountable.",
   "heroEyebrow": "Open-Source ITSM",
   "heroTitle": "Serv8: Autonomous Service Management",
-  "heroDescription": "The fourteen FitSM processes as eleven Rust services. Every agent is bound to a named human process owner, promoted up an autonomy ladder with evidence, and gated before any risky write.",
+  "heroDescription": "Incidents, requests, changes, assets and SLAs in one machine-readable system of record. AI agents do the routine triage and fulfilment; a named human owner stays accountable for every process.",
   "accent": "#3D7EA6",
   "pillarsLead": "Serv8 inherits the Sentin8 security model and adds the ITSM guarantee that makes automation auditable: no agent acts without a human who is accountable for the process it acts on.",
   "pillars": [
