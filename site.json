@@ -164,7 +164,48 @@
       ]
     }
   ],
-  "apps": [],
+  "apps": [
+    {
+      "slug": "desk",
+      "kind": "app",
+      "name": "Serv8:Desk",
+      "repo": "serv8-desk",
+      "org": "serv-8",
+      "summary": "The staff workbench: ticket queue and triage, major incidents, problems and known errors, the CMDB estate with blast radius, change records, and security incidents with containment proposals."
+    },
+    {
+      "slug": "portal",
+      "kind": "app",
+      "name": "Serv8:Portal",
+      "repo": "serv8-portal",
+      "org": "serv-8",
+      "summary": "The requester self-service portal: raise an incident or request, follow your own tickets, and search the known-error database for a workaround first."
+    },
+    {
+      "slug": "admin",
+      "kind": "app",
+      "name": "Serv8:Admin",
+      "repo": "serv8-admin",
+      "org": "serv-8",
+      "summary": "The definition and governance console: the service catalogue and its targets, process owners and coverage, and the agent-autonomy ladder."
+    },
+    {
+      "slug": "board",
+      "kind": "app",
+      "name": "Serv8:Board",
+      "repo": "serv8-board",
+      "org": "serv-8",
+      "summary": "The operations board: the SLA breach watch, availability and continuity targets, capacity forecasts, and disaster-recovery results."
+    },
+    {
+      "slug": "approvals",
+      "kind": "app",
+      "name": "Serv8:Approvals",
+      "repo": "serv8-approvals",
+      "org": "serv-8",
+      "summary": "The human decision queue: every parked agent gate with its reason, audience and deadline, and the recorded approve, refuse or delegate decision."
+    }
+  ],
   "sdks": [
     {
       "slug": "sdk",
