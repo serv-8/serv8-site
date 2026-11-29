@@ -27,7 +27,7 @@ widget tree loads on the Dart VM for tests.
 ## Two surfaces, one definition
 
 The apps are the **role-level** surface - they compose cross-record work for a
-person. The per-service RFW pages served by `GET /v1/admin/ui/{page}` and
+person. The per-service SDUI pages served by `GET /v1/admin/ui/{page}` and
 rendered by Sentin8:Dash remain the **field-level** admin surface. The two do
 not overlap, and neither is a second source of truth: both write through the
 service that owns the record.
