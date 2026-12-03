@@ -1,5 +1,7 @@
 # serv8-site
 
+**Website: [serv.sentin8.dev](https://serv.sentin8.dev/)** - the rendered site this repo builds and deploys.
+
 The Serv8 vertical's public website - [serv.sentin8.dev](https://serv.sentin8.dev).
 
 Built with Docusaurus on the shared [`@sentin8/site-engine`](https://github.com/Sentin8/sentin8-site-engine).
