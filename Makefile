@@ -44,5 +44,5 @@ brand: icons og-card ## Regenerate every brand asset (icons + social card)
 lint: ## Site is content-only - npm ls as the sanity check
 	@npm ls --depth=0 >/dev/null
 
-clean: ## Remove node_modules + build + scratch/run dirs (.run .run/logs .tmp)
+clean: ## Remove node_modules + build + scratch/run dirs (logs tmp .tmp)
 	@rm -rf node_modules build .docusaurus .run .run/logs .tmp
