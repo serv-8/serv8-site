@@ -20,7 +20,7 @@ curl -s -X POST https://agent.serv.sentin8.dev/v1/gate/evaluate \
     "action": "ticket.resolve",
     "risk_class": "write",
     "confidence_bp": 8200,
-    "record_ref": "INC-1041",
+    "record_ref": "",
     "idempotency_key": "run-77/tool-call-3",
     "correlation_id": "5f2c9a1e-0e4b-4a7a-9f0d-2e5b7c1a3d88"
   }'
