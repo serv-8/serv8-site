@@ -66,12 +66,12 @@ make og-card    # the 1200x630 social card
 make brand      # both
 ```
 
-`scripts/make-icons.py` and `scripts/make-og-card.py` need Pillow
-(`pip install Pillow`). They exist rather than reusing the engine's
-`scripts/og-images.mjs` because that script loads `sharp` from the engine
-package's own `node_modules`, and the engine arrives as a git dependency with
-devDependencies omitted - so on a clean clone it is not there. The social card
-is a committed artifact, not a build step, for the same reason.
+The icon set is rendered by `scripts/make-icons.py` and the social card by the
+engine's `scripts/make-og-card.py` - both Pillow only (`pip install Pillow`),
+so either rebuilds on any clone without the engine's devDependencies. The
+social card is a committed artifact, not a build step: regenerate it with
+`make og-card` when the brand, the `site.json` `ogCard` block, or the logo
+changes.
 
 The touch icon and the manifest icons carry a navy plate and keep the mark
 inside the maskable safe circle; the tab icons are transparent. `make icons`

@@ -37,7 +37,7 @@ icons: ## Regenerate the icon set from static/img/serv8-logo.png
 	@python3 scripts/make-icons.py
 
 og-card: ## Regenerate the 1200x630 social card from the logo + site.json
-	@python3 scripts/make-og-card.py
+	@python3 node_modules/@sentin8/site-engine/scripts/make-og-card.py .
 
 brand: icons og-card ## Regenerate every brand asset (icons + social card)
 

@@ -229,5 +229,13 @@
       "href": "https://sentin8.dev/"
     }
   ],
-  "crossrefs": []
+  "crossrefs": [],
+  "ogCard": {
+    "motif": "ticket",
+    "descriptor": [
+      "Incidents, requests, changes and SLAs, with",
+      "an accountable named human owner."
+    ],
+    "footer": "IT service management  ·  Agents  ·  Ownership"
+  }
 }
